@@ -1,0 +1,46 @@
+{
+ "slot": "2026-12-05T14:00:00-03:00",
+ "codigo": "MU9732",
+ "preco": 3300000,
+ "condominio": "Rio Mar",
+ "bairro": "Barra da Tijuca",
+ "texto": "Casa à venda no Rio Mar, Barra da Tijuca\n\nSábado de sol: as crianças na prainha da piscina, a churrasqueira acesa na varanda e alguém cochilando no gramado. A casa dá conta dos três ao mesmo tempo.\n\nCasa triplex no condomínio Rio Mar, na Barra da Tijuca, com 5 quartos, sendo 4 suítes, 4 vagas e 330 m² em terreno de 300 m². Na nossa leitura, é casa para família que vive do lado de fora: a varanda com churrasqueira fica de frente para a piscina e o gramado.\n\n✨ Destaques:\n✔️ 4 suítes\n✔️ Piscina com prainha\n✔️ Gramado\n✔️ Churrasqueira integrada à varanda\n✔️ 4 vagas na garagem\n\n💰 R$ 3.300.000\n📍 Rio Mar, Barra da Tijuca\n🔑 Cód. MU9732\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e agende uma visita reservada.\n\n#mullerimoveisrj #riomar #barradatijuca #casaavenda #casatriplex",
+ "midias": [
+  "sabado_2026-12-05/MU9732/00_capa.jpg",
+  "sabado_2026-12-05/MU9732/01_piscina-casa.jpg",
+  "sabado_2026-12-05/MU9732/02_piscina-prainha.jpg",
+  "sabado_2026-12-05/MU9732/03_piscina-gramado.jpg",
+  "sabado_2026-12-05/MU9732/04_quintal.jpg",
+  "sabado_2026-12-05/MU9732/05_churrasqueira.jpg",
+  "sabado_2026-12-05/MU9732/06_varanda.jpg",
+  "sabado_2026-12-05/MU9732/07_sala-estar.jpg",
+  "sabado_2026-12-05/MU9732/08_sala-jardim.jpg",
+  "sabado_2026-12-05/MU9732/09_sala-jantar.jpg",
+  "sabado_2026-12-05/MU9732/10_suite.jpg"
+ ],
+ "altText": [
+  "Capa com a piscina, o gramado e a casa triplex no Rio Mar, Barra da Tijuca, com texto de bairro, valor, suítes e código do imóvel",
+  "Piscina, gramado com piso em faixas e a casa triplex ao fundo no Rio Mar, Barra da Tijuca",
+  "Piscina com prainha e os fundos da casa com varanda coberta no Rio Mar, Barra da Tijuca",
+  "Piscina vista do gramado, com muro e jardineira ao fundo no Rio Mar, Barra da Tijuca",
+  "Quintal com piso claro, gramado em faixas e a piscina ao fundo no Rio Mar, Barra da Tijuca",
+  "Churrasqueira de tijolos com bancada revestida de azulejo azul e banquetas no Rio Mar, Barra da Tijuca",
+  "Varanda coberta ampla com mesa e portas de vidro para a sala no Rio Mar, Barra da Tijuca",
+  "Sala de estar com sofá claro, mesa de jantar de vidro e escada de madeira no Rio Mar, Barra da Tijuca",
+  "Sala com sofá e mesa de jantar, aberta para a varanda e o jardim no Rio Mar, Barra da Tijuca",
+  "Sala de jantar com mesa de vidro, sancas iluminadas e escada de madeira no Rio Mar, Barra da Tijuca",
+  "Suíte com piso de madeira, cama de casal, poltrona e porta para a varanda no Rio Mar, Barra da Tijuca"
+ ],
+ "familia": "B",
+ "estilo_abertura": "A",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/imovel-de-alto-padrao-a-venda-no-rio-mar-mu9732/",
+ "c2s_ok_em": "2026-12-02",
+ "checagens": {
+  "c2s": "ATIVO em 02/12. R$ 3.300.000 (reconferir no dia 05/12)",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, sem contradicoes na ficha (coletor.baixar + extrai_ficha em 02/12)",
+  "capa_site": "vista a olho em 02/12, sem selo de vendido",
+  "repeticao": "checa_repeticao --dias 7 = saida 0 (LIVRE)",
+  "auditoria": "10 fotos escolhidas das 15 entregues em 02/12 + capa escrita (arte_texto.py, molde capa_instagram, 1080x1350, sobre a piscina-2182) como 1a midia e a mesma foto limpa como 2a. Capa sobre a piscina-2182 e nao sobre a sugerida piscina-2179: na 2179 o degrade e o texto caiam em cima da piscina; na 2182 o texto fica sobre o gramado em faixas e a piscina e a casa ficam livres (conferido a olho). Todas 4:5 (1122x1402), ceu azul ensolarado, sem faixa desfocada. Fora: cozinha-2193 e cozinha-2194 (geladeira coberta de imas e objetos pessoais), quarto-2199 (quarto simples, ar-condicionado de janela antigo em destaque), banheiro-2202 (banheiro simples, nao vende), varanda-2206 (repete a varanda-2207, com mais parede vazia). Aceitas com ressalva: piscina-2179 e piscina-2182 (hastes de limpeza da piscina encostadas na parede do anexo), sala-2192 (ventilador de chao ao lado do rack). Sem foto no post: cozinha, sauna, sotao (constam na ficha; fora do texto). Diferenca de pixel contra a foto do site (audita_vic) NAO medida."
+ }
+}
