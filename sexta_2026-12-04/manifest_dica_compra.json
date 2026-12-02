@@ -1,0 +1,49 @@
+{
+ "slot": "2026-12-04T13:00:00-03:00",
+ "rede": "instagram",
+ "tipo": "dica",
+ "publico": "compra",
+ "familia": "E",
+ "formato": "dor_e_solucao",
+ "codigo": null,
+ "tema": "Mora em apartamento e sonha com casa? O apartamento pode entrar na conversa (compra, dor e solução, 4 dúvidas)",
+ "texto": "Comprar casa em condomínio no Rio de Janeiro morando em apartamento\n\nTem muita gente que sonha com casa e trava na mesma conta: \"o meu dinheiro está no apartamento\". O Muller ouve isso direto, e a conversa quase nunca acaba aí. A gente responde neste carrossel:\n🏠 O dinheiro está no apartamento: ele pode entrar no negócio. Tem proprietário que aceita permuta, ou seja, recebe um imóvel como parte do pagamento.\n🔑 Preciso vender antes? Nem sempre. Na visão do Muller, vale oferecer o apartamento como parte do pagamento antes de desistir da casa.\n⚖️ E se o apartamento valer menos? A diferença entra na negociação, e cada caso passa pela análise do proprietário.\n🔎 Qual casa aceita? Nem todo anúncio conta. A gente pergunta ao proprietário por você.\n\nCondição sujeita a análise de cada proprietário.\n\nManda para quem mora em apartamento e vive falando em ter uma casa.\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e conte qual é o seu apartamento.\n\n#mullerimoveisrj #comprarcasa #casaemcondominio #permuta #riodejaneiro",
+ "midias": [
+  "sexta_2026-12-04/dica_compra/01.jpg",
+  "sexta_2026-12-04/dica_compra/02.jpg",
+  "sexta_2026-12-04/dica_compra/03.jpg",
+  "sexta_2026-12-04/dica_compra/04.jpg",
+  "sexta_2026-12-04/dica_compra/05.jpg",
+  "sexta_2026-12-04/dica_compra/06.jpg"
+ ],
+ "altText": [
+  "O Muller, de camisa branca, trabalhando no notebook em um escritório com plantas, com o título: mora em apartamento e sonha com casa?",
+  "Fachada contemporânea de casa com painel de madeira, em cima, e sala com estante iluminada, embaixo, na dúvida 1: quero uma casa, mas o meu dinheiro está no apartamento",
+  "Piscina com deck e varanda gourmet, em cima, e sala de jantar com mesa de madeira, embaixo, na dúvida 2: preciso vender o apartamento antes?",
+  "Espaço gourmet com pergolado e banquetas, em cima, e cozinha com ilha, embaixo, na dúvida 3: e se o meu apartamento valer menos que a casa?",
+  "Piscina com espreguiçadeiras e fachada da casa, em cima, e suíte com cabeceira de madeira, embaixo, na dúvida 4: como eu sei qual casa aceita?",
+  "O Muller, de terno bege, de costas em uma varanda olhando os prédios da cidade, com a chamada: quer trocar o apartamento por uma casa?"
+ ],
+ "tiktok": {
+  "title": "Mora em apartamento e sonha com casa?",
+  "texto": "Mora em apartamento e sonha com casa em condomínio no Rio? O apartamento pode entrar no negócio: tem proprietário que aceita permuta. Na visão do Muller, vale oferecer o apartamento como parte do pagamento antes de desistir da casa. Condição sujeita a análise. Manda para quem vive falando em ter uma casa.\n\n📲 Chame pelo WhatsApp 21 99361-7508\n\n#mullerimoveisrj #comprarcasa #permuta",
+  "midias": [
+   "sexta_2026-12-04/dica_compra/01.jpg",
+   "sexta_2026-12-04/dica_compra/02.jpg",
+   "sexta_2026-12-04/dica_compra/03.jpg",
+   "sexta_2026-12-04/dica_compra/04.jpg",
+   "sexta_2026-12-04/dica_compra/05.jpg",
+   "sexta_2026-12-04/dica_compra/06.jpg"
+  ]
+ },
+ "story": {
+  "slot": "2026-12-04T13:15:00-03:00",
+  "midia": "sexta_2026-12-04/stories/1315_dica_compra.mp4",
+  "musica": "mixkit_49",
+  "duracao": "16.2s 1080x1920, quadros 9:16 nativos (copia do gerador com modo Story em scratchpad sex04d/gera.py, DICA_STORY=1, zona segura), story_dica_video --seg 2.6 + marca_story --sem-logo"
+ },
+ "fotos_muller": "capa 2026-11-09_05 (camisa branca, notebook, boca fechada, olhos abertos olhando a tela; logo a esquerda; ultimo uso capa 16/11, selo 29/11), selo Facetune 22-45-39 (terno bege, olhando a camera, boca fechada; so o rosto, o dedo nao aparece; foi capa em 30/11), fecho Facetune 22-41-10 (terno bege, de costas/perfil na varanda olhando os predios, logo a direita; ultimo uso fecho 22/11). RISCO: no fecho o rosto aparece so de perfil por tras; banco sem outra foto de boca fechada livre dos ultimos 7 dias",
+ "fundos": "MU9857 (fachada 1474, sala 1486, piscina 1498 e 1500, jantar 1490, gourmet 1494, cozinha 1480, suite 1529; luz de dia; pasta muller-midia/MU9857_red), ATIVO C2S 02/12 (R$ 9.000.000, reconferir 04/12), checa_repeticao 14 dias livre em 02/12, nenhum condominio/bairro citado na arte ou legenda",
+ "midias_obs": "6 quadros (capa, 4 duvidas com resposta, fecho)",
+ "fonte": "docs/conhecimento_muller.md linha 203 (publico-ponte: quem mora em apartamento sonha com casa; oferecer o apartamento como entrada/permuta), linha 33 (quem trocaria apartamento por casa); CLAUDE.md 6.5 (so 'aceita permuta', sem valores, 'condicao sujeita a analise'); web: ver checagem_web.json. 'A diferenca entra na negociacao' e 'a gente pergunta ao proprietario' = pratica de atendimento [Inferencia], sem numero"
+}
