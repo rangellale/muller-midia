@@ -1,0 +1,49 @@
+{
+ "slot": "2026-12-04T10:00:00-03:00",
+ "codigo": "MU7567",
+ "preco": 14800000,
+ "condominio": "Malibu",
+ "bairro": "Barra da Tijuca",
+ "texto": "Casa à venda no Malibu, Barra da Tijuca\n\nPara a família que recebe muito e gosta de sossego na mesma medida. Aqui a visita fica na sala, a família nos quartos, e ninguém atravessa o caminho de ninguém.\n\nCasa duplex no condomínio Malibu, na Barra da Tijuca, com 4 suítes, 4 vagas e 780 m² de área útil em terreno de 1.000 m². A distribuição separa bem as áreas social, íntima e de serviço, o que faz diferença para quem tem casa cheia no fim de semana e rotina de trabalho na segunda.\n\n✨ Destaques:\n✔️ 4 suítes\n✔️ Piscina\n✔️ Área gourmet\n✔️ Terreno de 1.000 m²\n✔️ 4 vagas na garagem\n\n💰 R$ 14.800.000\n📍 Malibu, Barra da Tijuca\n🔑 Cód. MU7567\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e agende uma visita reservada.\n\n#mullerimoveisrj #malibu #barradatijuca #casaavenda #casaaltopadrao",
+ "midias": [
+  "sexta_2026-12-04/MU7567/00_capa.jpg",
+  "sexta_2026-12-04/MU7567/01_fachada-a.jpg",
+  "sexta_2026-12-04/MU7567/02_piscina-m3.jpg",
+  "sexta_2026-12-04/MU7567/03_piscina-casa-l.jpg",
+  "sexta_2026-12-04/MU7567/04_jardim-a2.jpg",
+  "sexta_2026-12-04/MU7567/05_gourmet-m.jpg",
+  "sexta_2026-12-04/MU7567/06_varanda-j.jpg",
+  "sexta_2026-12-04/MU7567/07_sala-e.jpg",
+  "sexta_2026-12-04/MU7567/08_sala-d.jpg",
+  "sexta_2026-12-04/MU7567/09_jantar-g.jpg",
+  "sexta_2026-12-04/MU7567/10_cozinha-k3.jpg",
+  "sexta_2026-12-04/MU7567/11_home-i2.jpg",
+  "sexta_2026-12-04/MU7567/12_suite-o.jpg"
+ ],
+ "altText": [
+  "Capa com a fachada da casa duplex no Malibu, Barra da Tijuca, com texto de bairro, valor, suítes e código do imóvel",
+  "Fachada da casa duplex com palmeiras e jardim ao entardecer no Malibu, Barra da Tijuca",
+  "Piscina com espreguiçadeiras e a casa ao lado ao entardecer no Malibu, Barra da Tijuca",
+  "Piscina com os fundos da casa e o jardim no Malibu, Barra da Tijuca",
+  "Jardim com gramado, cerca viva e palmeiras no Malibu, Barra da Tijuca",
+  "Área gourmet coberta com churrasqueira de tijolos e mesa redonda no Malibu, Barra da Tijuca",
+  "Varanda envidraçada com vista para a piscina e o jardim no Malibu, Barra da Tijuca",
+  "Sala de estar com lustre e janelas em arco para o verde no Malibu, Barra da Tijuca",
+  "Sala de estar ampla com vários ambientes no Malibu, Barra da Tijuca",
+  "Sala de jantar com janelões de vidro para o jardim no Malibu, Barra da Tijuca",
+  "Cozinha com ilha, armários brancos e piso de madeira no Malibu, Barra da Tijuca",
+  "Sala de TV com telão, projetor e sofás no Malibu, Barra da Tijuca",
+  "Suíte com cama de casal, sofá e escrivaninha no Malibu, Barra da Tijuca"
+ ],
+ "familia": "B",
+ "estilo_abertura": "D",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/casa-atemporal-a-venda-no-malibu-na-barra-da-tijuca/",
+ "c2s_ok_em": "2026-12-02",
+ "checagens": {
+  "c2s": "ATIVO em 02/12. R$ 14.800.000 (reconferir no dia 04/12)",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, sem contradicoes na ficha (coletor em 02/12)",
+  "capa_site": "vista a olho em 02/12, sem selo de vendido",
+  "auditoria": "12 fotos escolhidas das 15 novas de 02/12 + capa escrita (arte_texto.py, molde capa_instagram, sobre a fachada-a) como 1a midia e a mesma foto limpa como 2a. Todas 4:5 (1122x1402), luz de fim de tarde suave (ceu rosado/lilas, sem laranja forte), sem faixa desfocada. Fora: piscina-m4 (tela de protecao visivel cobrindo a piscina), sala-e2 (repete o angulo da sala-d), suite-o2 (repete a suite-o). Sem foto: sauna, academia e hidromassagem (constam na ficha; ficaram fora do texto). Sala de TV com projetor aparece na foto mas nao consta na ficha: so no altText. Stories 9:16 antigos da pasta nao foram usados. Diferenca de pixel contra a foto do site (audita_vic) NAO medida."
+ }
+}
