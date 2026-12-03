@@ -1,0 +1,42 @@
+{
+ "slot": "2026-12-05T11:00:00-03:00",
+ "codigo": "MU8208",
+ "preco": 7950000,
+ "condominio": "Del Lago",
+ "bairro": "Barra da Tijuca",
+ "texto": "Casa à venda no Del Lago, Barra da Tijuca\n\n5 quartos, 5 suítes. Nesta casa, a fila do banheiro acabou antes de começar. E a disputa passa a ser outra: quem chega primeiro na piscina.\n\nCasa triplex no condomínio Del Lago, na Barra da Tijuca, com 480 m² de área útil em terreno de 650 m² e 4 vagas. Do lado de fora, piscina com deck de madeira e área gourmet coberta. Do lado de dentro, sala multiambientes com espaço para estar e jantar. Na nossa visão, é casa para família grande, que recebe bastante e quer cada um com o seu canto.\n\n✨ Destaques:\n✔️ 5 suítes\n✔️ Piscina com deck de madeira\n✔️ Área gourmet\n✔️ Sala multiambientes\n✔️ Sala de cinema, academia e sala de jogos\n✔️ Sauna a vapor\n✔️ Terreno de 650 m²\n✔️ 4 vagas na garagem\n\n💰 R$ 7.950.000\n📍 Del Lago, Barra da Tijuca\n🔑 Cód. MU8208\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #dellago #barradatijuca #casaavenda #casatriplex",
+ "midias": [
+  "sabado_2026-12-05/MU8208/00_capa.jpg",
+  "sabado_2026-12-05/MU8208/01_piscina-01.jpg",
+  "sabado_2026-12-05/MU8208/02_fachada-02.jpg",
+  "sabado_2026-12-05/MU8208/03_gourmet-03.jpg",
+  "sabado_2026-12-05/MU8208/04_sala-04.jpg",
+  "sabado_2026-12-05/MU8208/05_sala-05.jpg",
+  "sabado_2026-12-05/MU8208/06_jantar-06.jpg",
+  "sabado_2026-12-05/MU8208/07_cozinha-07.jpg"
+ ],
+ "altText": [
+  "Capa com a piscina, o deck de madeira e a casa triplex no Del Lago, Barra da Tijuca, com texto de bairro, valor, suítes e código do imóvel",
+  "Piscina com deck de madeira, palmeiras e a casa triplex ao fundo no Del Lago, Barra da Tijuca",
+  "Fachada da casa triplex com pano de vidro, beiral de madeira e jardim com palmeiras no Del Lago, Barra da Tijuca",
+  "Área gourmet coberta com forro de madeira, mesa com cadeiras coloridas e bancada com banquetas no Del Lago, Barra da Tijuca",
+  "Sala de estar ampla com sofás claros, poltronas e piso de mármore no Del Lago, Barra da Tijuca",
+  "Sala multiambientes com estar, jantar ao fundo e cortinas claras no Del Lago, Barra da Tijuca",
+  "Sala de jantar com mesa de tampo branco e cadeiras claras, aberta para a sala íntima, no Del Lago, Barra da Tijuca",
+  "Cozinha com bancada escura, ilha com cooktop e coifa de inox e mesa de vidro no Del Lago, Barra da Tijuca"
+ ],
+ "familia": "B",
+ "estilo_abertura": "E",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/del-lago-casa-a-venda-na-barra-da-tijuca-mu8208/",
+ "c2s_ok_em": "2026-12-03",
+ "checagens": {
+  "c2s": "ATIVO em 03/12. R$ 7.950.000 (reconferir no dia 05/12)",
+  "repeticao": "checa_repeticao --dias 14 em 03/12: LIVRE",
+  "site": "pagina 200, checar_disponivel ok, preco do site R$ 7.950.000 igual ao C2S, bairro Barra da Tijuca no titulo e na localizacao, 480 m2 uteis e 650 m2 de terreno iguais na ficha e na descricao, sem contradicoes (coletor em 03/12)",
+  "capa_site": "vista a olho em 03/12 (foto da piscina, galeria 07), sem selo de vendido",
+  "excecao_minimo_fotos": "so existem 7 fotos reais da casa; a Ale AUTORIZOU a excecao ao minimo de 8 fotos em 03/12. Post com 7 fotos + capa escrita = 8 midias",
+  "aviso_vic": "ordem piscina-01 (capa sugerida, piscina + deck), fachada-02, gourmet-03, salas 04-05, jantar-06, cozinha-07; aviso de bolsa/casaco sobre a mesa na gourmet-03",
+  "auditoria": "7 de 7 fotos _insta usadas, todas 4:5 (1122x1402) redimensionadas inteiras para 1080x1350, sem faixa desfocada; capa escrita (arte_texto.py, molde capa_instagram) sobre a piscina-01 como 1a midia e a mesma foto limpa como 2a. audita_vic contra o site: 6 'editada' (diferenca 20 a 42); piscina-01 SEM PAR (13 inliers): angulo que nao existe na galeria do site (as 2 fotos de piscina do site sao de outro ponto); conferida a olho contra as fotos 07 e 08 do site: casinha branca com porta e vidro, espreguicadeiras, duas palmeiras, pufe amarelo, ponta obliqua da piscina e area gourmet batem [Inferencia: foto real de outro angulo; original nao localizado no Drive para comparar]. gourmet-03: a bolsa e o casaco que estao na foto do site NAO aparecem na entrega (mesa limpa, objeto solto removido, aceito pela 5.3), por isso a foto entrou. cozinha-07: garrafa sobre a mesa removida (aceito). Luz: externas com por do sol suave, internas neutras, sem amarelo forte. OBSERVACAO [Inferencia]: as originais do site sao horizontais e as entregas 4:5 mostram mais teto/ceu e mais piso/gramado que a foto do site (fachada-02, gourmet-03, sala-04, sala-05, jantar-06, cozinha-07), ou seja, a foto foi ampliada para cima e para baixo em vez de recortada; moveis e estrutura conferem com o site. Sem foto: suites, cinema, academia, sala de jogos e sauna (citados so nos Destaques, como constam nas comodidades da ficha)."
+ }
+}
