@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T13:50:00-03:00",
+ "gerado_em": "2026-12-03T14:50:00-03:00",
  "posts": [
   {
    "dateTime": "2026-12-03T06:30",
@@ -158,7 +158,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T12:00:00",
+   "dateTime": "2026-12-03T12:00",
    "tipo": "POST",
    "draft": false,
    "status": "PUBLISHED",
@@ -170,7 +170,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T12:00:00",
+   "dateTime": "2026-12-03T12:00",
    "tipo": "POST",
    "draft": false,
    "status": "PUBLISHED",
@@ -182,7 +182,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-03T12:15:00",
+   "dateTime": "2026-12-03T12:15",
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
@@ -194,7 +194,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T12:30:00",
+   "dateTime": "2026-12-03T12:30",
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
@@ -206,7 +206,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T13:00:00",
+   "dateTime": "2026-12-03T13:00",
    "tipo": "POST",
    "draft": false,
    "status": "PUBLISHED",
@@ -218,7 +218,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T13:00:00",
+   "dateTime": "2026-12-03T13:00",
    "tipo": "POST",
    "draft": false,
    "status": "PUBLISHED",
@@ -230,7 +230,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-03T13:30:00",
+   "dateTime": "2026-12-03T13:30",
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
@@ -242,43 +242,43 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T14:00:00",
+   "dateTime": "2026-12-03T14:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU6881",
    "local": "Pedra de Itaúna, Barra da Tijuca",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgfoS5xFEC0/",
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T14:00:00",
+   "dateTime": "2026-12-03T14:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU6881",
    "local": "Pedra de Itaúna, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7715126443805691156",
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-03T14:15:00",
+   "dateTime": "2026-12-03T14:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4044133716005195147",
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T15:00:00",
+   "dateTime": "2026-12-03T15:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -290,7 +290,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T15:00:00",
+   "dateTime": "2026-12-03T15:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -302,7 +302,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-03T15:15:00",
+   "dateTime": "2026-12-03T15:15",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -314,7 +314,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T16:00:00",
+   "dateTime": "2026-12-03T16:00",
    "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
@@ -326,7 +326,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T17:00:00",
+   "dateTime": "2026-12-03T17:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -338,7 +338,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T18:00:00",
+   "dateTime": "2026-12-03T18:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -350,7 +350,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T18:00:00",
+   "dateTime": "2026-12-03T18:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -362,7 +362,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-03T18:15:00",
+   "dateTime": "2026-12-03T18:15",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -374,7 +374,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T19:00:00",
+   "dateTime": "2026-12-03T19:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -386,7 +386,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T19:00:00",
+   "dateTime": "2026-12-03T19:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -398,7 +398,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-03T20:00:00",
+   "dateTime": "2026-12-03T20:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -410,7 +410,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T20:00:00",
+   "dateTime": "2026-12-03T20:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -422,7 +422,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-03T21:00:00",
+   "dateTime": "2026-12-03T21:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -434,7 +434,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T22:00:00",
+   "dateTime": "2026-12-03T22:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -446,7 +446,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T22:00:00",
+   "dateTime": "2026-12-03T22:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -458,7 +458,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T22:30:00",
+   "dateTime": "2026-12-03T22:30",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -470,7 +470,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T23:00:00",
+   "dateTime": "2026-12-03T23:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -734,7 +734,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T13:00:00",
+   "dateTime": "2026-12-04T13:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -746,7 +746,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T13:00:00",
+   "dateTime": "2026-12-04T13:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -758,7 +758,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-04T13:15:00",
+   "dateTime": "2026-12-04T13:15",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -770,7 +770,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T13:30:00",
+   "dateTime": "2026-12-04T13:30",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -782,7 +782,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T14:00:00",
+   "dateTime": "2026-12-04T14:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -794,7 +794,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T14:00:00",
+   "dateTime": "2026-12-04T14:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -806,7 +806,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-04T14:15:00",
+   "dateTime": "2026-12-04T14:15",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -818,7 +818,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T15:00:00",
+   "dateTime": "2026-12-04T15:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -830,7 +830,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T15:00:00",
+   "dateTime": "2026-12-04T15:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -842,7 +842,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-04T15:15:00",
+   "dateTime": "2026-12-04T15:15",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -854,7 +854,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T16:15:00",
+   "dateTime": "2026-12-04T16:15",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -866,7 +866,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T16:30:00",
+   "dateTime": "2026-12-04T16:30",
    "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
@@ -878,7 +878,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T18:00:00",
+   "dateTime": "2026-12-04T18:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -890,7 +890,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T18:00:00",
+   "dateTime": "2026-12-04T18:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -902,7 +902,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-04T19:00:00",
+   "dateTime": "2026-12-04T19:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -914,7 +914,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T19:00:00",
+   "dateTime": "2026-12-04T19:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -926,7 +926,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-04T19:15:00",
+   "dateTime": "2026-12-04T19:15",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -938,7 +938,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T20:00:00",
+   "dateTime": "2026-12-04T20:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -950,7 +950,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T21:00:00",
+   "dateTime": "2026-12-04T21:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -962,7 +962,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T21:00:00",
+   "dateTime": "2026-12-04T21:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -974,7 +974,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T22:00:00",
+   "dateTime": "2026-12-04T22:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -986,7 +986,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T22:30:00",
+   "dateTime": "2026-12-04T22:30",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -998,7 +998,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T23:00:00",
+   "dateTime": "2026-12-04T23:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
