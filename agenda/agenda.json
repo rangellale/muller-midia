@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T17:50:00-03:00",
+ "gerado_em": "2026-12-03T18:55:00-03:00",
  "posts": [
   {
    "dateTime": "2026-12-03T06:30",
@@ -341,36 +341,36 @@
    "dateTime": "2026-12-03T18:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "Sem lazer, com localização: muitos não têm lazer, e o Muller vê atrair quem quer casa bem cuidada, em bom local e por um valor razoável.",
    "midias": [],
    "n_midias": 6,
-   "url": "",
+   "url": "https://www.instagram.com/p/DggDpvGlPeN/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-03T18:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "Sem lazer, com localização: muitos não têm lazer, e o Muller vê atrair quem quer casa bem cuidada, em bom local e por um valor razoável.",
    "midias": [],
    "n_midias": 6,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7715187058314169652",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-03T18:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4044252839735176287",
    "rede": "instagram"
   },
   {
