@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T18:55:00-03:00",
+ "gerado_em": "2026-12-03T19:55:00-03:00",
  "posts": [
   {
    "dateTime": "2026-12-03T06:30",
@@ -39,18 +39,6 @@
   },
   {
    "dateTime": "2026-12-03T08:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4043946835331984568",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-03T08:00",
    "tipo": "POST",
    "draft": false,
    "status": "PUBLISHED",
@@ -59,6 +47,18 @@
    "midias": [],
    "n_midias": 14,
    "url": "https://www.instagram.com/p/Dge_KOUlH6W/",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-03T08:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4043946835331984568",
    "rede": "instagram"
   },
   {
@@ -377,24 +377,24 @@
    "dateTime": "2026-12-03T19:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7611",
    "local": "Jardim do Itanhangá, Itanhangá",
    "midias": [],
    "n_midias": 13,
-   "url": "",
+   "url": "https://www.instagram.com/p/DggKS0HlEkA/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-03T19:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7611",
    "local": "Jardim do Itanhangá, Itanhangá",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7715201864685407508",
    "rede": "tiktok"
   },
   {
@@ -579,18 +579,6 @@
   },
   {
    "dateTime": "2026-12-04T09:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-04T09:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -598,6 +586,18 @@
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
    "n_midias": 12,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-04T09:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1010,6 +1010,30 @@
    "rede": "instagram"
   },
   {
+   "dateTime": "2026-12-05T07:30",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-05T07:45",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
    "dateTime": "2026-12-05T08:00",
    "tipo": "POST",
    "draft": false,
@@ -1022,6 +1046,30 @@
    "rede": "instagram"
   },
   {
+   "dateTime": "2026-12-05T08:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-05T08:30",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
    "dateTime": "2026-12-05T09:00",
    "tipo": "POST",
    "draft": false,
@@ -1030,6 +1078,18 @@
    "local": "Village Marapendi",
    "midias": [],
    "n_midias": 12,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-05T09:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1058,6 +1118,18 @@
    "rede": "instagram"
   },
   {
+   "dateTime": "2026-12-05T10:15",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
    "dateTime": "2026-12-05T10:30",
    "tipo": "POST",
    "draft": false,
@@ -1082,6 +1154,18 @@
    "rede": "instagram"
   },
   {
+   "dateTime": "2026-12-05T11:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
    "dateTime": "2026-12-05T12:00",
    "tipo": "POST",
    "draft": false,
@@ -1094,6 +1178,18 @@
    "rede": "instagram"
   },
   {
+   "dateTime": "2026-12-05T12:30",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
    "dateTime": "2026-12-05T13:00",
    "tipo": "POST",
    "draft": false,
@@ -1102,6 +1198,18 @@
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 11,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-05T13:30",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1126,6 +1234,18 @@
    "local": "Green Coast, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 11,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-05T16:15",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1166,6 +1286,18 @@
    "rede": "instagram"
   },
   {
+   "dateTime": "2026-12-05T20:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9947",
+   "local": "Art Life, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 14,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
    "dateTime": "2026-12-05T21:00",
    "tipo": "POST",
    "draft": false,
@@ -1186,6 +1318,18 @@
    "local": "Santa Marina, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-05T22:30",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1330,6 +1474,18 @@
    "local": "Del Lago, Barra da Tijuca",
    "midias": [],
    "n_midias": 9,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-06T21:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9978",
+   "local": "Art Life",
+   "midias": [],
+   "n_midias": 11,
    "url": "",
    "rede": "instagram"
   },
