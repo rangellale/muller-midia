@@ -18,7 +18,19 @@
   "domingo_2026-12-06/MU9978/10_quarto.jpg",
   "domingo_2026-12-06/MU9978/11_banheiro-suite.jpg"
  ],
- "midias_urls_raw_sha": "PREENCHER",
+ "midias_urls_raw_sha": [
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/01_capa_texto.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/02_piscina-fachada.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/03_gourmet-piscina.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/04_sala-estar.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/05_jantar.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/06_cozinha.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/07_sala-tv.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/08_suite-master.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/09_suite.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/10_quarto.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/11_banheiro-suite.jpg"
+ ],
  "mediaAltText": [
   "Capa com a fachada e a piscina da casa no Art Life, com texto do condomínio, valor e código do imóvel",
   "Fachada com varanda de vidro, área gourmet coberta, rede amarela e piscina verde-água com deck no Art Life",
