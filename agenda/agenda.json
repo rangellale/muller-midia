@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T07:47:00",
+ "gerado_em": "2026-12-03T08:47:00",
  "posts": [
   {
    "dateTime": "2026-12-03T06:30:00",
@@ -39,26 +39,26 @@
   },
   {
    "dateTime": "2026-12-03T08:00:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU6641",
-   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 14,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-03T08:00:00",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4043946835331984568",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-03T08:00:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "MU6641",
+   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 14,
+   "url": "https://www.instagram.com/p/Dge_KOUlH6W/",
    "rede": "instagram"
   },
   {
@@ -129,7 +129,7 @@
    "codigo": "",
    "local": "",
    "midias": [],
-   "n_midias": 5,
+   "n_midias": 7,
    "url": "",
    "rede": "instagram"
   },
@@ -271,7 +271,7 @@
    "draft": false,
    "status": "PENDING",
    "codigo": "",
-   "local": "",
+   "local": "Sem lazer, com localização: muitos não têm lazer, e o Muller vê atrair quem quer casa bem cuidada, em bom local e por um valor razoável.",
    "midias": [],
    "n_midias": 6,
    "url": "",
@@ -399,18 +399,6 @@
   },
   {
    "dateTime": "2026-12-04T09:00:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9269",
-   "local": "Rio Mar, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 12,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-04T09:00:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -418,6 +406,18 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-04T09:00:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9269",
+   "local": "Rio Mar, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -559,7 +559,7 @@
    "draft": false,
    "status": "PENDING",
    "codigo": "",
-   "local": "",
+   "local": "Só quer um condomínio: tem comprador que só olha casa em um condomínio específico. Por isso a gente anuncia com o nome do condomínio e do bairro por extenso.",
    "midias": [],
    "n_midias": 6,
    "url": "",
