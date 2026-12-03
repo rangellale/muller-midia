@@ -1,0 +1,49 @@
+{
+ "slot": "2026-12-06T08:00:00-03:00",
+ "codigo": "MU9471",
+ "preco": 3000000,
+ "condominio": "Quintas do Pontal",
+ "bairro": "Recreio dos Bandeirantes",
+ "texto": "Casa à venda no Quintas do Pontal, Recreio dos Bandeirantes\n\nComece pela rede na varanda. O resto da casa foi se arrumando em volta dela: piscina com deck, quintal gramado e uma sala clara, de janelas para o verde.\n\nCasa triplex no condomínio Quintas do Pontal, no Recreio dos Bandeirantes, com 4 suítes, 4 vagas e 257 m² de área útil em terreno de 600 m². Na nossa leitura, é casa para a família que quer espaço do lado de fora sem abrir mão de uma rotina prática do lado de dentro.\n\n✨ Destaques:\n✔️ 4 suítes\n✔️ Piscina\n✔️ Quintal gramado\n✔️ Varandas\n✔️ Terreno de 600 m²\n✔️ 4 vagas na garagem\n\n💰 R$ 3.000.000\n📍 Quintas do Pontal, Recreio dos Bandeirantes\n🔑 Cód. MU9471\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #quintasdopontal #recreiodosbandeirantes #casaavenda #casatriplex",
+ "midias": [
+  "domingo_2026-12-06/MU9471/01_piscina-01.jpg",
+  "domingo_2026-12-06/MU9471/02_fachada-02.jpg",
+  "domingo_2026-12-06/MU9471/03_quintal-04.jpg",
+  "domingo_2026-12-06/MU9471/04_quintal-05.jpg",
+  "domingo_2026-12-06/MU9471/05_sala-06.jpg",
+  "domingo_2026-12-06/MU9471/06_sala-07.jpg",
+  "domingo_2026-12-06/MU9471/07_jantar-08.jpg",
+  "domingo_2026-12-06/MU9471/08_jantar-09.jpg",
+  "domingo_2026-12-06/MU9471/09_cozinha-10.jpg",
+  "domingo_2026-12-06/MU9471/10_quarto-12.jpg",
+  "domingo_2026-12-06/MU9471/11_varanda-13.jpg",
+  "domingo_2026-12-06/MU9471/12_varanda-14.jpg"
+ ],
+ "altText": [
+  "Piscina com cascata e deck de madeira cercada de vegetação no Quintas do Pontal, Recreio dos Bandeirantes",
+  "Fachada da casa triplex com varandas e cerca viva no Quintas do Pontal, Recreio dos Bandeirantes",
+  "Quintal gramado com espreguiçadeiras e a varanda da casa ao lado no Quintas do Pontal, Recreio dos Bandeirantes",
+  "Quintal gramado com mesa redonda e cadeiras, com vista para as montanhas, no Quintas do Pontal, Recreio dos Bandeirantes",
+  "Sala de estar com sofá em L, mesa de centro branca e TV no Quintas do Pontal, Recreio dos Bandeirantes",
+  "Sala de estar com sofá claro, almofadas e cortinas brancas no Quintas do Pontal, Recreio dos Bandeirantes",
+  "Sala de jantar com mesa de vidro, cadeiras estofadas e lustre de cristal no Quintas do Pontal, Recreio dos Bandeirantes",
+  "Sala de jantar integrada ao estar, com piso de madeira e escada ao fundo, no Quintas do Pontal, Recreio dos Bandeirantes",
+  "Cozinha com armários brancos, fogão de inox e mesa redonda de vidro no Quintas do Pontal, Recreio dos Bandeirantes",
+  "Suíte com cama de casal, TV e sofá no Quintas do Pontal, Recreio dos Bandeirantes",
+  "Varanda com mesa redonda de vidro e cadeiras azuis no Quintas do Pontal, Recreio dos Bandeirantes",
+  "Varanda com rede e sofá redondo, de frente para o verde, no Quintas do Pontal, Recreio dos Bandeirantes"
+ ],
+ "familia": "A",
+ "estilo_abertura": "C",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/triplex-de-alto-padrao-exclusivo-com-4-suitesmu9471/",
+ "c2s_ok_em": "2026-12-03",
+ "checagens": {
+  "c2s": "ATIVO em 03/12. R$ 3.000.000 (reconferir no dia 06/12)",
+  "repeticao": "checa_repeticao --dias 14 em 03/12 deu saida 3: feed_2026-11-19_4casas_recreio (casa embutida no post de 4 casas de 19/11 18h). Em 06/12 serao 17 dias; a casa nunca teve post proprio no feed. Montado mesmo assim para decisao de quem agenda.",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, bairro do site igual ao da ficha, sem contradicoes (coletor em 03/12)",
+  "capa_site": "vista a olho em 03/12, sem selo de vendido",
+  "aviso_vic": "14 fotos, fim de tarde suave, capa sugerida piscina-01; fachada-03 com muito asfalto (ela mesma avisou); plugin completou teto/piso nas fotos horizontais",
+  "auditoria": "12 fotos escolhidas das 14 entregues em 02/12, todas 4:5 (1122x1402) redimensionadas inteiras para 1080x1350, uma luz so (fim de tarde suave, sem laranja forte), sem faixa desfocada. audita_vic contra o site: 14 de 14 'editada' (diferenca 19 a 38). Fora: fachada-03 (muito asfalto, casa pequena; aviso da Vic), quarto-11 (ficou a suite-12, mais ampla), e os 2 _insta antigos 20250812_* (repetem sala-07 e piscina-01). Ordem: capa piscina-01, depois fachada, quintais e interiores. Sem foto: banheiros, escritorio. Ressalva: fachada-02 tem bastante asfalto em primeiro plano (a palavra PARE pintada na rua). 'Suite master' consta na ficha; a suite-12 nao esta identificada como master, entao o texto diz so 'suite'."
+ }
+}
