@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-03T11:50:00",
+ "gerado_em": "2026-12-03T12:50:00-03:00",
  "posts": [
   {
-   "dateTime": "2026-12-03T06:30:00",
+   "dateTime": "2026-12-03T06:30",
    "tipo": "POST",
    "draft": false,
    "status": "PUBLISHED",
@@ -14,7 +14,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T07:30:00",
+   "dateTime": "2026-12-03T07:30",
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
@@ -26,7 +26,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T07:45:00",
+   "dateTime": "2026-12-03T07:45",
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
@@ -38,19 +38,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T08:00:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU6641",
-   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 14,
-   "url": "https://www.instagram.com/p/Dge_KOUlH6W/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-03T08:00:00",
+   "dateTime": "2026-12-03T08:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
@@ -62,19 +50,19 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T09:00:00",
+   "dateTime": "2026-12-03T08:00",
    "tipo": "POST",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": "MU7344",
-   "local": "Art Life, Recreio dos Bandeirantes",
+   "codigo": "MU6641",
+   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 12,
-   "url": "https://www.instagram.com/p/DgfFp4AFLa2/",
+   "n_midias": 14,
+   "url": "https://www.instagram.com/p/Dge_KOUlH6W/",
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T09:00:00",
+   "dateTime": "2026-12-03T09:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
@@ -86,7 +74,19 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T09:15:00",
+   "dateTime": "2026-12-03T09:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "MU7344",
+   "local": "Art Life, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 12,
+   "url": "https://www.instagram.com/p/DgfFp4AFLa2/",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-03T09:15",
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
@@ -98,7 +98,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T10:00:00",
+   "dateTime": "2026-12-03T10:00",
    "tipo": "POST",
    "draft": false,
    "status": "PUBLISHED",
@@ -110,7 +110,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T10:15:00",
+   "dateTime": "2026-12-03T10:15",
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
@@ -122,7 +122,19 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T11:00:00",
+   "dateTime": "2026-12-03T10:30",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 0,
+   "url": "",
+   "rede": "gmb"
+  },
+  {
+   "dateTime": "2026-12-03T11:00",
    "tipo": "POST",
    "draft": false,
    "status": "PUBLISHED",
@@ -134,7 +146,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-03T11:15:00",
+   "dateTime": "2026-12-03T11:15",
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
@@ -149,48 +161,48 @@
    "dateTime": "2026-12-03T12:00:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9815",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": "https://www.instagram.com/p/Dgfa17DlB_-/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-03T12:00:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9815",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7715096622102760725",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-03T12:15:00",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4044072750967211150",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-03T12:30:00",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4044079576035825766",
    "rede": "instagram"
   },
   {
@@ -470,7 +482,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T06:30:00",
+   "dateTime": "2026-12-04T06:30",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -482,7 +494,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T06:30:00",
+   "dateTime": "2026-12-04T06:30",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -494,7 +506,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-04T07:30:00",
+   "dateTime": "2026-12-04T07:30",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -506,7 +518,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T07:45:00",
+   "dateTime": "2026-12-04T07:45",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -518,7 +530,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T08:00:00",
+   "dateTime": "2026-12-04T08:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -530,7 +542,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T08:00:00",
+   "dateTime": "2026-12-04T08:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -542,7 +554,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T08:00:00",
+   "dateTime": "2026-12-04T08:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -554,7 +566,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-04T08:30:00",
+   "dateTime": "2026-12-04T08:30",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -566,7 +578,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T09:00:00",
+   "dateTime": "2026-12-04T09:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -578,7 +590,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T09:00:00",
+   "dateTime": "2026-12-04T09:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -590,7 +602,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T09:00:00",
+   "dateTime": "2026-12-04T09:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -602,7 +614,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-04T09:15:00",
+   "dateTime": "2026-12-04T09:15",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -614,7 +626,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T10:00:00",
+   "dateTime": "2026-12-04T10:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -626,7 +638,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T10:00:00",
+   "dateTime": "2026-12-04T10:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -638,7 +650,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-04T10:15:00",
+   "dateTime": "2026-12-04T10:15",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -650,7 +662,19 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T11:00:00",
+   "dateTime": "2026-12-04T10:30",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 0,
+   "url": "",
+   "rede": "gmb"
+  },
+  {
+   "dateTime": "2026-12-04T11:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -662,7 +686,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T11:00:00",
+   "dateTime": "2026-12-04T11:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -674,7 +698,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-04T12:00:00",
+   "dateTime": "2026-12-04T12:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -686,7 +710,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-04T12:00:00",
+   "dateTime": "2026-12-04T12:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -698,7 +722,7 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-04T12:30:00",
+   "dateTime": "2026-12-04T12:30",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -883,7 +907,7 @@
    "draft": false,
    "status": "PENDING",
    "codigo": "",
-   "local": "",
+   "local": "Só quer um condomínio: tem comprador que só olha casa em um condomínio específico. Por isso a gente anuncia com o nome do condomínio e do bairro por extenso.",
    "midias": [],
    "n_midias": 6,
    "url": "",
@@ -895,7 +919,7 @@
    "draft": false,
    "status": "PENDING",
    "codigo": "",
-   "local": "",
+   "local": "Só quer um condomínio: tem comprador que só olha casa em um condomínio específico. Por isso a gente anuncia com o nome do condomínio e do bairro por extenso.",
    "midias": [],
    "n_midias": 6,
    "url": "",
@@ -986,7 +1010,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T08:00:00",
+   "dateTime": "2026-12-05T08:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -998,7 +1022,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T09:00:00",
+   "dateTime": "2026-12-05T09:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1010,7 +1034,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T09:30:00",
+   "dateTime": "2026-12-05T09:30",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -1022,7 +1046,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T10:00:00",
+   "dateTime": "2026-12-05T10:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1034,7 +1058,19 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T11:00:00",
+   "dateTime": "2026-12-05T10:30",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 0,
+   "url": "",
+   "rede": "gmb"
+  },
+  {
+   "dateTime": "2026-12-05T11:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1046,7 +1082,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T12:00:00",
+   "dateTime": "2026-12-05T12:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1058,7 +1094,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T13:00:00",
+   "dateTime": "2026-12-05T13:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1070,7 +1106,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T14:00:00",
+   "dateTime": "2026-12-05T14:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1082,7 +1118,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T15:00:00",
+   "dateTime": "2026-12-05T15:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1094,7 +1130,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T17:15:00",
+   "dateTime": "2026-12-05T17:15",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -1106,7 +1142,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T18:00:00",
+   "dateTime": "2026-12-05T18:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1118,7 +1154,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T19:00:00",
+   "dateTime": "2026-12-05T19:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1130,7 +1166,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T21:00:00",
+   "dateTime": "2026-12-05T21:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1142,7 +1178,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T22:00:00",
+   "dateTime": "2026-12-05T22:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1154,7 +1190,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-06T08:00:00",
+   "dateTime": "2026-12-06T08:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1166,7 +1202,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-06T09:00:00",
+   "dateTime": "2026-12-06T09:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1178,7 +1214,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-06T10:00:00",
+   "dateTime": "2026-12-06T10:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1190,7 +1226,19 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-06T11:00:00",
+   "dateTime": "2026-12-06T10:30",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 0,
+   "url": "",
+   "rede": "gmb"
+  },
+  {
+   "dateTime": "2026-12-06T11:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1202,7 +1250,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-06T13:00:00",
+   "dateTime": "2026-12-06T13:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1214,7 +1262,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-06T15:00:00",
+   "dateTime": "2026-12-06T15:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1226,7 +1274,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-06T16:30:00",
+   "dateTime": "2026-12-06T16:30",
    "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
@@ -1238,7 +1286,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-06T16:45:00",
+   "dateTime": "2026-12-06T16:45",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -1250,7 +1298,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-06T18:00:00",
+   "dateTime": "2026-12-06T18:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1262,7 +1310,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-06T20:00:00",
+   "dateTime": "2026-12-06T20:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1274,7 +1322,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-06T22:00:00",
+   "dateTime": "2026-12-06T22:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1286,7 +1334,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-06T23:00:00",
+   "dateTime": "2026-12-06T23:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
