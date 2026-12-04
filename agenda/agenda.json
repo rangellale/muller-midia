@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T15:51",
+ "gerado_em": "2026-12-04T16:55",
  "posts": [
   {
    "dateTime": "2026-12-04T06:30",
@@ -377,24 +377,24 @@
    "dateTime": "2026-12-04T16:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4044917237164106831",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-04T16:30",
    "tipo": "REEL",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9363",
    "local": "Village Marapendi, Barra da Tijuca",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/reel/Dgiddr0qLJs/",
    "rede": "instagram"
   },
   {
@@ -822,24 +822,24 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU8639",
-   "local": "Vivendas do Sol, Recreio dos Bandeirantes",
+   "codigo": "",
+   "local": "",
    "midias": [],
-   "n_midias": 11,
+   "n_midias": 6,
    "url": "",
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T13:00",
-   "tipo": "POST",
+   "dateTime": "2026-12-05T13:15",
+   "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU8639",
-   "local": "Vivendas do Sol, Recreio dos Bandeirantes",
+   "codigo": "",
+   "local": "",
    "midias": [],
-   "n_midias": 10,
+   "n_midias": 1,
    "url": "",
-   "rede": "tiktok"
+   "rede": "instagram"
   },
   {
    "dateTime": "2026-12-05T13:30",
@@ -1479,7 +1479,7 @@
   },
   {
    "dateTime": "2026-12-06T16:30",
-   "tipo": "POST",
+   "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
    "codigo": "MU9977",
@@ -1898,6 +1898,30 @@
    "rede": "instagram"
   },
   {
+   "dateTime": "2026-12-07T15:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU8639",
+   "local": "Vivendas do Sol, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 11,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-07T15:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU8639",
+   "local": "Vivendas do Sol, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 10,
+   "url": "",
+   "rede": "tiktok"
+  },
+  {
    "dateTime": "2026-12-07T15:15",
    "tipo": "STORY",
    "draft": false,
@@ -2040,138 +2064,6 @@
    "n_midias": 1,
    "url": "",
    "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-18T06:30",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9062",
-   "local": "Del Lago, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 13,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-18T06:35",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9062",
-   "local": "Del Lago, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 10,
-   "url": "",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-18T15:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU7447",
-   "local": "Pedra de Itaúna, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 12,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-18T15:05",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU7447",
-   "local": "Pedra de Itaúna, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 10,
-   "url": "",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-18T20:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "Art Life, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 8,
-   "url": "",
-   "rede": "instagram",
-   "codigos": [
-    "MU8460",
-    "MU8710",
-    "MU9310",
-    "MU8818"
-   ]
-  },
-  {
-   "dateTime": "2026-12-18T20:05",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "Art Life, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 8,
-   "url": "",
-   "rede": "tiktok",
-   "codigos": [
-    "MU8460",
-    "MU8710",
-    "MU9310",
-    "MU8818"
-   ]
-  },
-  {
-   "dateTime": "2026-12-19T08:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU6900",
-   "local": "Village Marapendi",
-   "midias": [],
-   "n_midias": 13,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-19T08:05",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU6900",
-   "local": "Village Marapendi",
-   "midias": [],
-   "n_midias": 10,
-   "url": "",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-20T13:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9310",
-   "local": "Art Life, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 13,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-20T13:05",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9310",
-   "local": "Art Life, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 10,
-   "url": "",
-   "rede": "tiktok"
   }
  ]
 }
