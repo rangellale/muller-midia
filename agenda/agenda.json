@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T16:55",
+ "gerado_em": "2026-12-04T17:55",
  "posts": [
   {
    "dateTime": "2026-12-04T06:30",
@@ -401,12 +401,12 @@
    "dateTime": "2026-12-04T17:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4044947420248127504",
    "rede": "instagram"
   },
   {
@@ -651,18 +651,6 @@
   },
   {
    "dateTime": "2026-12-05T09:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU6900",
-   "local": "Village Marapendi",
-   "midias": [],
-   "n_midias": 12,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-05T09:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -670,6 +658,18 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-05T09:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU6900",
+   "local": "Village Marapendi",
+   "midias": [],
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1023,6 +1023,18 @@
   },
   {
    "dateTime": "2026-12-05T21:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-05T21:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1034,7 +1046,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T21:00",
+   "dateTime": "2026-12-05T22:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -1054,18 +1066,6 @@
    "local": "Santa Marina, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-05T22:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1155,18 +1155,6 @@
   },
   {
    "dateTime": "2026-12-06T08:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9471",
-   "local": "Quintas do Pontal, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 12,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-06T08:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -1174,6 +1162,18 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-06T08:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9471",
+   "local": "Quintas do Pontal, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1191,18 +1191,6 @@
   },
   {
    "dateTime": "2026-12-06T09:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9898",
-   "local": "Santa Monica Classic, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 9,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-06T09:00",
    "tipo": "STORY",
    "draft": true,
    "status": "PENDING",
@@ -1210,6 +1198,18 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-06T09:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9898",
+   "local": "Santa Monica Classic, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 9,
    "url": "",
    "rede": "instagram"
   },
@@ -1275,18 +1275,6 @@
   },
   {
    "dateTime": "2026-12-06T11:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9568",
-   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 11,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-06T11:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -1294,6 +1282,18 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-06T11:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9568",
+   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 11,
    "url": "",
    "rede": "instagram"
   },
@@ -1575,6 +1575,18 @@
   },
   {
    "dateTime": "2026-12-06T21:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-06T21:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1586,7 +1598,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-06T21:00",
+   "dateTime": "2026-12-06T22:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -1606,18 +1618,6 @@
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
    "n_midias": 13,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-06T22:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1652,6 +1652,30 @@
    "status": "PENDING",
    "codigo": "MU9850",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 10,
+   "url": "",
+   "rede": "tiktok"
+  },
+  {
+   "dateTime": "2026-12-07T06:30",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU7244",
+   "local": "Alphaville, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 13,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-07T06:35",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU7244",
+   "local": "Alphaville, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
    "url": "",
@@ -1707,18 +1731,6 @@
   },
   {
    "dateTime": "2026-12-07T09:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9837",
-   "local": "Maramar, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 12,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T09:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -1726,6 +1738,18 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-07T09:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9837",
+   "local": "Maramar, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1848,6 +1872,30 @@
    "n_midias": 1,
    "url": "",
    "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-07T13:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9770",
+   "local": "Condomínio Mansões, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 13,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-07T13:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9770",
+   "local": "Condomínio Mansões, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 10,
+   "url": "",
+   "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-07T13:30",
@@ -1982,16 +2030,28 @@
    "rede": "tiktok"
   },
   {
-   "dateTime": "2026-12-07T21:00",
+   "dateTime": "2026-12-07T20:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU7093",
-   "local": "Crystal Lake, Barra da Tijuca",
+   "codigo": "",
+   "local": "",
    "midias": [],
    "n_midias": 13,
    "url": "",
    "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-07T20:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 9,
+   "url": "",
+   "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-07T21:00",
@@ -2002,6 +2062,18 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-07T21:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU7093",
+   "local": "Crystal Lake, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 13,
    "url": "",
    "rede": "instagram"
   },
