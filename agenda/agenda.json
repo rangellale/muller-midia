@@ -1166,6 +1166,18 @@
    "rede": "instagram"
   },
   {
+   "dateTime": "2026-12-06T09:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU8371",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
    "dateTime": "2026-12-06T09:15",
    "tipo": "STORY",
    "draft": false,
