@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T16:55",
+ "gerado_em": "2026-12-05T17:55",
  "posts": [
   {
    "dateTime": "2026-12-04T06:30",
@@ -926,27 +926,27 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T16:30",
+   "dateTime": "2026-12-05T17:00",
    "tipo": "REEL",
    "draft": false,
-   "status": "ERROR",
+   "status": "PUBLISHED",
    "codigo": "MU307052",
-   "local": "",
+   "local": "La Spezia, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/reel/DglGHZPhbUd/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-05T17:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4045672654492166024",
    "rede": "instagram"
   },
   {
@@ -1023,18 +1023,6 @@
   },
   {
    "dateTime": "2026-12-05T21:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-05T21:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1044,6 +1032,18 @@
    "n_midias": 10,
    "url": "",
    "rede": "tiktok"
+  },
+  {
+   "dateTime": "2026-12-05T21:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
   },
   {
    "dateTime": "2026-12-05T22:00",
@@ -1155,18 +1155,6 @@
   },
   {
    "dateTime": "2026-12-06T08:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9471",
-   "local": "Quintas do Pontal, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 12,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-06T08:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -1174,6 +1162,18 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-06T08:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9471",
+   "local": "Quintas do Pontal, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1203,18 +1203,6 @@
   },
   {
    "dateTime": "2026-12-06T09:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9898",
-   "local": "Santa Monica Classic, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 9,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-06T09:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -1234,6 +1222,18 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-06T09:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9898",
+   "local": "Santa Monica Classic, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 9,
    "url": "",
    "rede": "instagram"
   },
@@ -1311,18 +1311,6 @@
   },
   {
    "dateTime": "2026-12-06T11:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU50993",
-   "local": "Gleba A, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 12,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-06T11:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -1330,6 +1318,18 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-06T11:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU50993",
+   "local": "Gleba A, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1515,7 +1515,7 @@
   },
   {
    "dateTime": "2026-12-06T16:30",
-   "tipo": "POST",
+   "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
    "codigo": "MU9977",
@@ -1611,6 +1611,18 @@
   },
   {
    "dateTime": "2026-12-06T21:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-06T21:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1622,7 +1634,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-06T21:00",
+   "dateTime": "2026-12-06T22:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -1642,18 +1654,6 @@
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
    "n_midias": 13,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-06T22:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
