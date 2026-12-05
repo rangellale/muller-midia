@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T12:55",
+ "gerado_em": "2026-12-05T13:55",
  "posts": [
   {
    "dateTime": "2026-12-04T06:30",
@@ -603,18 +603,6 @@
   },
   {
    "dateTime": "2026-12-05T08:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4045394820248652769",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-05T08:00",
    "tipo": "POST",
    "draft": false,
    "status": "PUBLISHED",
@@ -623,6 +611,18 @@
    "midias": [],
    "n_midias": 12,
    "url": "https://www.instagram.com/p/DgkIgvkjZVH/",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-05T08:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4045394820248652769",
    "rede": "instagram"
   },
   {
@@ -639,18 +639,6 @@
   },
   {
    "dateTime": "2026-12-05T09:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4045424905326937253",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-05T09:00",
    "tipo": "POST",
    "draft": false,
    "status": "PUBLISHED",
@@ -659,6 +647,18 @@
    "midias": [],
    "n_midias": 12,
    "url": "https://www.instagram.com/p/DgkPSEQDU2Q/",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-05T09:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4045424905326937253",
    "rede": "instagram"
   },
   {
@@ -809,36 +809,36 @@
    "dateTime": "2026-12-05T13:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 6,
-   "url": "",
+   "url": "https://www.instagram.com/p/Dgkq05_jcTP/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-05T13:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4045551398619179415",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-05T13:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4045559599974449993",
    "rede": "instagram"
   },
   {
@@ -1216,7 +1216,7 @@
   {
    "dateTime": "2026-12-06T09:00",
    "tipo": "STORY",
-   "draft": true,
+   "draft": false,
    "status": "PENDING",
    "codigo": "",
    "local": "",
@@ -1228,7 +1228,7 @@
   {
    "dateTime": "2026-12-06T09:00",
    "tipo": "STORY",
-   "draft": false,
+   "draft": true,
    "status": "PENDING",
    "codigo": "",
    "local": "",
@@ -1311,18 +1311,6 @@
   },
   {
    "dateTime": "2026-12-06T11:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-06T11:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1330,6 +1318,18 @@
    "local": "Gleba A, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 12,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-06T11:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
