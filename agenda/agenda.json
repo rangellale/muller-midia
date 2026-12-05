@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T15:55",
+ "gerado_em": "2026-12-05T16:55",
  "posts": [
   {
    "dateTime": "2026-12-04T06:30",
@@ -917,19 +917,19 @@
    "dateTime": "2026-12-05T16:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4045641987740056816",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-05T16:30",
    "tipo": "REEL",
    "draft": false,
-   "status": "PENDING",
+   "status": "ERROR",
    "codigo": "MU307052",
    "local": "",
    "midias": [],
