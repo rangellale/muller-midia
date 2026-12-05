@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T09:55",
+ "gerado_em": "2026-12-05T13:49",
  "posts": [
   {
    "dateTime": "2026-12-04T06:30",
@@ -561,7 +561,7 @@
    "codigo": "MU9779",
    "local": "Blue Houses, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 13,
    "url": "https://www.instagram.com/p/Dgj9rZkG77e/",
    "rede": "instagram"
   },
@@ -573,7 +573,7 @@
    "codigo": "MU9779",
    "local": "Blue Houses, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7715750070867479829",
    "rede": "tiktok"
   },
@@ -603,18 +603,6 @@
   },
   {
    "dateTime": "2026-12-05T08:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU6932",
-   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 0,
-   "url": "https://www.instagram.com/p/DgkIgvkjZVH/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-05T08:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
@@ -623,6 +611,18 @@
    "midias": [],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4045394820248652769",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-05T08:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "MU6932",
+   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 12,
+   "url": "https://www.instagram.com/p/DgkIgvkjZVH/",
    "rede": "instagram"
   },
   {
@@ -635,18 +635,6 @@
    "midias": [],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4045408243634949427",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-05T09:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU6900",
-   "local": "Village Marapendi",
-   "midias": [],
-   "n_midias": 0,
-   "url": "https://www.instagram.com/p/DgkPSEQDU2Q/",
    "rede": "instagram"
   },
   {
@@ -669,7 +657,19 @@
    "codigo": "MU6900",
    "local": "Village Marapendi",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 12,
+   "url": "https://www.instagram.com/p/DgkPSEQDU2Q/",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-05T09:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "MU6900",
+   "local": "Village Marapendi",
+   "midias": [],
+   "n_midias": 10,
    "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7715789790192389397",
    "rede": "tiktok"
   },
@@ -686,39 +686,51 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T10:00",
-   "tipo": "POST",
+   "dateTime": "2026-12-05T09:30",
+   "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9519",
-   "local": "Pedra de Itaúna, Barra da Tijuca",
+   "status": "PUBLISHED",
+   "codigo": "",
+   "local": "",
    "midias": [],
-   "n_midias": 0,
-   "url": "",
+   "n_midias": 1,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4045438345814767700",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-05T10:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9519",
    "local": "Pedra de Itaúna, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
-   "url": "",
+   "n_midias": 11,
+   "url": "https://www.instagram.com/p/DgkV82MjVX2/",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-05T10:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "MU9519",
+   "local": "Pedra de Itaúna, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 10,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7715805267337743668",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-05T10:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4045460790359146328",
    "rede": "instagram"
   },
   {
@@ -729,7 +741,7 @@
    "codigo": "MU8208",
    "local": "Del Lago, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 8,
    "url": "",
    "rede": "instagram"
   },
@@ -753,7 +765,7 @@
    "codigo": "MU8208",
    "local": "Del Lago, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 8,
    "url": "",
    "rede": "tiktok"
   },
@@ -765,7 +777,7 @@
    "codigo": "MU9560",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -777,7 +789,7 @@
    "codigo": "MU9560",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
@@ -801,7 +813,7 @@
    "codigo": "",
    "local": "",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 6,
    "url": "",
    "rede": "instagram"
   },
@@ -837,7 +849,7 @@
    "codigo": "MU9732",
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 11,
    "url": "",
    "rede": "instagram"
   },
@@ -849,7 +861,7 @@
    "codigo": "MU9732",
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
@@ -873,7 +885,7 @@
    "codigo": "MU8831",
    "local": "Green Coast, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 11,
    "url": "",
    "rede": "instagram"
   },
@@ -885,7 +897,7 @@
    "codigo": "MU8831",
    "local": "Green Coast, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
@@ -914,18 +926,6 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-05T16:30",
-   "tipo": "REEL",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU307052",
-   "local": "Reel no Buffer (fora do Metricool)",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
    "dateTime": "2026-12-05T17:15",
    "tipo": "STORY",
    "draft": false,
@@ -945,7 +945,7 @@
    "codigo": "MU7749",
    "local": "Santa Monica Jardins, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 13,
    "url": "",
    "rede": "instagram"
   },
@@ -957,7 +957,7 @@
    "codigo": "MU7749",
    "local": "Santa Monica Jardins, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
@@ -969,7 +969,7 @@
    "codigo": "MU9768",
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 9,
    "url": "",
    "rede": "instagram"
   },
@@ -981,7 +981,7 @@
    "codigo": "MU9947",
    "local": "Art Life, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 14,
    "url": "",
    "rede": "instagram"
   },
@@ -993,21 +993,9 @@
    "codigo": "MU9947",
    "local": "Art Life, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-05T21:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU7238",
-   "local": "Jardim do Itanhangá, Itanhangá",
-   "midias": [],
-   "n_midias": 0,
-   "url": "",
-   "rede": "instagram"
   },
   {
    "dateTime": "2026-12-05T21:00",
@@ -1029,7 +1017,19 @@
    "codigo": "MU7238",
    "local": "Jardim do Itanhangá, Itanhangá",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 12,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-05T21:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU7238",
+   "local": "Jardim do Itanhangá, Itanhangá",
+   "midias": [],
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
@@ -1041,7 +1041,7 @@
    "codigo": "MU9741",
    "local": "Santa Marina, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "",
    "rede": "instagram"
   },
@@ -1077,7 +1077,7 @@
    "codigo": "MU9818",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1089,7 +1089,7 @@
    "codigo": "MU9818",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
@@ -1101,7 +1101,7 @@
    "codigo": "MU51015",
    "local": "Lume, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1113,7 +1113,7 @@
    "codigo": "MU51015",
    "local": "Lume, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
@@ -1149,7 +1149,7 @@
    "codigo": "MU9471",
    "local": "Quintas do Pontal, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1173,7 +1173,7 @@
    "codigo": "MU9471",
    "local": "Quintas do Pontal, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
@@ -1197,19 +1197,7 @@
    "codigo": "MU9898",
    "local": "Santa Monica Classic, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-06T09:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
+   "n_midias": 9,
    "url": "",
    "rede": "instagram"
   },
@@ -1227,13 +1215,25 @@
   },
   {
    "dateTime": "2026-12-06T09:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-06T09:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
    "codigo": "MU9898",
    "local": "Santa Monica Classic, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 9,
    "url": "",
    "rede": "tiktok"
   },
@@ -1269,7 +1269,7 @@
    "codigo": "MU9698",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1281,7 +1281,7 @@
    "codigo": "MU9698",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
@@ -1305,7 +1305,7 @@
    "codigo": "MU9568",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 11,
    "url": "",
    "rede": "instagram"
   },
@@ -1329,7 +1329,7 @@
    "codigo": "MU9568",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
@@ -1341,7 +1341,7 @@
    "codigo": "",
    "local": "",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 5,
    "url": "",
    "rede": "instagram"
   },
@@ -1353,7 +1353,7 @@
    "codigo": "",
    "local": "",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 5,
    "url": "",
    "rede": "tiktok"
   },
@@ -1389,7 +1389,7 @@
    "codigo": "MU6713",
    "local": "Santa Monica Jardins, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 13,
    "url": "",
    "rede": "instagram"
   },
@@ -1401,7 +1401,7 @@
    "codigo": "MU6713",
    "local": "Santa Monica Jardins, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
@@ -1425,7 +1425,7 @@
    "codigo": "MU7948",
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1437,7 +1437,7 @@
    "codigo": "MU7948",
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 12,
    "url": "",
    "rede": "tiktok"
   },
@@ -1461,7 +1461,7 @@
    "codigo": "MU307054",
    "local": "Oceana Water Front",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "",
    "rede": "instagram"
   },
@@ -1503,7 +1503,7 @@
   },
   {
    "dateTime": "2026-12-06T16:30",
-   "tipo": "REEL",
+   "tipo": "POST",
    "draft": false,
    "status": "PENDING",
    "codigo": "MU9977",
@@ -1545,7 +1545,7 @@
    "codigo": "MU8731",
    "local": "Santa Monica Classic, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 13,
    "url": "",
    "rede": "instagram"
   },
@@ -1557,7 +1557,7 @@
    "codigo": "MU50993",
    "local": "Gleba A, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1569,7 +1569,7 @@
    "codigo": "MU50993",
    "local": "Gleba A, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
@@ -1581,7 +1581,7 @@
    "codigo": "MU9482",
    "local": "Del Lago, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 9,
    "url": "",
    "rede": "instagram"
   },
@@ -1593,7 +1593,7 @@
    "codigo": "MU9482",
    "local": "Del Lago, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 9,
    "url": "",
    "rede": "tiktok"
   },
@@ -1605,7 +1605,7 @@
    "codigo": "MU9978",
    "local": "Art Life",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 11,
    "url": "",
    "rede": "instagram"
   },
@@ -1629,7 +1629,7 @@
    "codigo": "MU9468",
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 13,
    "url": "",
    "rede": "instagram"
   },
@@ -1665,7 +1665,7 @@
    "codigo": "MU9850",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1677,7 +1677,7 @@
    "codigo": "MU9850",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 0,
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
