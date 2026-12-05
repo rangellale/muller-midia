@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T13:49",
+ "gerado_em": "2026-12-05T11:55",
  "posts": [
   {
    "dateTime": "2026-12-04T06:30",
@@ -737,37 +737,37 @@
    "dateTime": "2026-12-05T11:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8208",
    "local": "Del Lago, Barra da Tijuca",
    "midias": [],
    "n_midias": 8,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-05T11:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/p/Dgkc5sCoZ9P/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-05T11:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8208",
    "local": "Del Lago, Barra da Tijuca",
    "midias": [],
    "n_midias": 8,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7715820863525752072",
    "rede": "tiktok"
+  },
+  {
+   "dateTime": "2026-12-05T11:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4045485213733770598",
+   "rede": "instagram"
   },
   {
    "dateTime": "2026-12-05T12:00",
@@ -999,18 +999,6 @@
   },
   {
    "dateTime": "2026-12-05T21:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-05T21:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1032,6 +1020,18 @@
    "n_midias": 10,
    "url": "",
    "rede": "tiktok"
+  },
+  {
+   "dateTime": "2026-12-05T21:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
   },
   {
    "dateTime": "2026-12-05T22:00",
@@ -1155,18 +1155,6 @@
   },
   {
    "dateTime": "2026-12-06T08:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-06T08:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1176,6 +1164,18 @@
    "n_midias": 10,
    "url": "",
    "rede": "tiktok"
+  },
+  {
+   "dateTime": "2026-12-06T08:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
   },
   {
    "dateTime": "2026-12-06T08:30",
@@ -1203,6 +1203,18 @@
   },
   {
    "dateTime": "2026-12-06T09:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9898",
+   "local": "Santa Monica Classic, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 9,
+   "url": "",
+   "rede": "tiktok"
+  },
+  {
+   "dateTime": "2026-12-06T09:00",
    "tipo": "STORY",
    "draft": true,
    "status": "PENDING",
@@ -1224,18 +1236,6 @@
    "n_midias": 1,
    "url": "",
    "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-06T09:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9898",
-   "local": "Santa Monica Classic, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 9,
-   "url": "",
-   "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-06T09:15",
@@ -1311,18 +1311,6 @@
   },
   {
    "dateTime": "2026-12-06T11:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-06T11:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1332,6 +1320,18 @@
    "n_midias": 10,
    "url": "",
    "rede": "tiktok"
+  },
+  {
+   "dateTime": "2026-12-06T11:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
   },
   {
    "dateTime": "2026-12-06T12:00",
