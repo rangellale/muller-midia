@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T11:55",
+ "gerado_em": "2026-12-05T12:55",
  "posts": [
   {
    "dateTime": "2026-12-04T06:30",
@@ -747,18 +747,6 @@
   },
   {
    "dateTime": "2026-12-05T11:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU8208",
-   "local": "Del Lago, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 8,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7715820863525752072",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-05T11:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
@@ -770,39 +758,51 @@
    "rede": "instagram"
   },
   {
+   "dateTime": "2026-12-05T11:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "MU8208",
+   "local": "Del Lago, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 8,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7715820863525752072",
+   "rede": "tiktok"
+  },
+  {
    "dateTime": "2026-12-05T12:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9560",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": "https://www.instagram.com/p/Dgkj5dSIYPf/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-05T12:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9560",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7715837238520843541",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-05T12:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4045529167805029738",
    "rede": "instagram"
   },
   {
@@ -926,6 +926,18 @@
    "rede": "instagram"
   },
   {
+   "dateTime": "2026-12-05T16:30",
+   "tipo": "REEL",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU307052",
+   "local": "La Spezia, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
    "dateTime": "2026-12-05T17:15",
    "tipo": "STORY",
    "draft": false,
@@ -1011,18 +1023,6 @@
   },
   {
    "dateTime": "2026-12-05T21:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU7238",
-   "local": "Jardim do Itanhangá, Itanhangá",
-   "midias": [],
-   "n_midias": 10,
-   "url": "",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-05T21:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -1032,6 +1032,18 @@
    "n_midias": 1,
    "url": "",
    "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-05T21:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU7238",
+   "local": "Jardim do Itanhangá, Itanhangá",
+   "midias": [],
+   "n_midias": 10,
+   "url": "",
+   "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-05T22:00",
@@ -1155,18 +1167,6 @@
   },
   {
    "dateTime": "2026-12-06T08:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9471",
-   "local": "Quintas do Pontal, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 10,
-   "url": "",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-06T08:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -1176,6 +1176,18 @@
    "n_midias": 1,
    "url": "",
    "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-06T08:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9471",
+   "local": "Quintas do Pontal, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 10,
+   "url": "",
+   "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-06T08:30",
@@ -1203,18 +1215,6 @@
   },
   {
    "dateTime": "2026-12-06T09:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9898",
-   "local": "Santa Monica Classic, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 9,
-   "url": "",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-06T09:00",
    "tipo": "STORY",
    "draft": true,
    "status": "PENDING",
@@ -1236,6 +1236,18 @@
    "n_midias": 1,
    "url": "",
    "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-06T09:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9898",
+   "local": "Santa Monica Classic, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 9,
+   "url": "",
+   "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-06T09:15",
@@ -1299,30 +1311,6 @@
   },
   {
    "dateTime": "2026-12-06T11:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9568",
-   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 11,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-06T11:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9568",
-   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 10,
-   "url": "",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-06T11:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -1332,6 +1320,30 @@
    "n_midias": 1,
    "url": "",
    "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-06T11:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU50993",
+   "local": "Gleba A, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 12,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-06T11:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU50993",
+   "local": "Gleba A, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 10,
+   "url": "",
+   "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-06T12:00",
@@ -1554,10 +1566,10 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU50993",
-   "local": "Gleba A, Recreio dos Bandeirantes",
+   "codigo": "MU9568",
+   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 12,
+   "n_midias": 11,
    "url": "",
    "rede": "instagram"
   },
@@ -1566,8 +1578,8 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU50993",
-   "local": "Gleba A, Recreio dos Bandeirantes",
+   "codigo": "MU9568",
+   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
    "url": "",
