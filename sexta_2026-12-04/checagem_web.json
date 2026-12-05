@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-02 (preparo da sexta 04/12)",
+ "itens": [
+  {
+   "dica": "compra 13h",
+   "afirmacao": "permuta (troca) de imovel existe como contrato; o apartamento pode entrar como parte do pagamento",
+   "fonte": "WebFetch 02/12: planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm, Codigo Civil art. 533 ('Aplicam-se a troca as disposicoes referentes a compra e venda...')",
+   "resultado": "confirmado em fonte oficial; a arte NAO cita lei, artigo, imposto nem cartorio"
+  },
+  {
+   "dica": "compra 13h",
+   "afirmacao": "quando os valores sao diferentes, a diferenca entra na negociacao",
+   "fonte": "WebSearch 02/12: migalhas.com.br/depeso/434137/contrato-de-permuta-imobiliaria, aurum.com.br/blog/permuta-de-imoveis, myside.com.br/guia-imoveis/permuta-de-imoveis (permuta com torna = complemento em dinheiro)",
+   "resultado": "coerente, mas so fontes secundarias (doutrina/blogs); por isso a arte diz apenas 'a diferenca entra na negociacao', sem a palavra torna, sem ITBI, escritura ou custos. ITBI e despesas de permuta NAO verificados e NAO citados"
+  },
+  {
+   "dica": "compra 13h",
+   "afirmacao": "quem mora em apartamento sonha com casa; oferecer o apartamento como parte do pagamento",
+   "fonte": "docs/conhecimento_muller.md linhas 203 e 33",
+   "resultado": "opiniao do Muller, atribuida a ele; 'tem proprietario que aceita permuta' = serie de facilidades do CLAUDE.md 6.5, sem imovel especifico e com 'sujeito a analise'"
+  },
+  {
+   "dica": "venda 19h",
+   "afirmacao": "4 perfis de comprador (so um condominio, liquidez, diz um valor e compra outro, filhos mudam a decisao)",
+   "fonte": "docs/conhecimento_muller.md linhas 172, 148, 142",
+   "resultado": "nada a conferir na internet (opiniao do Muller, sem numero e sem nome de condominio); atribuido a ele"
+  }
+ ]
+}

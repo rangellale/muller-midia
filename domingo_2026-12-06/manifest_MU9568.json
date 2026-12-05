@@ -1,0 +1,47 @@
+{
+ "slot": "2026-12-06T11:00:00-03:00",
+ "codigo": "MU9568",
+ "preco": 2950000,
+ "condominio": "Riviera Del Sol",
+ "bairro": "Recreio dos Bandeirantes",
+ "texto": "Casa à venda no Riviera Del Sol, Recreio dos Bandeirantes\n\n5 suítes, três pavimentos e um sótão com banheiro. Faça a conta: cabe a família, cabe a visita e ainda sobra um andar para o que você inventar.\n\nCasa triplex no condomínio Riviera Del Sol, no Recreio dos Bandeirantes, com 5 suítes, 4 vagas e 280 m² de área útil em terreno de 280 m². Do lado de fora, piscina e área gourmet com churrasqueira. Do lado de dentro, os três pavimentos deixam cada setor da casa no seu lugar, e o sótão fica como espaço extra para o que a família precisar.\n\n✨ Destaques:\n✔️ 5 suítes\n✔️ Piscina\n✔️ Área gourmet com churrasqueira\n✔️ Sótão com banheiro\n✔️ 280 m² de área útil\n✔️ 4 vagas na garagem\n\n💰 R$ 2.950.000\n📍 Riviera Del Sol, Recreio dos Bandeirantes\n🔑 Cód. MU9568\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e agende uma visita reservada.\n\n#mullerimoveisrj #rivieradelsol #recreiodosbandeirantes #casaavenda #casatriplex",
+ "midias": [
+  "domingo_2026-12-06/MU9568/00_capa.jpg",
+  "domingo_2026-12-06/MU9568/01_fachada-01.jpg",
+  "domingo_2026-12-06/MU9568/02_piscina-02.jpg",
+  "domingo_2026-12-06/MU9568/03_gourmet-03.jpg",
+  "domingo_2026-12-06/MU9568/04_sala-04.jpg",
+  "domingo_2026-12-06/MU9568/05_sala-05.jpg",
+  "domingo_2026-12-06/MU9568/06_sala-06.jpg",
+  "domingo_2026-12-06/MU9568/07_quarto-07.jpg",
+  "domingo_2026-12-06/MU9568/08_suite-09.jpg",
+  "domingo_2026-12-06/MU9568/09_sotao-11.jpg",
+  "domingo_2026-12-06/MU9568/10_banheiro-12.jpg"
+ ],
+ "altText": [
+  "Capa com os fundos da casa triplex e a piscina no Riviera Del Sol, Recreio dos Bandeirantes, com texto de bairro, valor, suítes e código do imóvel",
+  "Casa triplex vista do jardim, com piscina comprida e caminho de pedras no gramado, no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Piscina com gramado na frente e a casa com varanda de vidro ao lado no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Área gourmet com churrasqueira e bancada de granito escuro, aberta para o jardim, no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Sala de estar ampla com sofá cinza, tapete e TV, com a escada ao fundo, no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Sala de estar com painel de TV, escada com guarda-corpo de vidro e iluminação em linhas no teto no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Sala de estar com sofá cinza e portas de vidro para a área externa no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Quarto com cama de casal, cabeceira estofada e papel de parede no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Suíte com cama de casal, cabeceira estofada em painéis e TV no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Sótão amplo com armários abertos brancos e piso claro no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Banheiro com teto inclinado, bancada branca e box de vidro no Riviera Del Sol, Recreio dos Bandeirantes"
+ ],
+ "familia": "B",
+ "estilo_abertura": "E",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/residencia-de-alto-padrao-com-conforto-impecavel-no-riviera-del-sol-mu9568/",
+ "c2s_ok_em": "2026-12-03",
+ "checagens": {
+  "c2s": "ATIVO em 03/12. R$ 2.950.000 (reconferir no dia 06/12)",
+  "repeticao": "checa_repeticao --dias 14 em 03/12 deu saida 3: agenda_2026-11-23_linhas (Story de Boa noite de 23/11 22h30, layout c). Feed x Story pede 7 dias; em 06/12 serao 13. A casa nunca teve post proprio no feed. Montado mesmo assim para decisao de quem agenda.",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, bairro do site igual ao da ficha, sem contradicoes (coletor em 03/12)",
+  "capa_site": "vista a olho em 03/12, sem selo de vendido",
+  "aviso_vic": "12 fotos, ceu ensolarado, capa sugerida fachada-01; casa habitada, fora quartos de crianca/adolescente, quarto com computador, banheiros com produtos e cozinha com bancada cheia; plugin completou teto/piso nas horizontais",
+  "auditoria": "10 fotos escolhidas das 12 entregues em 02/12 + capa escrita (arte_texto.py, molde capa_instagram, sobre a fachada-01) como 1a midia e a mesma foto limpa como 2a. Todas 4:5 (1122x1402) redimensionadas inteiras para 1080x1350, ceu ensolarado, sem faixa desfocada. audita_vic contra o site: 11 'editada' (diferenca 10 a 31; sala-04 com 10,4 e a menor, acima do limite 8) e fachada-01 SEM PAR (essa foto nao esta na galeria do site; nao deu para comparar com a original). Fora: quarto-08 (repete o quarto-07) e banheiro-10 (banheiro comum; ficou o banheiro-12, de teto inclinado, [Inferencia] o do sotao; o alt nao afirma). Ressalvas: casa pouco mobiliada (salas e sotao com muito piso livre; tetos altos completados pelo plugin); sotao-11 tem pufes inflaveis e uma mala nas prateleiras. Sem foto: cozinha, closet e sauna por dentro (sauna, sauna com mergulho e closet constam na ficha; ficaram fora do texto). [Inferencia] o volume envidracado ao lado da piscina na fachada-01 parece ser a sauna com mergulho; nao afirmado no texto nem no alt."
+ }
+}

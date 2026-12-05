@@ -1,0 +1,18 @@
+[
+ {
+  "slot": "2026-12-03T16:45:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU9977",
+  "midia": "quinta_2026-12-03/stories/1645_aviso_reel_MU9977.mp4",
+  "musica": "mixkit_731",
+  "modelo": "aviso_feed_B 'Tour de / 26 segundos.' + aviso_video + marca_story",
+  "fundo": "quadro t=9s do Reel (fachada/piscina), recorte 843x1500 ampliado para 9:16",
+  "reel_video": "https://static.metricool.com/planner/202611/7250391-file-8227154474981018551.mp4",
+  "texto": "Bothanica Nature, Recreio | Triplex 380 m2 5 suites R$ 5.490.000",
+  "checagens": {
+   "c2s": "ATIVO R$ 5.490.000 (c2s_check 01/12; reconferir 03/12)",
+   "termos_proibidos": "sem endereco"
+  }
+ }
+]

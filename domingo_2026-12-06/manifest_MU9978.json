@@ -1,0 +1,69 @@
+{
+ "slot": "2026-12-06T21:00:00-03:00 (domingo)",
+ "codigo": "MU9978",
+ "repost": "não",
+ "familia": "B (capa_instagram, arte_texto.py; 2ª = mesma foto limpa)",
+ "estilo_abertura": "C (um detalhe só: pendente vermelho)",
+ "texto": "Casa a venda no Art Life\n\nUm pendente vermelho no meio de uma sala toda clara. É o único grito da casa; o resto é calma.\n\nCasa no condomínio Art Life, com fachada de varanda de vidro no andar de cima, piscina de revestimento verde-água com deck e área gourmet coberta com bancada de granito escuro e mesa de madeira. Por dentro, sala com estante branca e janelas do piso ao teto, cozinha com ilha e cooktop, quartos com cortinas e ar-condicionado. Na nossa leitura, é casa para quem gosta de ambientes claros e quer a área de lazer colada na sala.\n\n✨ Destaques:\n✔️ Piscina com deck e revestimento verde-água\n✔️ Área gourmet coberta com bancada de granito escuro\n✔️ Varanda de vidro no andar de cima\n✔️ Sala com estante branca e janelas do piso ao teto\n✔️ Cozinha com ilha e cooktop\n✔️ Banheiro de suíte com box de vidro e duas duchas\n\n💰 R$ 3.100.000\n📍 Art Life\n🔑 Cód. MU9978\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #artlife #casaavenda #casacompiscina",
+ "midias": [
+  "domingo_2026-12-06/MU9978/01_capa_texto.jpg",
+  "domingo_2026-12-06/MU9978/02_piscina-fachada.jpg",
+  "domingo_2026-12-06/MU9978/03_gourmet-piscina.jpg",
+  "domingo_2026-12-06/MU9978/04_sala-estar.jpg",
+  "domingo_2026-12-06/MU9978/05_jantar.jpg",
+  "domingo_2026-12-06/MU9978/06_cozinha.jpg",
+  "domingo_2026-12-06/MU9978/07_sala-tv.jpg",
+  "domingo_2026-12-06/MU9978/08_suite-master.jpg",
+  "domingo_2026-12-06/MU9978/09_suite.jpg",
+  "domingo_2026-12-06/MU9978/10_quarto.jpg",
+  "domingo_2026-12-06/MU9978/11_banheiro-suite.jpg"
+ ],
+ "midias_urls_raw_sha": [
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/01_capa_texto.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/02_piscina-fachada.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/03_gourmet-piscina.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/04_sala-estar.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/05_jantar.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/06_cozinha.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/07_sala-tv.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/08_suite-master.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/09_suite.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/10_quarto.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/56f332959b4ffe949db1975ca00b0a3c5f196a7a/domingo_2026-12-06/MU9978/11_banheiro-suite.jpg"
+ ],
+ "mediaAltText": [
+  "Capa com a fachada e a piscina da casa no Art Life, com texto do condomínio, valor e código do imóvel",
+  "Fachada com varanda de vidro, área gourmet coberta, rede amarela e piscina verde-água com deck no Art Life",
+  "Área gourmet coberta com bancada de granito escuro, mesa de madeira e a piscina ao fundo no Art Life",
+  "Sala com sofá azul, pendente vermelho, estante branca e janelas do piso ao teto no Art Life",
+  "Sala de jantar com mesa preta, cadeiras estofadas e a cozinha integrada ao fundo no Art Life",
+  "Cozinha com ilha clara, cooktop, coifa de vidro e geladeira de inox no Art Life",
+  "Sala com painel de TV branco, sofá azul e vista aberta pelas janelas no Art Life",
+  "Suíte com cama de casal, forro com iluminação embutida, cortinas e mesa de trabalho no Art Life",
+  "Suíte com cama de casal, armários brancos, ar-condicionado e parede cinza no Art Life",
+  "Quarto com cama de casal, colcha azul, cabeceira de madeira e cortinas claras no Art Life",
+  "Banheiro de suíte com bancada branca com duas cubas, espelho e box de vidro com duas duchas no Art Life"
+ ],
+ "c2s_ok_em": "03/12/2026 (src/c2s_check.py: ATIVO); RECONFERIR no dia e 1 h antes do post",
+ "preco": 3100000,
+ "checagens": {
+  "c2s": "ATIVO R$ 3.100.000",
+  "repeticao": "checa_repeticao 14d LIVRE (nunca no feed)",
+  "site": "sem página no site ainda (Rafa monta): CTA só WhatsApp, sem link",
+  "bairro": "divergente (C2S Recreio x ficha/Mila Vargem Grande/Recreio): não citado; só condomínio Art Life",
+  "endereco": "ficha com rua, número e quadra NÃO usada; conferido texto e capa",
+  "dados": "sem ficha.json: suítes, metragem e vagas NÃO citadas; só C2S e o que as fotos mostram",
+  "auditoria": "olhado a olho as 12 fotos: todas 1122x1402 (4:5), céu azul/luz natural, sem faixa desfocada, sem teto virando céu, sem luz laranja nem mista. Sem originais para diferença por pixel: edição visível conferida só a olho [Não verificado numericamente]",
+  "vizinhos": "20h MU9482 A, 21h MU9978 B, 22h MU9468 B, 23h MU9850 A (B,B = 2 seguidas, ok); 18h MU8731 B, 16h30 Reel; MU9947 (Art Life) no sábado 20h"
+ },
+ "fotos_fora": [
+  "gourmet-cozinha (carrinho de brinquedo no corredor, geladeira com ímãs, carrinho de bebê ao fundo)",
+  "varanda-piscina (árvore de Natal ao fundo e espuma de piscina/boia no chão)"
+ ],
+ "avisos": [
+  "Capa 02 (piscina-fachada) tem espumas de piscina (macarrões) sob o sofá à esquerda e uma estrela decorativa pequena na parede da entrada: mantidas por serem a capa pedida e pequenas; decisão da Ale/Vic se quer reedição",
+  "gourmet-piscina tem estrela pequena no pendente e tigela de roleta na bancada (objeto de decoração, mantido)",
+  "10 fotos distintas (11 mídias: capa B + mesma foto limpa), dentro da meta mínima 10; galeria da Vic tinha 12",
+  "Texto: 'Casa a venda' sem acento na 1ª linha, como pedido (vizinhos usam 'à venda')"
+ ]
+}

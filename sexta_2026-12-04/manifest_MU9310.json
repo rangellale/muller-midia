@@ -1,0 +1,51 @@
+{
+ "slot": "2026-12-04T15:00:00-03:00",
+ "codigo": "MU9310",
+ "preco": 3400000,
+ "condominio": "Art Life",
+ "bairro": "Recreio dos Bandeirantes",
+ "texto": "Casa à venda no Art Life, Recreio dos Bandeirantes\n\nGuarda-sol aberto e mesa posta na beira da piscina. Aqui o almoço de sábado não precisa de reserva.\n\nCasa triplex no condomínio Art Life, no Recreio dos Bandeirantes, com 4 suítes, 2 vagas e 300 m² de área útil em terreno de 280 m². Os ambientes são integrados, e sala, varanda, área gourmet e piscina conversam entre si. Na nossa leitura, atende bem quem quer lazer e convivência no mesmo plano, sem escada entre a sala e a piscina.\n\n✨ Destaques:\n✔️ 4 suítes\n✔️ Piscina\n✔️ Área gourmet\n✔️ Varanda\n✔️ Quintal gramado\n✔️ Ambientes integrados\n✔️ 2 vagas na garagem\n\n💰 R$ 3.400.000\n📍 Art Life, Recreio dos Bandeirantes\n🔑 Cód. MU9310\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #artlife #recreiodosbandeirantes #casaavenda #casatriplex",
+ "midias": [
+  "sexta_2026-12-04/MU9310/00_capa.jpg",
+  "sexta_2026-12-04/MU9310/01_fachada-6344.jpg",
+  "sexta_2026-12-04/MU9310/02_piscina-6354.jpg",
+  "sexta_2026-12-04/MU9310/03_piscina-6356.jpg",
+  "sexta_2026-12-04/MU9310/04_piscina-6346.jpg",
+  "sexta_2026-12-04/MU9310/05_varanda-6353.jpg",
+  "sexta_2026-12-04/MU9310/06_gourmet-6348.jpg",
+  "sexta_2026-12-04/MU9310/07_gourmet-6364.jpg",
+  "sexta_2026-12-04/MU9310/08_sala-6377.jpg",
+  "sexta_2026-12-04/MU9310/09_jantar-6375.jpg",
+  "sexta_2026-12-04/MU9310/10_cozinha-6385.jpg",
+  "sexta_2026-12-04/MU9310/11_suite-6391.jpg",
+  "sexta_2026-12-04/MU9310/12_quarto-6397.jpg"
+ ],
+ "altText": [
+  "Capa com a casa triplex, piscina e ombrelone laranja no Art Life, Recreio dos Bandeirantes, com texto de bairro, valor, suítes e código do imóvel",
+  "Fundos da casa triplex com piscina, deck e mesa com ombrelone laranja no Art Life, Recreio dos Bandeirantes",
+  "Piscina com deck claro, vasos de plantas coloridas e céu azul no Art Life, Recreio dos Bandeirantes",
+  "Piscina vista de frente, com a varanda da casa à esquerda e o gramado ao fundo, no Art Life, Recreio dos Bandeirantes",
+  "Piscina com deck e a varanda da casa com mesa de refeições ao fundo no Art Life, Recreio dos Bandeirantes",
+  "Varanda coberta com mesa redonda e portas de vidro, ao lado da piscina, no Art Life, Recreio dos Bandeirantes",
+  "Área gourmet com bancada de granito, banquetas, churrasqueira e parede de tijolinho no Art Life, Recreio dos Bandeirantes",
+  "Bancada da área gourmet com armários cinza, TV e parede de tijolinho no Art Life, Recreio dos Bandeirantes",
+  "Sala de estar com sofá claro, painel ripado com TV e a cozinha integrada ao fundo no Art Life, Recreio dos Bandeirantes",
+  "Sala de jantar com mesa oval, cadeiras claras e lustre dourado no Art Life, Recreio dos Bandeirantes",
+  "Cozinha com bancada de granito preto, armários cinza e prateleiras iluminadas no Art Life, Recreio dos Bandeirantes",
+  "Suíte com cama de casal, cabeceira capitonê e cortinas claras no Art Life, Recreio dos Bandeirantes",
+  "Suíte com cama de casal, almofadas azuis e janela com cortina no Art Life, Recreio dos Bandeirantes"
+ ],
+ "familia": "B",
+ "estilo_abertura": "B",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/casa-porteira-fechada-a-venda-no-art-life-recreio-dos-bandeirantes-mu9310/",
+ "c2s_ok_em": "2026-12-02",
+ "checagens": {
+  "c2s": "ATIVO em 02/12. R$ 3.400.000 (reconferir no dia 04/12)",
+  "site": "pagina 200 na 3a tentativa (2 respostas de espera do servidor antes), checar_disponivel ok, preco do site igual ao C2S, sem contradicoes na ficha (coletor.baixar + extrai_ficha em 02/12). Ficha: 4 suites, 2 vagas, 300 m2 uteis, terreno 280 m2; comodidades piscina, quintal gramado, area gourmet, sotao com banheiro, suite master, varanda. \"Porteira fechada\" consta no titulo do site.",
+  "capa_site": "vista a olho em 02/12, sem selo de vendido",
+  "repeticao": "checa_repeticao --dias 7 = saida 0 (LIVRE)",
+  "auditoria": "12 fotos escolhidas das 15 entregues em 02/12 + capa escrita (arte_texto.py, molde capa_instagram, sobre a fachada-6344) como 1a midia e a mesma foto limpa como 2a. Todas 4:5 (1122x1402), ceu azul ensolarado, sem faixa desfocada. Capa trocada de piscina-6354 (sugestao da Vic) para fachada-6344: na 6354 o texto caia inteiro sobre a piscina; na 6344 a casa fica livre e o texto pega so o canto de baixo da piscina e o deck. Fora: sala-6380 e sala-6382 (boneco de Papai Noel; entrou so a sala-6377, onde ele aparece menor, no rack da TV), quarto-6401 (repete quarto). Ressalvas: sala-6377 mantem o Papai Noel pequeno no rack; fachada-6344 tem bicicletas pequenas ao fundo da garagem. Sem foto: sotao com banheiro (fora do texto). Diferenca de pixel contra a foto do site (audita_vic) NAO medida."
+ },
+ "obs_maia": "gancho trocado em 02/12: 'porteira fechada' so constava no titulo/URL do site, nao confirmado"
+}

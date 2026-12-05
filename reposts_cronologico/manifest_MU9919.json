@@ -1,0 +1,40 @@
+{
+ "status": "NAO APROVADO: bloqueado pela regra de 30 dias (fotos usadas como fundo do Story educativo de 19/11, chave stories_2026-11-19_edu_r1447; libera em 19/12). Pacote pronto so como reserva, nao agendar sem liberar a regra.",
+ "codigo": "MU9919",
+ "preco": 3350000,
+ "condominio": "Crystal Lake",
+ "bairro": "Barra da Tijuca",
+ "texto": "Casa à venda no Crystal Lake, Barra da Tijuca\nQuiosque de palha, pergolado com videira e piscina no mesmo quintal. 🌿 O fim de semana já tem roteiro.\n\nCasa linear no condomínio Crystal Lake, na Barra da Tijuca, com 5 quartos, sendo 4 suítes, e 600 m² de área útil em terreno de 600 m². Telhado colonial, acabamento em madeira e uma edícula independente, para quem quer espaço de sobra para a família e para receber.\n\n✨ Destaques:\n✔️ 5 quartos, sendo 4 suítes\n✔️ 600 m² de área útil em terreno de 600 m²\n✔️ Piscina com quiosque de palha\n✔️ Pergolado com videira\n✔️ Edícula independente\n✔️ Telhado colonial e acabamento em madeira\n\n💰 R$ 3.350.000\n📍 Crystal Lake, Barra da Tijuca\n🔑 Cód. MU9919\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #crystallake #barradatijuca #casaavendanabarradatijuca",
+ "midias": [
+  "reposts_cronologico/MU9919/01.jpg",
+  "reposts_cronologico/MU9919/02.jpg",
+  "reposts_cronologico/MU9919/03.jpg",
+  "reposts_cronologico/MU9919/04.jpg",
+  "reposts_cronologico/MU9919/05.jpg",
+  "reposts_cronologico/MU9919/06.jpg",
+  "reposts_cronologico/MU9919/07.jpg",
+  "reposts_cronologico/MU9919/08.jpg"
+ ],
+ "altText": [
+  "Fachada da casa linear com telhado colonial e jardim no condomínio Crystal Lake, Barra da Tijuca.",
+  "Piscina e quiosque de palha no quintal da casa no condomínio Crystal Lake, Barra da Tijuca.",
+  "Gramado, piscina e quiosque de palha vistos do jardim da casa no Crystal Lake, Barra da Tijuca.",
+  "Espaço gourmet sob o quiosque de palha, com bancada e churrasqueira, na casa do Crystal Lake, Barra da Tijuca.",
+  "Pergolado com videira na área externa da casa no condomínio Crystal Lake, Barra da Tijuca.",
+  "Sala com teto inclinado em madeira branca e estante na casa do Crystal Lake, Barra da Tijuca.",
+  "Sala de jantar com mesa de madeira e vigas aparentes na casa do Crystal Lake, Barra da Tijuca.",
+  "Cozinha com mesa redonda de madeira na casa do condomínio Crystal Lake, Barra da Tijuca."
+ ],
+ "original": {
+  "url": "https://www.instagram.com/p/Dehm8tym_EX/",
+  "data": "2026-10-15 15:30",
+  "preco_original": 3350000
+ },
+ "checagens": {
+  "c2s": "ATIVO R$ 3.350.000 em 01/12",
+  "repeticao": "checa_repeticao --dias 30 = JA USADO (stories_2026-11-19_edu_r1447); fora de buffer_migracao, reposts e imoveis_fora_do_mercado",
+  "site": "pagina 200, status ok, capa sem selo de vendido, R$ 3.350.000 = original",
+  "edicao": "8 fotos distintas sem texto, ceu azul com nuvens, casa mobiliada, capa = fachada; nenhuma reprovada",
+  "obs": "vagas nao constam na pagina de hoje: nao citadas"
+ }
+}

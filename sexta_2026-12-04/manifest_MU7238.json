@@ -1,0 +1,49 @@
+{
+ "slot": "2026-12-05T08:00:00-03:00",
+ "codigo": "MU7238",
+ "preco": 4900000,
+ "condominio": "Jardim do Itanhangá",
+ "bairro": "Itanhangá",
+ "texto": "Casa à venda no Jardim do Itanhangá, Itanhangá\n\nDa borda da piscina, a vizinha mais famosa é a Pedra da Gávea. Aparece todo dia e nunca pediu açúcar emprestado.\n\nCasa duplex no condomínio Jardim do Itanhangá, no Itanhangá, com 4 suítes, 3 vagas e 700 m² de área útil em terreno de 750 m². Por dentro, ambientes claros e arejados e uma sala com mezanino; por fora, fachada que combina vidro e madeira. Na nossa leitura, é casa para a família que quer espaço de sobra e um quintal com vista.\n\n✨ Destaques:\n✔️ 4 suítes\n✔️ Piscina com bar molhado\n✔️ Vista para a Pedra da Gávea\n✔️ Sala com mezanino\n✔️ Fachada em vidro e madeira\n✔️ Terreno de 750 m²\n✔️ 3 vagas na garagem\n\n💰 R$ 4.900.000\n📍 Jardim do Itanhangá, Itanhangá\n🔑 Cód. MU7238\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e agende uma visita reservada.\n\n#mullerimoveisrj #jardimdoitanhanga #itanhanga #casaavenda #casaduplex",
+ "midias": [
+  "sexta_2026-12-04/MU7238/01_piscina-0805.jpg",
+  "sexta_2026-12-04/MU7238/02_piscina-0809.jpg",
+  "sexta_2026-12-04/MU7238/03_piscina-0807.jpg",
+  "sexta_2026-12-04/MU7238/04_varanda-0810.jpg",
+  "sexta_2026-12-04/MU7238/05_jardim-0823.jpg",
+  "sexta_2026-12-04/MU7238/06_sala-0814.jpg",
+  "sexta_2026-12-04/MU7238/07_sala-0817.jpg",
+  "sexta_2026-12-04/MU7238/08_sala-0822.jpg",
+  "sexta_2026-12-04/MU7238/09_jantar-0816.jpg",
+  "sexta_2026-12-04/MU7238/10_cozinha-0825.jpg",
+  "sexta_2026-12-04/MU7238/11_suite-0843.jpg",
+  "sexta_2026-12-04/MU7238/12_suite-0841.jpg"
+ ],
+ "altText": [
+  "Piscina com bar molhado, deck de madeira e montanhas ao fundo no fim de tarde no Jardim do Itanhangá, Itanhangá",
+  "Piscina comprida com deck de madeira, gramado e a casa ao lado no Jardim do Itanhangá, Itanhangá",
+  "Deck de madeira em degraus ao lado da piscina, com a casa ao fundo, no Jardim do Itanhangá, Itanhangá",
+  "Varanda lateral da casa com fachada de vidro e madeira e telhado aparente no Jardim do Itanhangá, Itanhangá",
+  "Passagem lateral com jardim vertical, vasos de plantas e a montanha ao fundo no Jardim do Itanhangá, Itanhangá",
+  "Sala de estar com pé-direito duplo, sofás brancos e mezanino com guarda-corpo de vidro no Jardim do Itanhangá, Itanhangá",
+  "Sala de estar com sofás brancos, mesa de centro de madeira e escada para o mezanino no Jardim do Itanhangá, Itanhangá",
+  "Sala com sofá cinza, almofadas verdes e azuis e janelas para o jardim vertical no Jardim do Itanhangá, Itanhangá",
+  "Sala de jantar com mesa de madeira para doze lugares e teto inclinado com vigas no Jardim do Itanhangá, Itanhangá",
+  "Cozinha com armários brancos, bancada clara e fogão de inox no Jardim do Itanhangá, Itanhangá",
+  "Suíte com cama de casal, armário espelhado e janela para o verde no Jardim do Itanhangá, Itanhangá",
+  "Suíte ampla com cama de casal, teto inclinado e área de estar ao fundo no Jardim do Itanhangá, Itanhangá"
+ ],
+ "familia": "A",
+ "estilo_abertura": "C",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/casa-duplex-a-venda-no-condominio-jardim-do-itanhanga/",
+ "c2s_ok_em": "2026-12-02",
+ "checagens": {
+  "c2s": "ATIVO em 02/12. R$ 4.900.000 (reconferir no dia 04/12)",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, sem contradicoes na ficha (coletor.baixar + extrai_ficha em 02/12). Ficha: 4 suites, 3 vagas, 700 m2 uteis, terreno 750 m2; comodidades piscina com bar molhado, area gourmet, hidromassagem, mezanino, jardim de inverno.",
+  "capa_site": "vista a olho em 02/12, sem selo de vendido",
+  "repeticao": "checa_repeticao --dias 7 = saida 3 (JA USADO: stories_2026-11-28 e vic_auditoria_2026-11-26_noite). Story em 28/11, 6 dias antes do feed de 04/12: abaixo dos 7 dias feed x Story.",
+  "auditoria": "12 fotos escolhidas das 14 entregues em 02/12, todas 4:5 (1122x1402), externas em fim de tarde suave (ceu pastel, sem laranja forte), sem faixa desfocada. Casa com mobilia suficiente nas fotos escolhidas. Fora: sala-0819 (mesmo ambiente da sala-0822 com metade do quadro em piso vazio), copa-0827 (ambiente simples, enfeites na parede). Ressalvas: suite-0841 tem pouca mobilia (cama sem cabeceira); sala-0822 e sala-0817 mostram quadros na parede (pinturas e imagens religiosas, nao sao porta-retratos de familia). Sem foto: hidromassagem e jardim de inverno (fora do texto). Area gourmet consta na ficha mas nao aparece com clareza nas fotos: ficou fora dos Destaques. Diferenca de pixel contra a foto do site (audita_vic) NAO medida."
+ },
+ "obs_maia": "movida para sabado 05/12 08h: Story em 28/11, minimo de 7 dias entre Story e feed"
+}

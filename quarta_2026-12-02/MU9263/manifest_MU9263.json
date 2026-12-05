@@ -1,0 +1,43 @@
+{
+  "slot": "2026-12-02T21:00:00-03:00",
+  "codigo": "MU9263",
+  "preco": 3900000,
+  "condominio": "Parque das Palmeiras",
+  "bairro": "Recreio dos Bandeirantes",
+  "tipo_post": "feed carrossel 4:5, capa familia A (foto limpa)",
+  "estilo_abertura": "E",
+  "texto": "Casa à venda no Parque das Palmeiras, Recreio dos Bandeirantes\n\nQuatro suítes, e todas com closet. A disputa pelo armário termina na escritura.\n\nCasa duplex no Parque das Palmeiras, no Recreio dos Bandeirantes, com 4 suítes, 2 vagas e 400 m² de área útil. Faz sentido para quem recebe muito: a cozinha aberta conversa com a sala e a varanda gourmet fica de frente para a piscina.\n\n✨ Destaques:\n✔️ Piscina privativa\n✔️ Varanda gourmet equipada\n✔️ Sala em três ambientes, com jantar e TV integrados\n✔️ Cozinha em conceito aberto\n✔️ 4 suítes com closet\n\n💰 R$ 3.900.000\n📍 Parque das Palmeiras, Recreio dos Bandeirantes\n🔑 Cód. MU9263\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #parquedaspalmeiras #recreiodosbandeirantes #casaavenda #casaemcondominio",
+  "midias": [
+    "quarta_2026-12-02/MU9263/01_fundos-9700.jpg",
+    "quarta_2026-12-02/MU9263/02_piscina-9698.jpg",
+    "quarta_2026-12-02/MU9263/03_piscina-9702.jpg",
+    "quarta_2026-12-02/MU9263/04_fachada-9709.jpg",
+    "quarta_2026-12-02/MU9263/05_gourmet-9693.jpg",
+    "quarta_2026-12-02/MU9263/06_gourmet-9703.jpg",
+    "quarta_2026-12-02/MU9263/07_sala-9675.jpg",
+    "quarta_2026-12-02/MU9263/08_jantar-9682.jpg",
+    "quarta_2026-12-02/MU9263/09_cozinha-9686.jpg",
+    "quarta_2026-12-02/MU9263/10_suite-9717.jpg",
+    "quarta_2026-12-02/MU9263/11_suite-9728.jpg",
+    "quarta_2026-12-02/MU9263/12_banheiro-9722.jpg"
+  ],
+  "altText": [
+    "Fundos da casa duplex com piscina privativa, deck e varanda gourmet no Parque das Palmeiras, Recreio dos Bandeirantes.",
+    "Piscina privativa com gramado e a fachada dos fundos em madeira e tijolinho, casa no Parque das Palmeiras, Recreio dos Bandeirantes.",
+    "Piscina vista de ponta a ponta, com jardim e lounge ao lado, casa no Parque das Palmeiras, Recreio dos Bandeirantes.",
+    "Fachada contemporânea da casa duplex com garagem coberta no Parque das Palmeiras, Recreio dos Bandeirantes.",
+    "Varanda gourmet com bancada, banquetas e mesa redonda de frente para a piscina, Parque das Palmeiras, Recreio dos Bandeirantes.",
+    "Varanda gourmet com forro de madeira, balanço suspenso e deck, casa no Parque das Palmeiras, Recreio dos Bandeirantes.",
+    "Sala de estar com pé-direito duplo, escada com guarda-corpo de vidro e painel ripado, Parque das Palmeiras, Recreio dos Bandeirantes.",
+    "Sala de jantar integrada à cozinha e aberta para a varanda gourmet, casa no Parque das Palmeiras, Recreio dos Bandeirantes.",
+    "Cozinha em conceito aberto com ilha, banquetas e cristaleira iluminada, Parque das Palmeiras, Recreio dos Bandeirantes.",
+    "Suíte com cabeceira estofada, painel de madeira e cortinas, casa no Parque das Palmeiras, Recreio dos Bandeirantes.",
+    "Suíte com cabeceira rosa, penteadeira e piso de madeira, casa no Parque das Palmeiras, Recreio dos Bandeirantes.",
+    "Banheiro da suíte com bancada de duas cubas, metais dourados e box amplo, Parque das Palmeiras, Recreio dos Bandeirantes."
+  ],
+  "checagens": {
+    "c2s": "ATIVO em 01/12, R$ 3.900.000 (src/c2s_check.py). Reconferir no dia do post.",
+    "site": "Página ao vivo 200, sem selo de vendido, R$ 3.900.000,00, igual ao C2S. Ficha: casa duplex, 4 suítes, 2 vagas, 400 m² úteis, terreno 300 m².",
+    "auditoria": "15 fotos da Vic vistas em prancha, todas em luz de dia e nítidas. Fora: closet-9721 (roupas), cozinha-9688 e sala-9679 (ângulos repetidos). Sauna, placas solares, carregador de carro elétrico e sinuca estão na ficha mas sem foto, por isso fora dos Destaques."
+  }
+}

@@ -1,0 +1,48 @@
+{
+ "slot": "2026-12-04T09:00:00-03:00",
+ "codigo": "MU9269",
+ "preco": 4000000,
+ "condominio": "Rio Mar",
+ "bairro": "Barra da Tijuca",
+ "texto": "Casa à venda no Rio Mar, Barra da Tijuca\n\nTem gente que escolhe casa pela sala. Nesta, o nosso palpite é que a decisão sai antes, ainda no deck de madeira, de frente para a piscina de pastilhas.\n\nCasa triplex no condomínio Rio Mar, na Barra da Tijuca, com 4 suítes, 2 vagas e 292 m² de área útil em terreno de 260 m². A sala multiambientes reúne estar e jantar, com a adega climatizada à vista, e a área gourmet com churrasqueira fica do lado de fora. Na nossa leitura, é casa para quem gosta de receber e prefere que a conversa siga da mesa de jantar para a beira da piscina.\n\n✨ Destaques:\n✔️ 4 suítes\n✔️ Piscina revestida em pastilhas\n✔️ Deck de madeira\n✔️ Área gourmet com churrasqueira\n✔️ Adega climatizada\n✔️ Sala multiambientes\n\n💰 R$ 4.000.000\n📍 Rio Mar, Barra da Tijuca\n🔑 Cód. MU9269\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e agende uma visita reservada.\n\n#mullerimoveisrj #riomar #barradatijuca #casaavenda #casatriplex",
+ "midias": [
+  "sexta_2026-12-04/MU9269/01_fachada-casa.jpg",
+  "sexta_2026-12-04/MU9269/02_piscina-8491.jpg",
+  "sexta_2026-12-04/MU9269/03_varanda-8498.jpg",
+  "sexta_2026-12-04/MU9269/04_gourmet-8494.jpg",
+  "sexta_2026-12-04/MU9269/05_sala-8504.jpg",
+  "sexta_2026-12-04/MU9269/06_sala-8511.jpg",
+  "sexta_2026-12-04/MU9269/07_jantar-8525.jpg",
+  "sexta_2026-12-04/MU9269/08_adega-8513.jpg",
+  "sexta_2026-12-04/MU9269/09_cozinha-8519.jpg",
+  "sexta_2026-12-04/MU9269/10_suite-8529.jpg",
+  "sexta_2026-12-04/MU9269/11_banheiro-8536.jpg",
+  "sexta_2026-12-04/MU9269/12_terraco-8533.jpg"
+ ],
+ "altText": [
+  "Casa triplex branca vista do deck de madeira, com a piscina de pastilhas verdes ao lado no Rio Mar, Barra da Tijuca",
+  "Piscina revestida em pastilhas verdes com raia comprida e céu azul ao fundo no Rio Mar, Barra da Tijuca",
+  "Varanda coberta com mesa redonda de madeira, sofá e TV na parede de tijolinhos no Rio Mar, Barra da Tijuca",
+  "Área gourmet com churrasqueira, bancada branca e prateleiras de madeira no Rio Mar, Barra da Tijuca",
+  "Sala de estar com painel de TV, rack de madeira ripada e poltrona de couro no Rio Mar, Barra da Tijuca",
+  "Sala multiambientes com aparador e painéis ripados de madeira clara e a adega ao fundo no Rio Mar, Barra da Tijuca",
+  "Sala de jantar com mesa de madeira para oito lugares, pendentes brancos e painel ripado no Rio Mar, Barra da Tijuca",
+  "Adega climatizada com portas de vidro e prateleiras de madeira iluminadas no Rio Mar, Barra da Tijuca",
+  "Cozinha com ilha de frente ripada em madeira, armários claros e geladeira de inox no Rio Mar, Barra da Tijuca",
+  "Suíte com cama de casal, recamier claro, parede ripada escura e porta de vidro para o terraço no Rio Mar, Barra da Tijuca",
+  "Banheiro com cuba esculpida, marcenaria em madeira e box de vidro com janela para o verde no Rio Mar, Barra da Tijuca",
+  "Terraço com piso amadeirado, guarda-corpo de vidro e vista para as árvores do condomínio no Rio Mar, Barra da Tijuca"
+ ],
+ "familia": "A",
+ "estilo_abertura": "B",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/triplex-de-alto-padrao-a-venda-no-condominio-rio-mar-mu9269/",
+ "c2s_ok_em": "2026-12-02",
+ "checagens": {
+  "c2s": "ATIVO em 02/12. R$ 4.000.000 (reconferir no dia 04/12)",
+  "site": "pagina 200, checar_disponivel ok, status_no_site ok, preco do site igual ao C2S, sem contradicoes na ficha (coletor.baixar + extrai_ficha em 02/12)",
+  "capa_site": "vista a olho em 02/12, sem selo de vendido",
+  "repeticao": "checa_repeticao --dias 7: MU9269 LIVRE (saida 0)",
+  "auditoria": "12 fotos escolhidas das 15 novas de 02/12, todas 4:5 (1122x1402), ceu ensolarado, sem faixa desfocada. Fora: piscina-8489 (quase a mesma foto da fachada-casa e com vulto de pessoa dentro da casa ao fundo), jantar-8517 (repete o jantar-8525), suite-8531 (repete a suite-8529). Porta-retratos da sala-8504 e da suite-8529 conferidos ampliados: borrados. Ressalvas: sala-8511 tem garrafas de bebida no aparador e adega-8513 mostra garrafas (adega consta na ficha); terraco-8533 tem dois potes de pet no piso; na fachada-casa a Vic tirou objetos soltos do nicho (carrinho e mangueira que aparecem na capa do site). Churrasqueira aparece na gourmet-8494. Sem foto: garagem (2 vagas so no paragrafo, fora dos destaques). Diferenca de pixel contra a foto do site (audita_vic) NAO medida. A ficha do site traz endereco: fora do texto."
+ }
+}

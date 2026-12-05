@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "2026-12-01T15:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU8416",
+  "midia": "terca_2026-12-01/stories/1515_MU8416_passeio.mp4",
+  "musica": "mixkit_58",
+  "checagens": "C2S ATIVO 01/12 R$ 3.150.000 = pedido; checa_repeticao 7d LIVRE; passeio tela cheia 14 s, 5 fotos Vic 9:16 ensolaradas (fachada-01, piscina-05, fachada-02, piscina-06, varanda-08); audita_vic: todas editadas (dif 16,1 a 25,7); DESCARTADA fachada-03 (so parede lateral, nao mostra a casa); RISCO: a Vic informou que NAO existe foto interna (sala, cozinha, suite) no Drive/site, entao o passeio e so externo (regra 10.2 pede interior) e a casa nao aparece inteira em fachada-02; condominio 'Vivendas do Sol' (ficha trabalho ajustada de 'Vivendas Do Sol'); 4 suites, 400 m2, R$ 3.150.000, WhatsApp no fecho; selo MU, marca e @; sem endereco/lote; pico -1,8 dBFS; ultimo quadro e meio conferidos"
+ },
+ {
+  "slot": "2026-12-01T16:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU90532",
+  "midia": "terca_2026-12-01/stories/1615_MU90532_valor.mp4",
+  "musica": "mixkit_803",
+  "checagens": "C2S ATIVO 01/12 R$ 1.850.000 = pedido; checa_repeticao 7d LIVRE; Story de valor layout d (10.2b) --sem-registro, 9 s, titulo RECREIO; 5 fotos Vic 9:16 fim de tarde (fachada, piscina, gourmet, cozinha, suite); audita_vic: todas editadas (dif 14,5 a 27,3; teto/estrutura iguais ao site, sem luz nova; cor turquesa da casa e original); DESCARTADA sala-b2 (boneco de Natal e controle sobre o sofa); suite-f1 tem enfeites na estante mas sem retrato de pessoa; texto so da ficha (3 suites, piscina, area gourmet, 398 m2 terreno), sem 'Tour no Reel' (nao ha Reel); acentos e ultimo quadro conferidos; selo MU e @; sem endereco; pico -2,0 dBFS"
+ },
+ {
+  "slot": "2026-12-01T21:00:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU8831",
+  "midia": "terca_2026-12-01/stories/2100_MU8831_valor.mp4",
+  "musica": "mixkit_623",
+  "checagens": "C2S ATIVO 01/12 R$ 3.000.000 = pedido; checa_repeticao 7d LIVRE; Story de valor layout d, 10 s, titulo RECREIO; 6 fotos Vic 9:16 ensolaradas (fachada, piscina, gourmet, sala, cozinha, suite); audita_vic: 5 editadas (dif 17,9 a 31,2) e suite-1842 SEM PAR por ORB (conferida a olho: recorte da foto 07 do site, quarto com varanda, sem luz nova); casa nova e vazia, teto continua teto; fachada e cozinha sao recortes verticais (casa nao aparece inteira); texto da ficha (4 suites, piscina, churrasqueira, 350 m2 area util); acentos e ultimo quadro conferidos; selo MU e @; sem endereco; pico -2,2 dBFS"
+ }
+]

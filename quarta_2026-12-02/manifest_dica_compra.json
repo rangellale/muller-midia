@@ -1,0 +1,48 @@
+{
+ "slot": "2026-12-02T11:00:00-03:00",
+ "rede": "instagram",
+ "tipo": "dica",
+ "publico": "compra",
+ "familia": "E",
+ "formato": "isso_aquilo",
+ "codigo": null,
+ "tema": "Condomínio misto: você ama ou odeia? (casas e prédios no mesmo condomínio, compra, sem casas no meio)",
+ "texto": "Casa a venda na Barra da Tijuca em condomínio misto, com casas e prédios: você ama ou odeia?\n\nTem condomínio na Barra em que casas e prédios dividem o mesmo clube. Tem cliente que adora e tem cliente que não quer. Os dois lados têm motivo.\n\nO Muller explica, neste carrossel:\n🏖️ O lazer de clube: segundo ele, o Novo Leblon tem marina para barco e jet ski e até fazendinha.\n🚌 A rotina: no Nova Ipanema, clube forte, parque aquático, restaurante, ônibus e balsa. Para o Muller, ir a pé ao shopping é um grande diferencial.\n🏡 Casas e prédios lado a lado: no Pedra de Itaúna, só uma parte é de casas, e dentro dele há prédios de idades e metragens diferentes.\n🔑 Quem prefere só casas escolhe outro tipo de condomínio.\n\nTudo isso é a visão do Muller, de quem vive esse mercado. O melhor teste, na opinião dele: visitar um condomínio misto e um só de casas no mesmo dia.\n\nManda para quem está escolhendo condomínio na Barra.\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e conte o que você procura.\n\n#mullerimoveisrj #barradatijuca #novoleblon #novaipanema #pedradeitauna #casaavenda",
+ "midias": [
+  "quarta_2026-12-02/dica_compra/01.jpg",
+  "quarta_2026-12-02/dica_compra/02.jpg",
+  "quarta_2026-12-02/dica_compra/03.jpg",
+  "quarta_2026-12-02/dica_compra/04.jpg",
+  "quarta_2026-12-02/dica_compra/05.jpg",
+  "quarta_2026-12-02/dica_compra/06.jpg"
+ ],
+ "altText": [
+  "O Muller, de terno escuro, olha para a câmera com as mãos entrelaçadas, ao lado da pergunta: condomínio misto, você ama ou odeia?",
+  "Piscina de casa em condomínio no Novo Leblon, Barra da Tijuca, cercada de jardim tropical, com o tema: o lazer de clube",
+  "Casa com piscina de borda sinuosa e deck de madeira ao entardecer em condomínio no Nova Ipanema, Barra da Tijuca, com o tema: a rotina do morador",
+  "Casa contemporânea com piscina iluminada e deck de madeira ao entardecer em condomínio no Pedra de Itaúna, Barra da Tijuca, com o tema: casas e prédios lado a lado",
+  "Piscina de casa de alto padrão ao fundo, desfocada, com a visão do Muller: amor e ódio, e os dois lados têm motivo",
+  "O Muller, de camisa escura, usa o celular em sua mesa, com o convite: misto ou só de casas, a gente mostra os dois"
+ ],
+ "tiktok": {
+  "title": "Condomínio misto: você ama ou odeia? Barra da Tijuca",
+  "texto": "Condomínio misto, com casas e prédios: você ama ou odeia? Na visão do Muller, tem cliente que adora e tem cliente que não quer. Visite um misto e um só de casas no mesmo dia. Manda para quem está escolhendo condomínio na Barra.\n\n📲 Chame pelo WhatsApp 21 99361-7508\n\n#mullerimoveisrj #barradatijuca #casaavenda",
+  "midias": [
+   "quarta_2026-12-02/dica_compra/01.jpg",
+   "quarta_2026-12-02/dica_compra/02.jpg",
+   "quarta_2026-12-02/dica_compra/03.jpg",
+   "quarta_2026-12-02/dica_compra/04.jpg",
+   "quarta_2026-12-02/dica_compra/05.jpg",
+   "quarta_2026-12-02/dica_compra/06.jpg"
+  ]
+ },
+ "story": {
+  "slot": "2026-12-02T11:15:00-03:00",
+  "midia": "quarta_2026-12-02/stories/1115_dica_compra.mp4",
+  "musica": "mixkit_767",
+  "duracao": "15.6s 1080x1920, marca_story --sem-logo"
+ },
+ "fotos_muller": "capa 7D1EBC34 (boca fechada, logo a direita no feed e no Story), selo 440375AC, fecho 2026-11-04_03 (desfocado)",
+ "fundos": "MU7014 (Novo Leblon, quadro 1, foto de sala), MU8068 (Nova Ipanema, quadro 2 e veredito), MU6314 (Pedra de Itaúna, quadro 3); todos ATIVOS no C2S em 01/12 (reconferir 02/12); checa_repeticao 14 dias livre exceto MU8068 (usado 17/11, completa 15 dias em 02/12)",
+ "fotos_vic": "aprovadas Vic em trabalho/<MU>/aprovadas; quadros 2 e 3 e veredito em fim de tarde, quadro 1 interior de luz neutra (sem mistura dia x tarde)"
+}
