@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T17:55",
+ "gerado_em": "2026-12-06T18:55",
  "posts": [
   {
    "dateTime": "2026-12-06T06:30",
@@ -437,12 +437,12 @@
    "dateTime": "2026-12-06T18:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8731",
    "local": "Santa Monica Classic, Barra da Tijuca",
    "midias": [],
    "n_midias": 13,
-   "url": "",
+   "url": "https://www.instagram.com/p/Dgnxq8Diesp/",
    "rede": "instagram"
   },
   {
@@ -1538,18 +1538,6 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-08T18:05",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU9282",
-   "local": "Parque das Palmeiras, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 10,
-   "url": "",
-   "rede": "tiktok"
-  },
-  {
    "dateTime": "2026-12-08T19:00",
    "tipo": "POST",
    "draft": false,
@@ -1848,6 +1836,18 @@
    "n_midias": 10,
    "url": "",
    "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-09T14:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9282",
+   "local": "Parque das Palmeiras, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 10,
+   "url": "",
+   "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-09T15:00",
