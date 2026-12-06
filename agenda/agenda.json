@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T19:50",
+ "gerado_em": "2026-12-06T20:50",
  "posts": [
   {
    "dateTime": "2026-12-06T06:30",
@@ -497,12 +497,12 @@
    "dateTime": "2026-12-06T20:00",
    "tipo": "REEL",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/reel/Dgn_eN-y3Sv/",
    "rede": "instagram"
   },
   {
@@ -1190,6 +1190,30 @@
    "rede": "tiktok"
   },
   {
+   "dateTime": "2026-12-08T07:30",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU51030",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-08T07:45",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU51030",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
    "dateTime": "2026-12-08T08:00",
    "tipo": "POST",
    "draft": false,
@@ -1651,6 +1675,18 @@
    "draft": false,
    "status": "PENDING",
    "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-08T22:30",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU7166",
    "local": "",
    "midias": [],
    "n_midias": 1,
