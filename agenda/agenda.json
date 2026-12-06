@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T16:55",
+ "gerado_em": "2026-12-06T17:55",
  "posts": [
   {
    "dateTime": "2026-12-06T06:30",
@@ -123,18 +123,6 @@
   },
   {
    "dateTime": "2026-12-06T09:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046149245935569999",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-06T09:00",
    "tipo": "POST",
    "draft": false,
    "status": "PUBLISHED",
@@ -250,7 +238,7 @@
    "local": "",
    "midias": [],
    "n_midias": 5,
-   "url": "https://www.instagram.com/p/DgnI4EGmmhx/",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -262,7 +250,7 @@
    "local": "",
    "midias": [],
    "n_midias": 5,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716207886099090689",
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -274,7 +262,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046245976036819964",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -286,7 +274,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046253738456712955",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -298,7 +286,7 @@
    "local": "Santa Monica Jardins, Barra da Tijuca",
    "midias": [],
    "n_midias": 13,
-   "url": "https://www.instagram.com/p/DgnPw41kV3s/",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -310,7 +298,7 @@
    "local": "Santa Monica Jardins, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716223067080494343",
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -322,7 +310,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046283963671934908",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -334,7 +322,7 @@
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
    "n_midias": 12,
-   "url": "https://www.instagram.com/p/DgnWtGSDadg/",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -346,7 +334,7 @@
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
    "n_midias": 12,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716239330947157256",
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -358,7 +346,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046306839892377493",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -370,7 +358,7 @@
    "local": "Oceana Water Front",
    "midias": [],
    "n_midias": 11,
-   "url": "https://www.instagram.com/p/DgndeHFjEDj/",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -382,7 +370,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046336600836539721",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -394,7 +382,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046367266957915571",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -406,19 +394,19 @@
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/reel/DgnnJZ6MYC2/",
+   "url": "",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-06T16:30",
-   "tipo": "REEL",
+   "tipo": "POST",
    "draft": false,
    "status": "PUBLISHED",
    "codigo": "MU9977",
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716275029771635974",
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -430,14 +418,14 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046381840518997605",
+   "url": "",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-06T17:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
@@ -645,7 +633,7 @@
    "codigo": "MU7765",
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
-   "n_midias": 13,
+   "n_midias": 11,
    "url": "",
    "rede": "instagram"
   },
@@ -693,7 +681,7 @@
    "codigo": "MU9837",
    "local": "Maramar, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 13,
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -782,6 +770,18 @@
    "rede": "instagram"
   },
   {
+   "dateTime": "2026-12-07T10:30",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 0,
+   "url": "",
+   "rede": "gmb"
+  },
+  {
    "dateTime": "2026-12-07T11:00",
    "tipo": "POST",
    "draft": false,
@@ -789,7 +789,7 @@
    "codigo": "",
    "local": "",
    "midias": [],
-   "n_midias": 13,
+   "n_midias": 8,
    "url": "",
    "rede": "instagram"
   },
@@ -1149,7 +1149,7 @@
    "codigo": "MU8349",
    "local": "Del Lago, Barra da Tijuca",
    "midias": [],
-   "n_midias": 11,
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1173,7 +1173,7 @@
    "codigo": "MU7753",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 11,
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1221,7 +1221,7 @@
    "codigo": "",
    "local": "",
    "midias": [],
-   "n_midias": 11,
+   "n_midias": 7,
    "url": "",
    "rede": "instagram"
   },
@@ -1317,7 +1317,7 @@
    "codigo": "MU9842",
    "local": "Concetto Bianco, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 11,
+   "n_midias": 10,
    "url": "",
    "rede": "instagram"
   },
@@ -1503,7 +1503,7 @@
   },
   {
    "dateTime": "2026-12-08T16:35",
-   "tipo": "REEL",
+   "tipo": "POST",
    "draft": false,
    "status": "PENDING",
    "codigo": "",
@@ -1587,18 +1587,6 @@
   },
   {
    "dateTime": "2026-12-08T21:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-08T21:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1606,6 +1594,18 @@
    "local": "Onde fica: no Recreio dos Bandeirantes. Na divisão do Muller, o Recreio tem começo, meio e fim, e o Maramar está no fim.",
    "midias": [],
    "n_midias": 7,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-08T21:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
