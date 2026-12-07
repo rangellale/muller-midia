@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T09:55",
+ "gerado_em": "2026-12-07T11:05",
  "posts": [
   {
    "dateTime": "2026-12-07T06:30",
@@ -161,36 +161,36 @@
    "dateTime": "2026-12-07T10:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9677",
    "local": "Quintas do Rio, Barra da Tijuca",
    "midias": [],
    "n_midias": 13,
-   "url": null,
+   "url": "https://www.instagram.com/p/DgpflnMl4Nm/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-07T10:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9677",
    "local": "Quintas do Rio, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716547635808587009",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-07T10:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046911010098268394",
    "rede": "instagram"
   },
   {
@@ -1658,6 +1658,54 @@
    "rede": "instagram"
   },
   {
+   "dateTime": "2026-12-10T06:30",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9988",
+   "local": "Pedra Bonita, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 10,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-10T06:35",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9988",
+   "local": "Pedra Bonita, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 10,
+   "url": "",
+   "rede": "tiktok"
+  },
+  {
+   "dateTime": "2026-12-10T08:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU8962",
+   "local": "Interlagos de Itaúna, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 11,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-10T08:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU8962",
+   "local": "Interlagos de Itaúna, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 10,
+   "url": "",
+   "rede": "tiktok"
+  },
+  {
    "dateTime": "2026-12-10T10:00",
    "tipo": "POST",
    "draft": false,
@@ -1679,6 +1727,54 @@
    "midias": [],
    "n_midias": 9,
    "url": null,
+   "rede": "tiktok"
+  },
+  {
+   "dateTime": "2026-12-10T11:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9930",
+   "local": "Planicie do Araguaia, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 11,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-10T11:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9930",
+   "local": "Planicie do Araguaia, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 10,
+   "url": "",
+   "rede": "tiktok"
+  },
+  {
+   "dateTime": "2026-12-10T12:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9747",
+   "local": "Mandala, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 12,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-10T12:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9747",
+   "local": "Mandala, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 10,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1706,6 +1802,30 @@
    "rede": "tiktok"
   },
   {
+   "dateTime": "2026-12-10T14:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU7895",
+   "local": "Alameda dos Eucaliptos, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 11,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-10T14:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU7895",
+   "local": "Alameda dos Eucaliptos, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 10,
+   "url": "",
+   "rede": "tiktok"
+  },
+  {
    "dateTime": "2026-12-10T16:30",
    "tipo": "REEL",
    "draft": false,
@@ -1718,6 +1838,54 @@
    "rede": "instagram"
   },
   {
+   "dateTime": "2026-12-10T18:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU8326",
+   "local": "Bothanica Nature, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 11,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-10T18:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU8326",
+   "local": "Bothanica Nature, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 10,
+   "url": "",
+   "rede": "tiktok"
+  },
+  {
+   "dateTime": "2026-12-10T19:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9339",
+   "local": "Del Lago, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 11,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-10T19:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9339",
+   "local": "Del Lago, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 10,
+   "url": "",
+   "rede": "tiktok"
+  },
+  {
    "dateTime": "2026-12-10T20:00",
    "tipo": "POST",
    "draft": false,
@@ -1727,6 +1895,18 @@
    "midias": [],
    "n_midias": 11,
    "url": null,
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-10T23:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU81271",
+   "local": "Alameda dos Eucaliptos, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 1,
+   "url": "",
    "rede": "instagram"
   },
   {
