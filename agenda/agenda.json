@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T18:47",
+ "gerado_em": "2026-12-07T19:47",
  "posts": [
   {
    "dateTime": "2026-12-07T06:30",
@@ -425,24 +425,24 @@
    "dateTime": "2026-12-07T19:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU6745",
    "local": "Santa Monica Personal, Barra da Tijuca",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgqdOWuj-l4/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-07T19:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU6745",
    "local": "Santa Monica Personal, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716686643884739847",
    "rede": "tiktok"
   },
   {
@@ -454,7 +454,7 @@
    "local": "Santa Monica Jardins, Santa Helena e Village Marapendi, Barra da Tijuca",
    "midias": [],
    "n_midias": 13,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -466,7 +466,7 @@
    "local": "Santa Monica Jardins, Santa Helena e Village Marapendi, Barra da Tijuca",
    "midias": [],
    "n_midias": 9,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -478,7 +478,7 @@
    "local": "Crystal Lake, Barra da Tijuca",
    "midias": [],
    "n_midias": 13,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -490,7 +490,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -502,7 +502,7 @@
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -514,7 +514,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -526,7 +526,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -538,7 +538,7 @@
    "local": "",
    "midias": [],
    "n_midias": 6,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -550,7 +550,7 @@
    "local": "Crystal Lake, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -562,7 +562,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -802,7 +802,7 @@
    "local": "Ministro Lafayette de Andrada, Barra da Tijuca",
    "midias": [],
    "n_midias": 13,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -814,7 +814,7 @@
    "local": "Ministro Lafayette de Andrada, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -826,7 +826,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -838,7 +838,7 @@
    "local": "Jardins Barra Bonita, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -850,7 +850,7 @@
    "local": "Jardins Barra Bonita, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -862,7 +862,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -874,7 +874,7 @@
    "local": "Alphaville, Barra da Tijuca",
    "midias": [],
    "n_midias": 11,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -886,7 +886,7 @@
    "local": "Alphaville, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -898,7 +898,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -910,7 +910,7 @@
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 13,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -922,7 +922,7 @@
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -934,7 +934,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -946,7 +946,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -958,7 +958,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -970,7 +970,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -982,7 +982,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -994,7 +994,7 @@
    "local": "Parque das Palmeiras, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1006,7 +1006,7 @@
    "local": "Villaggio Felicitá, Barra da Tijuca",
    "midias": [],
    "n_midias": 13,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1018,7 +1018,7 @@
    "local": "Villaggio Felicitá, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1030,7 +1030,19 @@
    "local": "Wimbledon Park, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-08T21:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1042,19 +1054,7 @@
    "local": "Onde fica: no Recreio dos Bandeirantes. Na divisão do Muller, o Recreio tem começo, meio e fim, e o Maramar está no fim.",
    "midias": [],
    "n_midias": 7,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-08T21:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1066,7 +1066,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1078,7 +1078,7 @@
    "local": "Barra da Tijuca",
    "midias": [],
    "n_midias": 9,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1090,7 +1090,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1102,7 +1102,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1114,7 +1114,7 @@
    "local": "Jardins de Maria, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1126,7 +1126,7 @@
    "local": "Jardins de Maria, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
