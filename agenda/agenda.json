@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T19:47",
+ "gerado_em": "2026-12-07T20:47",
  "posts": [
   {
    "dateTime": "2026-12-07T06:30",
@@ -449,24 +449,24 @@
    "dateTime": "2026-12-07T20:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "Santa Monica Jardins, Santa Helena e Village Marapendi, Barra da Tijuca",
    "midias": [],
    "n_midias": 13,
-   "url": null,
+   "url": "https://www.instagram.com/p/DgqkL9ZiR9H/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-07T20:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "Santa Monica Jardins, Santa Helena e Village Marapendi, Barra da Tijuca",
    "midias": [],
    "n_midias": 9,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716702454024375572",
    "rede": "tiktok"
   },
   {
