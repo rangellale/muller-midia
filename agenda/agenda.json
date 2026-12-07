@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T12:58",
+ "gerado_em": "2026-12-07T13:55",
  "posts": [
   {
    "dateTime": "2026-12-07T06:30",
@@ -221,12 +221,12 @@
    "dateTime": "2026-12-07T12:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PUBLISHING",
+   "status": "PUBLISHED",
    "codigo": "MU7139",
    "local": "Santa Lúcia, Barra da Tijuca",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": "https://www.instagram.com/p/Dgp2I_TjFuc/",
    "rede": "instagram"
   },
   {
@@ -245,31 +245,31 @@
    "dateTime": "2026-12-07T12:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PUBLISHING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047000972311738590",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-07T13:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9770",
    "local": "Condomínio Mansões, Barra da Tijuca",
    "midias": [],
    "n_midias": 13,
-   "url": "",
+   "url": "https://www.instagram.com/p/Dgp3YfPFx17/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-07T13:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHING",
    "codigo": "MU9770",
    "local": "Condomínio Mansões, Barra da Tijuca",
    "midias": [],
@@ -281,7 +281,7 @@
    "dateTime": "2026-12-07T13:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHING",
    "codigo": "",
    "local": "",
    "midias": [],
