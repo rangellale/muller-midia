@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T20:48",
+ "gerado_em": "2026-12-07T18:47",
  "posts": [
   {
    "dateTime": "2026-12-07T06:30",
@@ -401,24 +401,24 @@
    "dateTime": "2026-12-07T17:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PUBLISHING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047124358060367544",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-07T18:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU50814",
    "local": "Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 13,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgqWdz4CRyZ/",
    "rede": "instagram"
   },
   {
@@ -663,18 +663,6 @@
   },
   {
    "dateTime": "2026-12-08T09:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-08T09:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -682,6 +670,18 @@
    "local": "",
    "midias": [],
    "n_midias": 7,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-08T09:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1035,18 +1035,6 @@
   },
   {
    "dateTime": "2026-12-08T21:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-08T21:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -1054,6 +1042,18 @@
    "local": "Onde fica: no Recreio dos Bandeirantes. Na divisão do Muller, o Recreio tem começo, meio e fim, e o Maramar está no fim.",
    "midias": [],
    "n_midias": 7,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-08T21:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
