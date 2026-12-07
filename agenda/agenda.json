@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T14:56",
+ "gerado_em": "2026-12-07T15:47",
  "posts": [
   {
    "dateTime": "2026-12-07T06:30",
@@ -34,7 +34,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046827532908647279",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -46,7 +46,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046834839050003740",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -70,7 +70,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046844218568663432",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -94,7 +94,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046858241361378956",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -118,7 +118,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046874902411961889",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -142,7 +142,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046880400336212805",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -154,7 +154,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046887965085518732",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -190,8 +190,20 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046911010098268394",
+   "url": "",
    "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-07T10:30",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 0,
+   "url": "",
+   "rede": "gmb"
   },
   {
    "dateTime": "2026-12-07T11:00",
@@ -214,7 +226,7 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4046946078854331757",
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -293,12 +305,12 @@
    "dateTime": "2026-12-07T14:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PUBLISHING",
+   "status": "PUBLISHED",
    "codigo": "MU9968",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716620747774381333",
    "rede": "tiktok"
   },
   {
@@ -317,7 +329,7 @@
    "dateTime": "2026-12-07T15:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHING",
    "codigo": "MU8639",
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [],
@@ -329,7 +341,7 @@
    "dateTime": "2026-12-07T15:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHING",
    "codigo": "MU8639",
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [],
@@ -341,7 +353,7 @@
    "dateTime": "2026-12-07T15:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHING",
    "codigo": "",
    "local": "",
    "midias": [],
@@ -651,18 +663,6 @@
   },
   {
    "dateTime": "2026-12-08T09:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 7,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-08T09:00",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
@@ -670,6 +670,18 @@
    "local": "",
    "midias": [],
    "n_midias": 1,
+   "url": "",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-08T09:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 7,
    "url": "",
    "rede": "instagram"
   },
@@ -1015,7 +1027,7 @@
    "draft": false,
    "status": "PENDING",
    "codigo": "",
-   "local": "Maramar, Recreio dos Bandeirantes",
+   "local": "Maramar, Recreio dos Bandeirantes (dica, 4 casas: MU7810 MU7495 MU900169 MU8058)",
    "midias": [],
    "n_midias": 7,
    "url": "",
@@ -1267,7 +1279,7 @@
    "draft": false,
    "status": "PENDING",
    "codigo": "",
-   "local": "Recreio dos Bandeirantes",
+   "local": "Recreio dos Bandeirantes (4 casas: MU90532 MU9765 MU8921 MU8131)",
    "midias": [],
    "n_midias": 9,
    "url": "",
@@ -1279,7 +1291,7 @@
    "draft": false,
    "status": "PENDING",
    "codigo": "",
-   "local": "Recreio dos Bandeirantes",
+   "local": "4 casas Recreio",
    "midias": [],
    "n_midias": 9,
    "url": "",
@@ -1375,7 +1387,7 @@
    "draft": false,
    "status": "PENDING",
    "codigo": "",
-   "local": "",
+   "local": "dica escolher casa",
    "midias": [],
    "n_midias": 5,
    "url": "",
@@ -1387,7 +1399,7 @@
    "draft": false,
    "status": "PENDING",
    "codigo": "",
-   "local": "",
+   "local": "dica escolher casa",
    "midias": [],
    "n_midias": 5,
    "url": "",
@@ -1555,7 +1567,7 @@
    "draft": false,
    "status": "PENDING",
    "codigo": "",
-   "local": "",
+   "local": "dica vender (decorada)",
    "midias": [],
    "n_midias": 7,
    "url": "",
@@ -1567,7 +1579,7 @@
    "draft": false,
    "status": "PENDING",
    "codigo": "",
-   "local": "",
+   "local": "dica vender (decorada)",
    "midias": [],
    "n_midias": 7,
    "url": "",
