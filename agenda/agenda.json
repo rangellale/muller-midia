@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T16:47",
+ "gerado_em": "2026-12-07T20:48",
  "posts": [
   {
    "dateTime": "2026-12-07T06:30",
@@ -293,12 +293,12 @@
    "dateTime": "2026-12-07T14:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PUBLISHING",
+   "status": "PUBLISHED",
    "codigo": "MU9968",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgqOgKtj2_e/",
    "rede": "instagram"
   },
   {
@@ -341,24 +341,24 @@
    "dateTime": "2026-12-07T15:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PUBLISHING",
+   "status": "PUBLISHED",
    "codigo": "MU8639",
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716653151683710229",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-07T15:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PUBLISHING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047063879176451078",
    "rede": "instagram"
   },
   {
@@ -389,19 +389,19 @@
    "dateTime": "2026-12-07T16:30",
    "tipo": "REEL",
    "draft": false,
-   "status": "PUBLISHING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/reel/DgqO1xYxP23/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-07T17:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHING",
    "codigo": "",
    "local": "",
    "midias": [],
@@ -756,6 +756,18 @@
    "n_midias": 1,
    "url": "",
    "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-08T10:30",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 0,
+   "url": "",
+   "rede": "gmb"
   },
   {
    "dateTime": "2026-12-08T11:00",
@@ -1308,6 +1320,18 @@
    "n_midias": 1,
    "url": "",
    "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-09T10:30",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 0,
+   "url": "",
+   "rede": "gmb"
   },
   {
    "dateTime": "2026-12-09T11:00",
