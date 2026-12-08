@@ -1,570 +1,6 @@
 {
- "gerado_em": "2026-12-08T12:47",
+ "gerado_em": "2026-12-08T13:47-03:00",
  "posts": [
-  {
-   "dateTime": "2026-12-07T06:30",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU7244",
-   "local": "Alphaville, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 13,
-   "url": "https://www.instagram.com/p/DgpHshWIdD0/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T06:35",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU7244",
-   "local": "Alphaville, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 10,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716493355114417460",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-07T07:30",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T07:45",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T08:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU7765",
-   "local": "Rio Mar, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 11,
-   "url": "https://www.instagram.com/p/DgpR9ADIUw0/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T08:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T08:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU7765",
-   "local": "Rio Mar, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 10,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716515955270094081",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-07T08:30",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T09:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU9837",
-   "local": "Maramar, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 12,
-   "url": "https://www.instagram.com/p/DgpZQpRDsvr/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T09:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T09:05",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU9837",
-   "local": "Maramar, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 10,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716532207333952820",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-07T09:15",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T09:30",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T10:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU9677",
-   "local": "Quintas do Rio, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 13,
-   "url": "https://www.instagram.com/p/DgpflnMl4Nm/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T10:05",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU9677",
-   "local": "Quintas do Rio, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 10,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716547635808587009",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-07T10:15",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T10:30",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 0,
-   "url": "",
-   "rede": "gmb"
-  },
-  {
-   "dateTime": "2026-12-07T11:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 8,
-   "url": "https://www.instagram.com/p/Dgpms_TkfSN/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T11:15",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T12:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU7139",
-   "local": "Santa Lúcia, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 12,
-   "url": "https://www.instagram.com/p/Dgp2I_TjFuc/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T12:05",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU7139",
-   "local": "Santa Lúcia, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 10,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716606247339937032",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-07T12:30",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047000972311738590",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T13:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU9770",
-   "local": "Condomínio Mansões, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 13,
-   "url": "https://www.instagram.com/p/Dgp3YfPFx17/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T13:30",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047020119372042863",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T14:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU9968",
-   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 12,
-   "url": "https://www.instagram.com/p/DgqOgKtj2_e/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T14:05",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU9968",
-   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 10,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716620747774381333",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-07T14:15",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047036922042023869",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T15:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU8639",
-   "local": "Vivendas do Sol, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 11,
-   "url": "https://www.instagram.com/p/DgqLj_LDctR/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T15:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU8639",
-   "local": "Vivendas do Sol, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 10,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716653151683710229",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-07T15:15",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047063879176451078",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T16:05",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU9770",
-   "local": "Condomínio Mansões, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 10,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716650852261334279",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-07T16:15",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047098556077878425",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T16:30",
-   "tipo": "REEL",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/reel/DgqO1xYxP23/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T17:15",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047124358060367544",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T18:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU50814",
-   "local": "Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 13,
-   "url": "https://www.instagram.com/p/DgqWdz4CRyZ/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T19:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU6745",
-   "local": "Santa Monica Personal, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 12,
-   "url": "https://www.instagram.com/p/DgqdOWuj-l4/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T19:05",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU6745",
-   "local": "Santa Monica Personal, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 10,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716686643884739847",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-07T20:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "Santa Monica Jardins, Santa Helena e Village Marapendi, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 13,
-   "url": "https://www.instagram.com/p/DgqkL9ZiR9H/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T20:05",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "Santa Monica Jardins, Santa Helena e Village Marapendi, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 9,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716702454024375572",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-07T21:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU7093",
-   "local": "Crystal Lake, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 13,
-   "url": "https://www.instagram.com/p/DgqrIArjqXF/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T21:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047236839180024810",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T22:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU9367",
-   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 12,
-   "url": "https://www.instagram.com/p/Dgqx6a6H4Kj/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T22:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047266744312799891",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T22:30",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047280385254879462",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T23:00",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 6,
-   "url": "https://www.instagram.com/p/Dgq4ppNG685/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-07T23:05",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "MU7093",
-   "local": "Crystal Lake, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 10,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716748448942378247",
-   "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-07T23:15",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047302894608040724",
-   "rede": "instagram"
-  },
   {
    "dateTime": "2026-12-08T06:30",
    "tipo": "POST",
@@ -572,7 +8,9 @@
    "status": "PUBLISHED",
    "codigo": "MU8349",
    "local": "Del Lago, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-16020764548070092885.jpeg"
+   ],
    "n_midias": 12,
    "url": "https://www.instagram.com/p/DgrsEbAG019/",
    "rede": "instagram"
@@ -584,7 +22,9 @@
    "status": "PUBLISHED",
    "codigo": "MU8349",
    "local": "Del Lago, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-9135118090498935292.jpeg"
+   ],
    "n_midias": 10,
    "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716864435394022676",
    "rede": "tiktok"
@@ -594,9 +34,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-15350131329541566546.mp4"
+   ],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047552275426740854",
    "rede": "instagram"
@@ -606,11 +48,27 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-17785220337602725093.mp4"
+   ],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047559603217979605",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-08T08:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-9792934159717298498.mp4"
+   ],
+   "n_midias": 1,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047569406367906842",
    "rede": "instagram"
   },
   {
@@ -620,21 +78,11 @@
    "status": "PUBLISHED",
    "codigo": "MU7753",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-16629812872432331651.jpeg"
+   ],
    "n_midias": 12,
    "url": "https://www.instagram.com/p/Dgr2wK2mzxK/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-08T08:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": null,
-   "local": null,
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047569406367906842",
    "rede": "instagram"
   },
   {
@@ -644,7 +92,9 @@
    "status": "PUBLISHED",
    "codigo": "MU7753",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-1223243872625586140.jpeg"
+   ],
    "n_midias": 10,
    "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716887735230860551",
    "rede": "tiktok"
@@ -654,11 +104,27 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-10949341859822836608.mp4"
+   ],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047583122386735233",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-08T09:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-12378547951849708976.mp4"
+   ],
+   "n_midias": 1,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047598854823309084",
    "rede": "instagram"
   },
   {
@@ -666,23 +132,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-9915920931057987256.jpeg"
+   ],
    "n_midias": 7,
    "url": "https://www.instagram.com/p/Dgr9a6Cm1wG/",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-08T09:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": null,
-   "local": null,
-   "midias": [],
-   "n_midias": 1,
-   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047598854823309084",
    "rede": "instagram"
   },
   {
@@ -690,9 +146,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-11841346566599498117.mp4"
+   ],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047604938546696403",
    "rede": "instagram"
@@ -702,9 +160,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-2042482138755892106.mp4"
+   ],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047612914359237300",
    "rede": "instagram"
@@ -714,9 +174,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-3219371148145383895.mp4"
+   ],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047620015887296263",
    "rede": "instagram"
@@ -728,7 +190,9 @@
    "status": "PUBLISHED",
    "codigo": "MU9829",
    "local": "Art Life, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-17654947767695231015.jpeg"
+   ],
    "n_midias": 11,
    "url": "https://www.instagram.com/p/DgsEZFbm2CR/",
    "rede": "instagram"
@@ -740,7 +204,9 @@
    "status": "PUBLISHED",
    "codigo": "MU9829",
    "local": "Art Life, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-17761409178019907063.jpeg"
+   ],
    "n_midias": 10,
    "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716919356378172724",
    "rede": "tiktok"
@@ -750,24 +216,14 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-11100237627165332256.mp4"
+   ],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047635323795294662",
    "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-08T10:30",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
-   "codigo": null,
-   "local": null,
-   "midias": [],
-   "n_midias": 0,
-   "url": "https://local.google.com/place?id=2330151794559440740&use=posts&lpsid=CAIQACoeChxtc3BfaDpGNVRCbTRNcGkxSGh3TkkzQkh6N3NR",
-   "rede": "gmb"
   },
   {
    "dateTime": "2026-12-08T11:00",
@@ -776,7 +232,9 @@
    "status": "PUBLISHED",
    "codigo": "MU9842",
    "local": "Concetto Bianco, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-420646795512664739.jpeg"
+   ],
    "n_midias": 10,
    "url": "https://www.instagram.com/p/DgsLYUQG6CW/",
    "rede": "instagram"
@@ -788,7 +246,9 @@
    "status": "PUBLISHED",
    "codigo": "MU9842",
    "local": "Concetto Bianco, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-5837219947895588204.jpeg"
+   ],
    "n_midias": 10,
    "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716934768264301830",
    "rede": "tiktok"
@@ -826,8 +286,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-6160176351788982952.mp4"
    ],
@@ -839,42 +299,42 @@
    "dateTime": "2026-12-08T13:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8186",
    "local": "Jardins Barra Bonita, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-8905915138301590159.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "https://www.instagram.com/p/DgsY8P9m7OY/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-08T13:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8186",
    "local": "Jardins Barra Bonita, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14418837193675962621.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716966094992329991",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-08T13:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "status": "PUBLISHED",
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3241162271796223169.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047733587586739666",
    "rede": "instagram"
   },
   {
@@ -888,7 +348,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-11627241308473999468.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -902,7 +362,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-11107589776101553035.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -910,13 +370,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5123627039500714901.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -930,7 +390,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-16750133156462395701.jpeg"
    ],
    "n_midias": 13,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -944,7 +404,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-1437937658746430536.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -952,13 +412,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17582909330660158681.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -966,13 +426,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-16089016341676380708.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -980,13 +440,13 @@
    "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-10471781621726588493.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -994,13 +454,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-10471781621726588493.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1008,13 +468,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12939840924196051585.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1028,7 +488,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-1660903748047272356.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1042,7 +502,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-2007174510819890243.jpeg"
    ],
    "n_midias": 13,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1056,7 +516,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-5260644787595813485.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1070,7 +530,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-2027442981104079630.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1078,13 +538,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-15445366144398972694.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1092,13 +552,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "MU7810",
    "local": "Onde fica: no Recreio dos Bandeirantes. Na divisão do Muller, o Recreio tem começo, meio e fim, e o Maramar está no fim.",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2114631058669439444.jpeg"
    ],
    "n_midias": 7,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1106,13 +566,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3329155355557565981.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1120,13 +580,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11819958452478784412.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1140,7 +600,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-8004608353784278484.jpeg"
    ],
    "n_midias": 14,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1148,13 +608,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11761719032715680553.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1162,13 +622,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-807963884521500371.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1182,7 +642,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-8281205499638937727.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1196,7 +656,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-559774096512301653.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1206,9 +666,11 @@
    "status": "PENDING",
    "codigo": "MU9955",
    "local": "Concetto Nero, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-5889524836517692992.jpeg"
+   ],
    "n_midias": 11,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1218,9 +680,11 @@
    "status": "PENDING",
    "codigo": "MU9955",
    "local": "Concetto Nero, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-11186552818557886328.jpeg"
+   ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1228,11 +692,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-18099058648899752893.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1240,11 +706,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-17404968441248710653.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1254,9 +722,11 @@
    "status": "PENDING",
    "codigo": "MU9351",
    "local": "Quintas do Rio, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-8180885574677387772.jpeg"
+   ],
    "n_midias": 12,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1264,11 +734,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-5462200650068894915.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1278,9 +750,11 @@
    "status": "PENDING",
    "codigo": "MU9351",
    "local": "Quintas do Rio, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-14563321317100793269.jpeg"
+   ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1288,11 +762,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-3728869662794284389.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1302,9 +778,11 @@
    "status": "PENDING",
    "codigo": "MU7598",
    "local": "Rio Mar, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-15782162593667151231.jpeg"
+   ],
    "n_midias": 11,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1312,11 +790,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-23165581857044866.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1326,9 +806,11 @@
    "status": "PENDING",
    "codigo": "MU7598",
    "local": "Rio Mar, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-11141072774388530180.jpeg"
+   ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1336,11 +818,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-12645675227998713392.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1348,11 +832,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-5373414113738956207.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1360,11 +846,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "MU90532",
+   "local": "Recreio dos Bandeirantes (4 casas: MU90532, MU9765, MU8921, MU8131)",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-2238836319197845504.jpeg"
+   ],
    "n_midias": 9,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1372,11 +860,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "MU90532",
+   "local": "Recreio dos Bandeirantes (4 casas: MU90532, MU9765, MU8921, MU8131)",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-3928521979808057491.jpeg"
+   ],
    "n_midias": 9,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1384,24 +874,14 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-3546797018373832878.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-09T10:30",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
-   "n_midias": 0,
-   "url": null,
-   "rede": "gmb"
   },
   {
    "dateTime": "2026-12-09T11:00",
@@ -1410,9 +890,11 @@
    "status": "PENDING",
    "codigo": "MU8517",
    "local": "Santa Monica Jardins, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-16763122612814383263.jpeg"
+   ],
    "n_midias": 13,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1422,9 +904,11 @@
    "status": "PENDING",
    "codigo": "MU8517",
    "local": "Santa Monica Jardins, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-11688213138575425141.jpeg"
+   ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1432,11 +916,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-3490714772908222867.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1450,7 +936,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-16263211984849844813.jpeg"
    ],
    "n_midias": 8,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1464,7 +950,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-17487141967134345408.jpeg"
    ],
    "n_midias": 8,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1472,13 +958,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-7232921499375936857.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1486,13 +972,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-28401613894996105.jpeg"
    ],
    "n_midias": 5,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1500,13 +986,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-10471983057026524651.jpeg"
    ],
    "n_midias": 5,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1514,13 +1000,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-6323523993508733752.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1528,13 +1014,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-8271596964779833503.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1548,7 +1034,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-17043433311262107456.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1562,7 +1048,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-14029884489630700275.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1570,13 +1056,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-471653254813211701.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1590,7 +1076,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-16370861533766887598.jpeg"
    ],
    "n_midias": 9,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1604,7 +1090,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-2904572698007832091.jpeg"
    ],
    "n_midias": 9,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1612,13 +1098,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17154570239278973011.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1626,13 +1112,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5824857290308586700.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1640,13 +1126,13 @@
    "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-8556917043289773887.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1654,13 +1140,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11069564188998883439.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1674,7 +1160,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-17211623182035635055.jpeg"
    ],
    "n_midias": 13,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1688,7 +1174,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-5186697827426086896.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1696,13 +1182,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13223400464635997119.jpeg"
    ],
    "n_midias": 7,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1710,13 +1196,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14595992957324641803.jpeg"
    ],
    "n_midias": 7,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1724,13 +1210,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2262949541863003173.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1744,7 +1230,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-13926829479391835631.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1752,13 +1238,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11138571359779125235.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1772,7 +1258,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-13274239415796773655.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1780,13 +1266,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4014217146857066544.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1800,7 +1286,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-18294536599220846948.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1808,13 +1294,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11754523792371395232.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1822,13 +1308,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2726509131754552111.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1842,7 +1328,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-10579038792352319776.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1852,9 +1338,11 @@
    "status": "PENDING",
    "codigo": "MU9988",
    "local": "Pedra Bonita, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-1069414343176898374.jpeg"
+   ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1864,9 +1352,11 @@
    "status": "PENDING",
    "codigo": "MU9988",
    "local": "Pedra Bonita, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-5580106181720706657.jpeg"
+   ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1874,11 +1364,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-16978543816842067715.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1886,11 +1378,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-5925062658159691461.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1900,9 +1394,11 @@
    "status": "PENDING",
    "codigo": "MU8962",
    "local": "Interlagos de Itaúna, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-808509024707887568.jpeg"
+   ],
    "n_midias": 11,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1910,11 +1406,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-10465377560445198871.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1924,9 +1422,11 @@
    "status": "PENDING",
    "codigo": "MU8962",
    "local": "Interlagos de Itaúna, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-2185010369362587906.jpeg"
+   ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1934,11 +1434,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-15088649264273431590.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1946,11 +1448,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-14473338656943011609.jpeg"
+   ],
    "n_midias": 6,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1958,11 +1462,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-9011805588994383974.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1970,11 +1476,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-3042119214326411756.jpeg"
+   ],
    "n_midias": 6,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -1982,11 +1490,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-16828548722027473480.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -1994,11 +1504,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-6128329972861703445.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2008,9 +1520,11 @@
    "status": "PENDING",
    "codigo": "MU9482",
    "local": "Del Lago, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-13181516686705697133.jpeg"
+   ],
    "n_midias": 9,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2020,9 +1534,11 @@
    "status": "PENDING",
    "codigo": "MU9482",
    "local": "Del Lago, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-10872633120733806056.jpeg"
+   ],
    "n_midias": 9,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2030,24 +1546,14 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-5129352635795139391.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-10T10:30",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
-   "n_midias": 0,
-   "url": null,
-   "rede": "gmb"
   },
   {
    "dateTime": "2026-12-10T11:00",
@@ -2056,9 +1562,11 @@
    "status": "PENDING",
    "codigo": "MU9930",
    "local": "Planicie do Araguaia, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-15140548836068567196.jpeg"
+   ],
    "n_midias": 11,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2068,9 +1576,11 @@
    "status": "PENDING",
    "codigo": "MU9930",
    "local": "Planicie do Araguaia, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-2547521567385478850.jpeg"
+   ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2084,7 +1594,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-304536937948492923.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2098,7 +1608,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-16051514860404896924.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2106,13 +1616,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5110513389836606334.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2126,7 +1636,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-14924240124124834421.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2140,7 +1650,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-11057161361110970167.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2148,13 +1658,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17221981921129770766.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2168,7 +1678,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-9083469033565740342.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2182,7 +1692,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-7586758472821944003.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2190,13 +1700,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1796633844673370146.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2210,7 +1720,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-6164289804586670898.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2218,13 +1728,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1284710308657883397.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2232,13 +1742,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1576536147157583742.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2246,13 +1756,13 @@
    "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1240647541895737712.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2260,13 +1770,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1240647541895737712.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2274,13 +1784,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-611470872861510341.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2294,7 +1804,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-12153679131093131499.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2308,7 +1818,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-12454571880987099161.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2316,13 +1826,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13013449408578222701.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2336,7 +1846,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-15089201578223018843.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2350,7 +1860,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-10904619484252070773.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2364,7 +1874,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-15107354913525314813.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2372,13 +1882,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4038584717254071850.jpeg"
    ],
    "n_midias": 7,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2386,13 +1896,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1489953616159771990.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2400,13 +1910,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3670766189545214020.jpeg"
    ],
    "n_midias": 7,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2414,13 +1924,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5721440300005420323.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2434,7 +1944,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-12998910082067337122.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2442,13 +1952,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9788640972075759331.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2456,13 +1966,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17986557347485594066.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2476,7 +1986,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-16749271772958669530.jpeg"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2486,9 +1996,11 @@
    "status": "PENDING",
    "codigo": "MU6801",
    "local": "Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-16252194053640855347.jpeg"
+   ],
    "n_midias": 13,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2498,9 +2010,11 @@
    "status": "PENDING",
    "codigo": "MU6801",
    "local": "Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-17193417826616848932.jpeg"
+   ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2508,11 +2022,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-15226338063214247355.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2520,11 +2036,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-15516752807581321533.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2534,9 +2052,11 @@
    "status": "PENDING",
    "codigo": "MU6636",
    "local": "Sofisticato, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-6768516540133758126.jpeg"
+   ],
    "n_midias": 9,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2544,11 +2064,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-147221075311313295.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2558,9 +2080,11 @@
    "status": "PENDING",
    "codigo": "MU6636",
    "local": "Sofisticato, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-10246591362792871666.jpeg"
+   ],
    "n_midias": 9,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2568,11 +2092,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-4926243730685743892.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2582,9 +2108,11 @@
    "status": "PENDING",
    "codigo": "MU8967",
    "local": "Nova Barra, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-14180033942998088148.jpeg"
+   ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2592,11 +2120,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-14421107349336509937.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2604,11 +2134,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-16874577739910447570.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2616,11 +2148,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-587009931763456549.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2630,9 +2164,11 @@
    "status": "PENDING",
    "codigo": "MU8630",
    "local": "Malibu, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-9966928320583859915.jpeg"
+   ],
    "n_midias": 12,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2642,9 +2178,11 @@
    "status": "PENDING",
    "codigo": "MU8630",
    "local": "Malibu, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-17871910400294585808.jpeg"
+   ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2652,24 +2190,14 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-15372963507741595673.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-11T10:30",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
-   "n_midias": 0,
-   "url": null,
-   "rede": "gmb"
   },
   {
    "dateTime": "2026-12-11T11:00",
@@ -2678,9 +2206,11 @@
    "status": "PENDING",
    "codigo": "MU9029",
    "local": "Porto Dos Cabritos, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-9538759101397635778.jpeg"
+   ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2690,9 +2220,11 @@
    "status": "PENDING",
    "codigo": "MU9029",
    "local": "Porto Dos Cabritos, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-6757177715325513561.jpeg"
+   ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2700,13 +2232,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2469679923298331181.jpeg"
    ],
    "n_midias": 6,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2714,13 +2246,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9858940495864574937.jpeg"
    ],
    "n_midias": 6,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2728,13 +2260,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-7194308615188803698.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2742,13 +2274,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13411504123638348515.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2762,7 +2294,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-10877020027720044965.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2776,7 +2308,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-12299417366556680606.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2784,13 +2316,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1216960890005826899.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2804,7 +2336,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-3174650338157965389.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2812,13 +2344,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4898537512995920635.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2832,7 +2364,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-17648076971239670153.jpeg"
    ],
    "n_midias": 9,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2846,7 +2378,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-17684822896329375200.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2854,13 +2386,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-18217090118062819658.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2868,13 +2400,13 @@
    "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202610/7250391-file-16806026850907158169.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2882,13 +2414,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202610/7250391-file-16806026850907158169.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2896,13 +2428,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11484327500420158859.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2916,7 +2448,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-12706323363483883323.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2930,7 +2462,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-13133142741408140385.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2944,7 +2476,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-2756356708631229785.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2958,7 +2490,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-11576214400608908658.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -2966,13 +2498,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "MU9698",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-8751822587751071406.jpeg"
    ],
    "n_midias": 5,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2986,7 +2518,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-16559506588283959065.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -2994,13 +2526,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11070053423792087634.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -3014,7 +2546,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-462595698561742286.jpeg"
    ],
    "n_midias": 13,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -3022,13 +2554,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-6046656898382451407.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -3042,7 +2574,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-6407670473723862605.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -3050,13 +2582,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
+   "codigo": "",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-6459800691087903892.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -3070,7 +2602,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-6550517948525350545.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -3084,7 +2616,7 @@
     "https://static.metricool.com/planner/202611/7250391-file-10905151353740206568.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -3098,7 +2630,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-15019439231604064454.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -3106,11 +2638,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-16087985369987772987.jpeg"
+   ],
    "n_midias": 7,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -3118,11 +2652,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-14603674175736220450.jpeg"
+   ],
    "n_midias": 7,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -3130,35 +2666,27 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-10096964248870525202.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-12T10:30",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
-   "n_midias": 0,
-   "url": null,
-   "rede": "gmb"
   },
   {
    "dateTime": "2026-12-12T16:30",
    "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202610/7250391-file-13564130561328859673.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -3166,11 +2694,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-1220519448340599731.jpeg"
+   ],
    "n_midias": 6,
-   "url": null,
+   "url": "",
    "rede": "instagram"
   },
   {
@@ -3178,11 +2708,13 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-10798523992115153481.jpeg"
+   ],
    "n_midias": 6,
-   "url": null,
+   "url": "",
    "rede": "tiktok"
   },
   {
@@ -3190,24 +2722,14 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-1530578603782491738.mp4"
+   ],
    "n_midias": 1,
-   "url": null,
+   "url": "",
    "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-13T10:30",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": null,
-   "local": null,
-   "midias": [],
-   "n_midias": 0,
-   "url": null,
-   "rede": "gmb"
   }
  ]
 }
