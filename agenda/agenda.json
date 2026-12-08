@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T13:47-03:00",
+ "gerado_em": "2026-12-08T14:47-03:00",
  "posts": [
   {
    "dateTime": "2026-12-08T06:30",
@@ -341,42 +341,42 @@
    "dateTime": "2026-12-08T14:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9348",
    "local": "Alphaville, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11627241308473999468.jpeg"
    ],
    "n_midias": 11,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgsgwTtDU3K/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-08T14:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9348",
    "local": "Alphaville, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11107589776101553035.jpeg"
    ],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716982146249936149",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-08T14:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5123627039500714901.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047755963915826340",
    "rede": "instagram"
   },
   {
@@ -552,7 +552,7 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU7810",
+   "codigo": "",
    "local": "Onde fica: no Recreio dos Bandeirantes. Na divisão do Muller, o Recreio tem começo, meio e fim, e o Maramar está no fim.",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2114631058669439444.jpeg"
@@ -2498,7 +2498,7 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU9698",
+   "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-8751822587751071406.jpeg"
