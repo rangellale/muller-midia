@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T07:47",
+ "gerado_em": "2026-12-08T08:47",
  "posts": [
   {
    "dateTime": "2026-12-07T06:30",
@@ -617,48 +617,48 @@
    "dateTime": "2026-12-08T08:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7753",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": "https://www.instagram.com/p/Dgr2wK2mzxK/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-08T08:00",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047569406367906842",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-08T08:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7753",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716887735230860551",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-08T08:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047583122386735233",
    "rede": "instagram"
   },
   {
