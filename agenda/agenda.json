@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T09:47",
+ "gerado_em": "2026-12-08T11:47",
  "posts": [
   {
    "dateTime": "2026-12-07T06:30",
@@ -594,8 +594,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047552275426740854",
@@ -606,8 +606,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047559603217979605",
@@ -630,8 +630,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047569406367906842",
@@ -654,8 +654,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047583122386735233",
@@ -666,8 +666,8 @@
    "tipo": "POST",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 7,
    "url": "https://www.instagram.com/p/Dgr9a6Cm1wG/",
@@ -678,8 +678,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047598854823309084",
@@ -690,8 +690,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047604938546696403",
@@ -702,8 +702,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047612914359237300",
@@ -714,8 +714,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047620015887296263",
@@ -750,8 +750,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PUBLISHED",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4047635323795294662",
@@ -761,36 +761,36 @@
    "dateTime": "2026-12-08T10:30",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "status": "PUBLISHED",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 0,
-   "url": "",
+   "url": "https://local.google.com/place?id=2330151794559440740&use=posts&lpsid=CAIQACoeChxtc3BfaDpGNVRCbTRNcGkxSGh3TkkzQkh6N3NR",
    "rede": "gmb"
   },
   {
    "dateTime": "2026-12-08T11:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9842",
    "local": "Concetto Bianco, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgsLYUQG6CW/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-08T11:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9842",
    "local": "Concetto Bianco, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7716934768264301830",
    "rede": "tiktok"
   },
   {
@@ -822,8 +822,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": null,
@@ -858,8 +858,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": null,
@@ -894,8 +894,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": null,
@@ -930,8 +930,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": null,
@@ -942,8 +942,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": null,
@@ -954,8 +954,8 @@
    "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": null,
@@ -966,8 +966,8 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": null,
@@ -978,8 +978,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": null,
@@ -1038,8 +1038,8 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "Onde fica: no Recreio dos Bandeirantes. Na divisão do Muller, o Recreio tem começo, meio e fim, e o Maramar está no fim.",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 7,
    "url": null,
@@ -1050,8 +1050,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": null,
@@ -1062,8 +1062,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": null,
@@ -1074,10 +1074,10 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU50715",
-   "local": "Barra da Tijuca",
+   "codigo": "MU51024",
+   "local": "Onda Carioca, Recreio dos Bandeirantes",
    "midias": [],
-   "n_midias": 9,
+   "n_midias": 14,
    "url": null,
    "rede": "instagram"
   },
@@ -1086,8 +1086,20 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
+   "midias": [],
+   "n_midias": 1,
+   "url": null,
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-08T22:15",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": null,
@@ -1098,8 +1110,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
    "url": null,
@@ -1138,7 +1150,7 @@
    "local": "Concetto Nero, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 11,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1150,7 +1162,7 @@
    "local": "Concetto Nero, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1158,11 +1170,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1170,11 +1182,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1186,7 +1198,7 @@
    "local": "Quintas do Rio, Barra da Tijuca",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1194,11 +1206,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1210,7 +1222,7 @@
    "local": "Quintas do Rio, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1218,11 +1230,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1234,7 +1246,7 @@
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
    "n_midias": 11,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1242,11 +1254,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1258,7 +1270,7 @@
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1266,11 +1278,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1278,11 +1290,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1290,11 +1302,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "Recreio dos Bandeirantes (4 casas: MU90532 MU9765 MU8921 MU8131)",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 9,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1302,11 +1314,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "4 casas Recreio",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 9,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1314,11 +1326,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1326,11 +1338,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 0,
-   "url": "",
+   "url": null,
    "rede": "gmb"
   },
   {
@@ -1342,7 +1354,7 @@
    "local": "Santa Monica Jardins, Barra da Tijuca",
    "midias": [],
    "n_midias": 13,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1354,7 +1366,7 @@
    "local": "Santa Monica Jardins, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1362,11 +1374,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1378,7 +1390,7 @@
    "local": "Jardim Nova Barra, Barra da Tijuca",
    "midias": [],
    "n_midias": 8,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1390,7 +1402,7 @@
    "local": "Jardim Nova Barra, Barra da Tijuca",
    "midias": [],
    "n_midias": 8,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1398,11 +1410,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1410,11 +1422,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 5,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1422,11 +1434,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 5,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1434,11 +1446,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1446,11 +1458,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1462,7 +1474,7 @@
    "local": "Riserva Golf, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1474,7 +1486,7 @@
    "local": "Parque das Palmeiras, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1482,11 +1494,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1498,7 +1510,7 @@
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 9,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1510,7 +1522,7 @@
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 9,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1518,11 +1530,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1530,11 +1542,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1542,11 +1554,11 @@
    "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1554,11 +1566,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1570,7 +1582,7 @@
    "local": "Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 13,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1582,7 +1594,7 @@
    "local": "Malibu, Barra da Tijuca",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1590,11 +1602,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 7,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1602,11 +1614,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 7,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1614,11 +1626,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1630,7 +1642,7 @@
    "local": "Joá, Rio de Janeiro",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1638,11 +1650,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1654,7 +1666,7 @@
    "local": "Joá, Rio de Janeiro",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1662,11 +1674,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1678,7 +1690,7 @@
    "local": "Union Square Home, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1686,11 +1698,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1698,11 +1710,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1714,7 +1726,7 @@
    "local": "Península, Barra da Tijuca",
    "midias": [],
    "n_midias": 11,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1726,7 +1738,7 @@
    "local": "Pedra Bonita, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1738,7 +1750,7 @@
    "local": "Pedra Bonita, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1746,11 +1758,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1758,11 +1770,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1774,7 +1786,7 @@
    "local": "Interlagos de Itaúna, Barra da Tijuca",
    "midias": [],
    "n_midias": 11,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1782,11 +1794,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1798,7 +1810,7 @@
    "local": "Interlagos de Itaúna, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1806,11 +1818,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1818,11 +1830,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 6,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1830,11 +1842,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1842,11 +1854,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 6,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1854,11 +1866,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1866,11 +1878,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1882,7 +1894,7 @@
    "local": "Del Lago, Barra da Tijuca",
    "midias": [],
    "n_midias": 9,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1894,7 +1906,7 @@
    "local": "Del Lago, Barra da Tijuca",
    "midias": [],
    "n_midias": 9,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1902,11 +1914,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1914,11 +1926,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 0,
-   "url": "",
+   "url": null,
    "rede": "gmb"
   },
   {
@@ -1930,7 +1942,7 @@
    "local": "Planicie do Araguaia, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 11,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1942,7 +1954,7 @@
    "local": "Planicie do Araguaia, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1954,7 +1966,7 @@
    "local": "Mandala, Barra da Tijuca",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1966,7 +1978,7 @@
    "local": "Mandala, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -1974,11 +1986,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -1990,7 +2002,7 @@
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2002,7 +2014,7 @@
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2010,11 +2022,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2026,7 +2038,7 @@
    "local": "Alameda dos Eucaliptos, Barra da Tijuca",
    "midias": [],
    "n_midias": 11,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2038,7 +2050,7 @@
    "local": "Alameda dos Eucaliptos, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2046,11 +2058,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2062,7 +2074,7 @@
    "local": "Malibu, Barra da Tijuca",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2070,11 +2082,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2082,11 +2094,11 @@
    "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2094,11 +2106,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2106,11 +2118,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2118,11 +2130,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2134,7 +2146,7 @@
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 11,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2146,7 +2158,7 @@
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2154,11 +2166,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2170,7 +2182,7 @@
    "local": "Del Lago, Barra da Tijuca",
    "midias": [],
    "n_midias": 11,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2182,7 +2194,7 @@
    "local": "Del Lago, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2194,7 +2206,7 @@
    "local": "Green Place, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 11,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2202,11 +2214,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2214,11 +2226,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 7,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2226,11 +2238,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 7,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2238,11 +2250,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2254,7 +2266,7 @@
    "local": "Pedra de Itaúna, Barra da Tijuca",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2262,11 +2274,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2274,11 +2286,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2290,7 +2302,7 @@
    "local": "Alameda dos Eucaliptos, Barra da Tijuca",
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2302,7 +2314,7 @@
    "local": "Barra da Tijuca",
    "midias": [],
    "n_midias": 13,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2314,7 +2326,7 @@
    "local": "Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2322,11 +2334,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2334,11 +2346,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2350,7 +2362,7 @@
    "local": "Sofisticato, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 9,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2358,11 +2370,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2374,7 +2386,7 @@
    "local": "Sofisticato, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 9,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2382,11 +2394,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2398,7 +2410,7 @@
    "local": "Nova Barra, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2406,11 +2418,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2418,11 +2430,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2430,11 +2442,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2446,7 +2458,7 @@
    "local": "Malibu, Barra da Tijuca",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2458,7 +2470,7 @@
    "local": "Malibu, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2466,11 +2478,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2478,11 +2490,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 0,
-   "url": "",
+   "url": null,
    "rede": "gmb"
   },
   {
@@ -2494,7 +2506,7 @@
    "local": "Porto Dos Cabritos, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2506,7 +2518,7 @@
    "local": "Porto Dos Cabritos, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2514,11 +2526,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 6,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2526,11 +2538,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 6,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2538,11 +2550,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2550,11 +2562,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2566,7 +2578,7 @@
    "local": "Novo Leblon, Barra da Tijuca",
    "midias": [],
    "n_midias": 11,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2578,7 +2590,7 @@
    "local": "Novo Leblon, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2586,11 +2598,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2602,7 +2614,7 @@
    "local": "Interlagos de Itaúna, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2610,11 +2622,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2622,11 +2634,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU51024",
-   "local": "Onda Carioca, Recreio dos Bandeirantes",
+   "codigo": "MU50715",
+   "local": "Barra da Tijuca",
    "midias": [],
-   "n_midias": 14,
-   "url": "",
+   "n_midias": 9,
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2638,31 +2650,19 @@
    "local": "Onda Carioca, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-11T15:15",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
   },
   {
    "dateTime": "2026-12-11T16:15",
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2670,11 +2670,11 @@
    "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2682,11 +2682,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2694,11 +2694,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2710,7 +2710,7 @@
    "local": "Santa Mônica Residências, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2722,7 +2722,7 @@
    "local": "Santa Mônica Residências, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2734,7 +2734,7 @@
    "local": "Portinho do Massaru, Itanhangá",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2746,7 +2746,7 @@
    "local": "Portinho do Massaru, Itanhangá",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2754,11 +2754,11 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 5,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2770,7 +2770,7 @@
    "local": "Vivendas do Bosque, Barra da Tijuca",
    "midias": [],
    "n_midias": 11,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2778,11 +2778,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2794,7 +2794,7 @@
    "local": "Gleba B, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 13,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2802,11 +2802,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2818,7 +2818,7 @@
    "local": "Gleba B, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "tiktok"
   },
   {
@@ -2826,11 +2826,11 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2842,7 +2842,7 @@
    "local": "Art Life, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2854,7 +2854,7 @@
    "local": "Kaasas Pedra da Gávea, Barra da Tijuca",
    "midias": [],
    "n_midias": 12,
-   "url": "",
+   "url": null,
    "rede": "instagram"
   },
   {
@@ -2866,20 +2866,116 @@
    "local": "Nova Ipanema, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": "",
+   "url": null,
    "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-12T10:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": null,
+   "local": null,
+   "midias": [],
+   "n_midias": 7,
+   "url": null,
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-12T10:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": null,
+   "local": null,
+   "midias": [],
+   "n_midias": 7,
+   "url": null,
+   "rede": "tiktok"
+  },
+  {
+   "dateTime": "2026-12-12T10:15",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": null,
+   "local": null,
+   "midias": [],
+   "n_midias": 1,
+   "url": null,
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-12T10:30",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": null,
+   "local": null,
+   "midias": [],
+   "n_midias": 0,
+   "url": null,
+   "rede": "gmb"
   },
   {
    "dateTime": "2026-12-12T16:30",
    "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": null,
+   "local": null,
    "midias": [],
    "n_midias": 1,
-   "url": "",
+   "url": null,
    "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-12T19:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": null,
+   "local": null,
+   "midias": [],
+   "n_midias": 6,
+   "url": null,
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-12T19:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": null,
+   "local": null,
+   "midias": [],
+   "n_midias": 6,
+   "url": null,
+   "rede": "tiktok"
+  },
+  {
+   "dateTime": "2026-12-12T19:15",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": null,
+   "local": null,
+   "midias": [],
+   "n_midias": 1,
+   "url": null,
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-13T10:30",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": null,
+   "local": null,
+   "midias": [],
+   "n_midias": 0,
+   "url": null,
+   "rede": "gmb"
   }
  ]
 }
