@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T18:47",
+ "gerado_em": "2026-12-08T19:47",
  "posts": [
   {
    "dateTime": "2026-12-08T06:30",
@@ -495,28 +495,28 @@
    "dateTime": "2026-12-08T19:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8618",
    "local": "Villaggio Felicitá, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2007174510819890243.jpeg"
    ],
    "n_midias": 13,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgtCGSNFLCs/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-08T19:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8618",
    "local": "Villaggio Felicitá, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5260644787595813485.jpeg"
    ],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7717057936517877013",
    "rede": "tiktok"
   },
   {
