@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T17:55-03:00",
+ "gerado_em": "2026-12-09T18:55-03:00",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -481,14 +481,14 @@
    "dateTime": "2026-12-09T18:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9595",
    "local": "Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3239665798597171770.jpeg"
    ],
    "n_midias": 13,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgvgJGdGIrb/",
    "rede": "instagram"
   },
   {
