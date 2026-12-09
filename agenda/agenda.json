@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T14:58-03:00",
+ "gerado_em": "2026-12-09T15:55-03:00",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -411,21 +411,21 @@
    "dateTime": "2026-12-09T15:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8416",
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4072714975906153189.jpeg"
    ],
    "n_midias": 9,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgvMHkzGDbv/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T15:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "ERROR",
    "codigo": "MU8416",
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [
@@ -439,14 +439,14 @@
    "dateTime": "2026-12-09T15:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-6606021597523714694.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048511269794932891",
    "rede": "instagram"
   },
   {
