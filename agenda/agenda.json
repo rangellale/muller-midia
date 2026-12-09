@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T13:58-03:00",
+ "gerado_em": "2026-12-09T14:58-03:00",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -369,42 +369,42 @@
    "dateTime": "2026-12-09T14:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU50988",
    "local": "Riserva Golf, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4481350481866713713.jpeg"
    ],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgvFeB1mC31/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T14:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9282",
    "local": "Parque das Palmeiras, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14029884489630700275.jpeg"
    ],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7717353517559663893",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-09T14:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-18287342175728385095.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048481018369155570",
    "rede": "instagram"
   },
   {
