@@ -117,70 +117,70 @@
    "dateTime": "2026-12-09T09:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7598",
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-15782162593667151231.jpeg"
    ],
    "n_midias": 11,
-   "url": "",
+   "url": "https://www.instagram.com/p/DguiTLNG8LZ/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T09:00",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-23165581857044866.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048323910133459053",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T09:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7598",
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11141072774388530180.jpeg"
    ],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7717274995189140788",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-09T09:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12645675227998713392.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048329727028223607",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T09:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5373414113738956207.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048337560729330916",
    "rede": "instagram"
   },
   {
