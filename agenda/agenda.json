@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T07:47",
+ "gerado_em": "2026-12-09T08:50-03:00",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -61,56 +61,56 @@
    "dateTime": "2026-12-09T08:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9351",
    "local": "Quintas do Rio, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-8180885574677387772.jpeg"
    ],
    "n_midias": 12,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgubbHPm_b_/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T08:00",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5462200650068894915.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048292886595579054",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T08:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9351",
    "local": "Quintas do Rio, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14563321317100793269.jpeg"
    ],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7717259343242153236",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-09T08:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3728869662794284389.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048307451849051403",
    "rede": "instagram"
   },
   {
