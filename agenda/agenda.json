@@ -229,42 +229,42 @@
    "dateTime": "2026-12-09T11:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8517",
    "local": "Santa Monica Jardins, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-16763122612814383263.jpeg"
    ],
    "n_midias": 13,
-   "url": "",
+   "url": "https://www.instagram.com/p/DguwJOjG0K-/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T11:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8517",
    "local": "Santa Monica Jardins, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11688213138575425141.jpeg"
    ],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7717305976981949716",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-09T11:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3490714772908222867.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048390207727765313",
    "rede": "instagram"
   },
   {
@@ -396,7 +396,9 @@
    "status": "PENDING",
    "codigo": "",
    "local": "",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-18287342175728385095.mp4"
+   ],
    "n_midias": 1,
    "url": "",
    "rede": "instagram"
@@ -408,7 +410,9 @@
    "status": "PENDING",
    "codigo": "MU8416",
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-4072714975906153189.jpeg"
+   ],
    "n_midias": 9,
    "url": "",
    "rede": "instagram"
@@ -420,7 +424,9 @@
    "status": "PENDING",
    "codigo": "MU8416",
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-12940936291110701110.jpeg"
+   ],
    "n_midias": 9,
    "url": "",
    "rede": "tiktok"
@@ -432,7 +438,9 @@
    "status": "PENDING",
    "codigo": "",
    "local": "",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-6606021597523714694.mp4"
+   ],
    "n_midias": 1,
    "url": "",
    "rede": "instagram"
@@ -480,7 +488,9 @@
    "status": "PENDING",
    "codigo": "MU9595",
    "local": "Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-3239665798597171770.jpeg"
+   ],
    "n_midias": 13,
    "url": "",
    "rede": "instagram"
@@ -492,7 +502,9 @@
    "status": "PENDING",
    "codigo": "MU7904",
    "local": "Malibu, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-6741237012846366924.jpeg"
+   ],
    "n_midias": 12,
    "url": "",
    "rede": "instagram"
@@ -540,7 +552,9 @@
    "status": "PENDING",
    "codigo": "MU7083",
    "local": "Joá, Rio de Janeiro",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-2522177046404433697.jpeg"
+   ],
    "n_midias": 12,
    "url": "",
    "rede": "instagram"
@@ -564,7 +578,9 @@
    "status": "PENDING",
    "codigo": "MU7083",
    "local": "Joá, Rio de Janeiro",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-1145825378158512861.jpeg"
+   ],
    "n_midias": 10,
    "url": "",
    "rede": "tiktok"
@@ -576,7 +592,9 @@
    "status": "PENDING",
    "codigo": "",
    "local": "",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-4554164484506618456.mp4"
+   ],
    "n_midias": 1,
    "url": "",
    "rede": "instagram"
@@ -588,7 +606,9 @@
    "status": "PENDING",
    "codigo": "MU50849",
    "local": "Union Square Home, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-882527296224514173.jpeg"
+   ],
    "n_midias": 10,
    "url": "",
    "rede": "instagram"
@@ -2350,7 +2370,9 @@
    "status": "PENDING",
    "codigo": "MU8781,MU9346,MU8779,MU8288",
    "local": "Jardins de Maria, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-11741291084625140255.jpeg"
+   ],
    "n_midias": 5,
    "url": "",
    "rede": "instagram"
@@ -2362,7 +2384,9 @@
    "status": "PENDING",
    "codigo": "MU8781,MU9346,MU8779,MU8288",
    "local": "Jardins de Maria, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-15552052776215643051.jpeg"
+   ],
    "n_midias": 5,
    "url": "",
    "rede": "tiktok"
