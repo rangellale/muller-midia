@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T16:55-03:00",
+ "gerado_em": "2026-12-09T17:55-03:00",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -320,7 +320,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-28401613894996105.jpeg"
    ],
    "n_midias": 5,
-   "url": "",
+   "url": "https://www.instagram.com/p/Dgu94P0m_pT/",
    "rede": "instagram"
   },
   {
@@ -334,7 +334,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-10471983057026524651.jpeg"
    ],
    "n_midias": 5,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7717337296680439047",
    "rede": "tiktok"
   },
   {
@@ -348,7 +348,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-6323523993508733752.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048450519642385338",
    "rede": "instagram"
   },
   {
@@ -362,7 +362,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-8271596964779833503.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048458421266412341",
    "rede": "instagram"
   },
   {
@@ -467,14 +467,14 @@
    "dateTime": "2026-12-09T17:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11069564188998883439.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048571307510847902",
    "rede": "instagram"
   },
   {
@@ -2624,7 +2624,7 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
+   "codigo": "MU8781",
    "local": "Jardins de Maria, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11741291084625140255.jpeg"
@@ -2638,7 +2638,7 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
+   "codigo": "MU8781",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-15552052776215643051.jpeg"
