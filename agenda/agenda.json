@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T14:47",
+ "gerado_em": "2026-12-10T15:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -1053,7 +1053,7 @@
    "dateTime": "2026-12-10T15:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7169",
    "local": "Malibu, Barra da Tijuca",
    "midias": [
@@ -1071,21 +1071,21 @@
     "https://static.metricool.com/planner/202612/7250391-file-18329568150538799123.jpeg"
    ],
    "n_midias": 12,
-   "url": "",
+   "url": "https://www.instagram.com/p/Dgxw9dZmLwS/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-10T15:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1284710308657883397.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049235723868822425",
    "rede": "instagram"
   },
   {
@@ -2582,5 +2582,5 @@
    "rede": "instagram"
   }
  ],
- "nota": "10 a 12/12 reconstruidos na rodada 12h47 (sem midias); 10/12 a partir de 13h atualizado 14h47; 13/12 mantido da rodada anterior."
+ "nota": "10 a 12/12 reconstruidos na rodada 12h47 (sem midias); 10/12 a partir de 14h atualizado 15h47; 13/12 mantido da rodada anterior."
 }
