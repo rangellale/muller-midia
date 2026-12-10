@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T12:47-03:00",
+ "gerado_em": "2026-12-10T13:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -750,7 +750,7 @@
    "local": "",
    "midias": [],
    "n_midias": 0,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049017819470003399",
    "rede": "instagram"
   },
   {
@@ -774,7 +774,7 @@
    "local": "",
    "midias": [],
    "n_midias": 0,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049032376083793455",
    "rede": "instagram"
   },
   {
@@ -798,7 +798,7 @@
    "local": "",
    "midias": [],
    "n_midias": 0,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049048117537534142",
    "rede": "instagram"
   },
   {
@@ -822,7 +822,7 @@
    "local": "",
    "midias": [],
    "n_midias": 0,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049054814905359968",
    "rede": "instagram"
   },
   {
@@ -834,7 +834,7 @@
    "local": "",
    "midias": [],
    "n_midias": 0,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049062308952221702",
    "rede": "instagram"
   },
   {
@@ -870,7 +870,7 @@
    "local": "",
    "midias": [],
    "n_midias": 0,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049084697928954427",
    "rede": "instagram"
   },
   {
@@ -937,36 +937,36 @@
    "dateTime": "2026-12-10T13:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 0,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgxjRwumMj2/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-10T13:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9468",
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [],
    "n_midias": 0,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7717708428986043669",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-10T13:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
    "n_midias": 0,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049183220288837371",
    "rede": "instagram"
   },
   {
@@ -2416,5 +2416,5 @@
    "rede": "instagram"
   }
  ],
- "nota": "10 a 12/12 reconstruidos na rodada 12h47 (sem midias); 13/12 mantido da rodada anterior."
+ "nota": "10 a 12/12 reconstruidos na rodada 12h47 (sem midias); 10/12 atualizado 13h47 (status PUBLISHED); 13/12 mantido da rodada anterior."
 }
