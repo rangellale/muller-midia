@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T18:55-03:00",
+ "gerado_em": "2026-12-10T07:55-03:00",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -495,238 +495,238 @@
    "dateTime": "2026-12-09T19:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7904",
    "local": "Malibu, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-6741237012846366924.jpeg"
    ],
    "n_midias": 12,
-   "url": "",
+   "url": "https://www.instagram.com/p/Dgvm9z-GGmP/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T20:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13223400464635997119.jpeg"
    ],
    "n_midias": 7,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgvtvdAFDrD/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T20:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14595992957324641803.jpeg"
    ],
    "n_midias": 7,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7717444502826355986",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-09T20:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2262949541863003173.mp4"
    ],
    "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
-  },
-  {
-   "dateTime": "2026-12-09T21:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-11138571359779125235.mp4"
-   ],
-   "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048661882750660515",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T21:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7083",
    "local": "Joá, Rio de Janeiro",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2522177046404433697.jpeg"
    ],
    "n_midias": 12,
-   "url": "",
+   "url": "https://www.instagram.com/p/Dgv04sRjQiL/",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-09T21:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-11138571359779125235.mp4"
+   ],
+   "n_midias": 1,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048685760433028644",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T21:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7083",
    "local": "Joá, Rio de Janeiro",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1145825378158512861.jpeg"
    ],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7717459857070132488",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-09T21:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4554164484506618456.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048692079149291430",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T21:35",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8416",
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12940936291110701110.jpeg"
    ],
    "n_midias": 9,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7717467389515926836",
    "rede": "tiktok"
-  },
-  {
-   "dateTime": "2026-12-09T22:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-11754523792371395232.mp4"
-   ],
-   "n_midias": 1,
-   "url": "",
-   "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T22:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU50849",
    "local": "Union Square Home, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-882527296224514173.jpeg"
    ],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.instagram.com/p/Dgv7n1TiKtV/",
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-09T22:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-11754523792371395232.mp4"
+   ],
+   "n_midias": 1,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048716373819227466",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T22:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2726509131754552111.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4048729980874788542",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-09T23:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU40693",
    "local": "Península, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12425646293707688971.jpeg"
    ],
    "n_midias": 11,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgwCdZTCBdK/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-10T06:30",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9988",
    "local": "Pedra Bonita, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1069414343176898374.jpeg"
    ],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.instagram.com/p/Dgw1tmrCMZt/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-10T06:35",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9988",
    "local": "Pedra Bonita, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5580106181720706657.jpeg"
    ],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7717606611874762005",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-10T07:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-16978543816842067715.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049001818918178157",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-10T07:45",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5925062658159691461.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049009158030551385",
    "rede": "instagram"
   },
   {
@@ -2009,7 +2009,7 @@
    "draft": false,
    "status": "PENDING",
    "codigo": "MU7119",
-   "local": "",
+   "local": "San Diego, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17439865075455021604.jpeg"
    ],
@@ -2079,7 +2079,7 @@
    "draft": false,
    "status": "PENDING",
    "codigo": "MU8055",
-   "local": "",
+   "local": "Art Life, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-959502121899210572.jpeg"
    ],
