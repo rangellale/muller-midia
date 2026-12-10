@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T15:47",
+ "gerado_em": "2026-12-10T16:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -1092,42 +1092,42 @@
    "dateTime": "2026-12-10T16:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1576536147157583742.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049266141481231445",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-10T16:30",
    "tipo": "REEL",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1240647541895737712.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/reel/Dgx6P27B19q/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-10T16:35",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1240647541895737712.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7717761218659781894",
    "rede": "tiktok"
   },
   {
@@ -2582,5 +2582,5 @@
    "rede": "instagram"
   }
  ],
- "nota": "10 a 12/12 reconstruidos na rodada 12h47 (sem midias); 10/12 a partir de 14h atualizado 15h47; 13/12 mantido da rodada anterior."
+ "nota": "10 a 12/12 reconstruidos na rodada 12h47 (sem midias); 10/12 a partir de 14h atualizado 16h47; 13/12 mantido da rodada anterior."
 }
