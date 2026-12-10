@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T18:47-03:00",
+ "gerado_em": "2026-12-10T19:47-03:00",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -1209,7 +1209,7 @@
    "dateTime": "2026-12-10T19:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9339",
    "local": "Del Lago, Barra da Tijuca",
    "midias": [
@@ -1226,14 +1226,14 @@
     "https://static.metricool.com/planner/202612/7250391-file-6970000660871320077.jpeg"
    ],
    "n_midias": 11,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgyL2GBpSjL/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-10T19:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9339",
    "local": "Del Lago, Barra da Tijuca",
    "midias": [
@@ -1249,7 +1249,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-16102121784228732342.jpeg"
    ],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7717800112919022866",
    "rede": "tiktok"
   },
   {
@@ -2582,5 +2582,5 @@
    "rede": "instagram"
   }
  ],
- "nota": "10 a 12/12 reconstruidos na rodada 12h47 (sem midias); 10/12 a partir de 14h atualizado 16h47; 13/12 mantido da rodada anterior."
+ "nota": "10 a 12/12 reconstruidos na rodada 12h47 (sem midias); 10/12 a partir de 14h atualizado 16h47; 13/12 mantido da rodada anterior.\n10/12 (rodada 19h47): MU9339 19h00 https://www.instagram.com/p/DgyL2GBpSjL/ (TikTok 19h05 https://www.tiktok.com/@mullerimoveis.rj/video/7717800112919022866) . Sem ERROR."
 }
