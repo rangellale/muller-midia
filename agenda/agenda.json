@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T17:47-03:00",
+ "gerado_em": "2026-12-10T18:47-03:00",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -1148,7 +1148,7 @@
    "dateTime": "2026-12-10T18:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8326",
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
    "midias": [
@@ -1165,14 +1165,14 @@
     "https://static.metricool.com/planner/202612/7250391-file-3983404781187400461.jpeg"
    ],
    "n_midias": 11,
-   "url": "",
+   "url": "https://www.instagram.com/p/DgyFAL4GFoW/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-10T18:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8326",
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
    "midias": [
@@ -1188,21 +1188,21 @@
     "https://static.metricool.com/planner/202612/7250391-file-17283629922845810823.jpeg"
    ],
    "n_midias": 10,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7717784633600904454",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-10T18:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13013449408578222701.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049326248508781218",
    "rede": "instagram"
   },
   {
