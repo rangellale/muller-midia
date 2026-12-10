@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T13:47",
+ "gerado_em": "2026-12-10T14:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -940,8 +940,14 @@
    "status": "PUBLISHED",
    "codigo": "",
    "local": "",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-15460498107814429445.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-4674517911441961584.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-18388685584431349538.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-6396254055111912803.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-11813884519046948023.jpeg"
+   ],
+   "n_midias": 5,
    "url": "https://www.instagram.com/p/DgxjRwumMj2/",
    "rede": "instagram"
   },
@@ -952,8 +958,19 @@
    "status": "PUBLISHED",
    "codigo": "MU9468",
    "local": "Rio Mar, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-11057161361110970167.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-10136492140300143170.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-13264169242975726479.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-15504843883271953441.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-10075772434263677641.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-5254582144622651253.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-1411677197577761480.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-15059768106256843910.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-9928393672048607901.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-403038461540412217.jpeg"
+   ],
+   "n_midias": 10,
    "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7717708428986043669",
    "rede": "tiktok"
   },
@@ -964,8 +981,10 @@
    "status": "PUBLISHED",
    "codigo": "",
    "local": "",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-17221981921129770766.mp4"
+   ],
+   "n_midias": 1,
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049183220288837371",
    "rede": "instagram"
   },
@@ -973,12 +992,24 @@
    "dateTime": "2026-12-10T14:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7895",
    "local": "Alameda dos Eucaliptos, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 0,
-   "url": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-9083469033565740342.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-9877377263248687728.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-5790516372152691108.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-3163798961349668714.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-7175860258159030649.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-13151843573054753141.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-15056755177598834738.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-9276049841243465492.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-12614736840629943513.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-17636668432744669858.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-15526627379357265764.jpeg"
+   ],
+   "n_midias": 11,
+   "url": "https://www.instagram.com/p/DgxqGScmGdf/",
    "rede": "instagram"
   },
   {
@@ -988,8 +1019,19 @@
    "status": "PENDING",
    "codigo": "MU7895",
    "local": "Alameda dos Eucaliptos, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-7586758472821944003.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-16146030394863317696.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-6174778679778193362.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-1861546819097605123.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-16221028547872124352.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-2169634635191618420.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-8508683976676299031.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-11788751557627233676.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-5879908320077445004.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-458932068883232912.jpeg"
+   ],
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
@@ -997,12 +1039,14 @@
    "dateTime": "2026-12-10T14:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
-   "midias": [],
-   "n_midias": 0,
-   "url": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-1796633844673370146.mp4"
+   ],
+   "n_midias": 1,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049205534052185929",
    "rede": "instagram"
   },
   {
@@ -1012,8 +1056,21 @@
    "status": "PENDING",
    "codigo": "MU7169",
    "local": "Malibu, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-6164289804586670898.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-8867689750119263191.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-14310214401767414889.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-13179817795462474829.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-18074854445156582194.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-7743627235629943404.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-7565854300662914854.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-9402646796043165865.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-3188902125711450084.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-18315770117540033719.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-14987259969209602620.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-18329568150538799123.jpeg"
+   ],
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1024,8 +1081,10 @@
    "status": "PENDING",
    "codigo": "",
    "local": "",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-1284710308657883397.mp4"
+   ],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1036,8 +1095,10 @@
    "status": "PENDING",
    "codigo": "",
    "local": "",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-1576536147157583742.mp4"
+   ],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1048,20 +1109,24 @@
    "status": "PENDING",
    "codigo": "",
    "local": "",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-1240647541895737712.mp4"
+   ],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-10T16:35",
-   "tipo": "REEL",
+   "tipo": "POST",
    "draft": false,
    "status": "PENDING",
    "codigo": "",
    "local": "",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-1240647541895737712.mp4"
+   ],
+   "n_midias": 1,
    "url": "",
    "rede": "tiktok"
   },
@@ -1072,8 +1137,10 @@
    "status": "PENDING",
    "codigo": "",
    "local": "",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-611470872861510341.mp4"
+   ],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1084,8 +1151,20 @@
    "status": "PENDING",
    "codigo": "MU8326",
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-12153679131093131499.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-8134234679430636455.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-17205413020971574077.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-13936487908280179705.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-670919837652825053.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-13479524545388789054.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-4987225538406586198.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-9743907636355020167.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-17303453360385176388.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-8256976048415958563.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-3983404781187400461.jpeg"
+   ],
+   "n_midias": 11,
    "url": "",
    "rede": "instagram"
   },
@@ -1096,8 +1175,19 @@
    "status": "PENDING",
    "codigo": "MU8326",
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-12454571880987099161.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-11702044501766883533.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-6688774403619213731.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-15327504194066726113.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-11505481718839471693.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-14865725148107964787.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-4085353700471811375.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-4446416047669070790.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-5873419079058536702.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-17283629922845810823.jpeg"
+   ],
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
@@ -1108,8 +1198,10 @@
    "status": "PENDING",
    "codigo": "",
    "local": "",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-13013449408578222701.mp4"
+   ],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1120,8 +1212,20 @@
    "status": "PENDING",
    "codigo": "MU9339",
    "local": "Del Lago, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-15089201578223018843.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-6608851598378916567.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-2318506736469475347.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-5975919168124989654.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-9267849336114165202.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-13391806414484191935.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-994310803581041963.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-18425093572367197862.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-12459041726293895201.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-1023906047502277647.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-6970000660871320077.jpeg"
+   ],
+   "n_midias": 11,
    "url": "",
    "rede": "instagram"
   },
@@ -1132,8 +1236,19 @@
    "status": "PENDING",
    "codigo": "MU9339",
    "local": "Del Lago, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-10904619484252070773.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-6961268212045185649.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-8128090025580497503.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-14967135234529627893.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-15192525009449549268.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-7199338343617589503.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-3284779038622481268.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-13215752898409017672.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-13012947534012486282.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-16102121784228732342.jpeg"
+   ],
+   "n_midias": 10,
    "url": "",
    "rede": "tiktok"
   },
@@ -1144,8 +1259,20 @@
    "status": "PENDING",
    "codigo": "MU8292",
    "local": "Green Place, Recreio dos Bandeirantes",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-15107354913525314813.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-3632902703098212971.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-7718974476684961649.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-3856580780180973222.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-9543483088318341299.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-14964579244940770815.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-12123667815765682059.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-2301481261819659852.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-6256559940171866337.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-3924941125555574699.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-14322415897731897170.jpeg"
+   ],
+   "n_midias": 11,
    "url": "",
    "rede": "instagram"
   },
@@ -1156,8 +1283,16 @@
    "status": "PENDING",
    "codigo": "",
    "local": "",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-4038584717254071850.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-5811866352552725426.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-11307197927764263954.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-9484864711941435541.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-418097692974118477.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-16544181543417234392.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-6369575940412144093.jpeg"
+   ],
+   "n_midias": 7,
    "url": "",
    "rede": "instagram"
   },
@@ -1168,8 +1303,10 @@
    "status": "PENDING",
    "codigo": "",
    "local": "",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-1489953616159771990.mp4"
+   ],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1180,8 +1317,16 @@
    "status": "PENDING",
    "codigo": "",
    "local": "",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-3670766189545214020.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-4955111347182004815.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-17888626457440262959.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-13376670402148470566.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-13008662516845154220.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-5572770190304111122.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-4104500836723845721.jpeg"
+   ],
+   "n_midias": 7,
    "url": "",
    "rede": "tiktok"
   },
@@ -1192,8 +1337,10 @@
    "status": "PENDING",
    "codigo": "",
    "local": "",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-5721440300005420323.mp4"
+   ],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1204,8 +1351,21 @@
    "status": "PENDING",
    "codigo": "MU6314",
    "local": "Pedra de Itaúna, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-12998910082067337122.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-12517690974873056948.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-1683851343931916552.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-13872676602122885769.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-3751262449930870975.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-4497696534472681973.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-9785646691324806287.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-3849039679823067378.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-15490654448612608912.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-435344361889046937.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-9250348482371920775.jpeg",
+    "https://static.metricool.com/planner/202612/7250391-file-531700251234506180.jpeg"
+   ],
+   "n_midias": 12,
    "url": "",
    "rede": "instagram"
   },
@@ -1216,8 +1376,10 @@
    "status": "PENDING",
    "codigo": "",
    "local": "",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-9788640972075759331.mp4"
+   ],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1228,8 +1390,10 @@
    "status": "PENDING",
    "codigo": "",
    "local": "",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-17986557347485594066.mp4"
+   ],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -1240,8 +1404,10 @@
    "status": "PENDING",
    "codigo": "MU81271",
    "local": "Alameda dos Eucaliptos, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 0,
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-16749271772958669530.jpeg"
+   ],
+   "n_midias": 1,
    "url": "",
    "rede": "instagram"
   },
@@ -2416,5 +2582,5 @@
    "rede": "instagram"
   }
  ],
- "nota": "10 a 12/12 reconstruidos na rodada 12h47 (sem midias); 10/12 atualizado 13h47 (status PUBLISHED); 13/12 mantido da rodada anterior."
+ "nota": "10 a 12/12 reconstruidos na rodada 12h47 (sem midias); 10/12 a partir de 13h atualizado 14h47; 13/12 mantido da rodada anterior."
 }
