@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T19:05",
+ "gerado_em": "2026-12-11T19:58",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -1715,12 +1715,12 @@
    "dateTime": "2026-12-11T11:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9029",
    "local": "Porto Dos Cabritos, Barra da Tijuca",
    "midias": [],
    "n_midias": 10,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dgz5_80iO9-/",
    "rede": "instagram"
   },
   {
@@ -1739,28 +1739,28 @@
    "dateTime": "2026-12-11T12:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2469679923298331181.jpeg"
    ],
    "n_midias": 6,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dg0AxziCP02/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-11T12:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9858940495864574937.jpeg"
    ],
    "n_midias": 6,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7718064903570951432",
    "rede": "tiktok"
   },
   {
@@ -1795,112 +1795,112 @@
    "dateTime": "2026-12-11T13:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7014",
    "local": "Novo Leblon, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-10877020027720044965.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dg0H9zIiGWi/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-11T13:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7014",
    "local": "Novo Leblon, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12299417366556680606.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7718079542144863506",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-11T13:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1216960890005826899.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049908190455381704",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-11T14:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU6393",
    "local": "Interlagos de Itaúna, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3174650338157965389.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dg0PIdOCKVk/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-11T14:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4898537512995920635.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049930301131366350",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-11T15:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU50715",
    "local": "Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17648076971239670153.jpeg"
    ],
    "n_midias": 9,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dg0VfZdiIwU/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-11T15:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU51024",
    "local": "Onda Carioca, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17684822896329375200.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7718110277375380742",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-11T15:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-16622458738024781570.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4049960888758141618",
    "rede": "instagram"
   },
   {
@@ -2009,24 +2009,24 @@
    "dateTime": "2026-12-11T19:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9265",
    "local": "Portinho do Massaru, Itanhangá",
    "midias": [],
    "n_midias": 12,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dg0wanpGFJG/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-11T19:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9265",
    "local": "",
    "midias": [],
    "n_midias": 10,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7718171089037298952",
    "rede": "tiktok"
   },
   {
@@ -3826,7 +3826,63 @@
    "n_midias": 1,
    "url": null,
    "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-14T10:15",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": null,
+   "local": "",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/fcc95deea6155a793ebb212043c5b7e5a9bc0bc6/stories/2026-12-14_segunda/1015_institucional_vinte_casas.mp4"
+   ],
+   "n_midias": 1,
+   "url": null,
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-14T14:15",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": null,
+   "local": "",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/fcc95deea6155a793ebb212043c5b7e5a9bc0bc6/stories/2026-12-14_segunda/1415_edu_antes_de_visitar.mp4"
+   ],
+   "n_midias": 1,
+   "url": null,
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-14T16:15",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": null,
+   "local": "",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/fcc95deea6155a793ebb212043c5b7e5a9bc0bc6/stories/2026-12-14_segunda/1615_institucional_condominio.mp4"
+   ],
+   "n_midias": 1,
+   "url": null,
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-14T17:15",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": null,
+   "local": "",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/fcc95deea6155a793ebb212043c5b7e5a9bc0bc6/stories/2026-12-14_segunda/1715_edu_antes_de_fechar.mp4"
+   ],
+   "n_midias": 1,
+   "url": null,
+   "rede": "instagram"
   }
  ],
- "nota": "11/12 a 14/12 rodada 18h47 (11/12 19h05): 13/12 08h preenchido com MU9512 (IG+TikTok), Story 14/12 09h15 educativo; demais como na rodada 17h47; 15 e 16/12 sem posts agendados pela rodada."
+ "nota": "11/12 a 14/12 rodada 19h47 (11/12 19h58): Stories 14/12 10h15, 14h15, 16h15 e 17h15 criados (sem casa); 09h30 fica sem Story (institucional nao entra no bloco 08h-09h30, 10.2.8); 15 e 16/12 sem posts agendados pela rodada."
 }
