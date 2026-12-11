@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T09:47",
+ "gerado_em": "2026-12-11T10:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -1679,7 +1679,7 @@
    "dateTime": "2026-12-11T10:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8630",
    "local": "Malibu, Barra da Tijuca",
    "midias": [],
@@ -1691,7 +1691,7 @@
    "dateTime": "2026-12-11T10:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8630",
    "local": "",
    "midias": [],
@@ -1703,7 +1703,7 @@
    "dateTime": "2026-12-11T10:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [],
@@ -3144,5 +3144,5 @@
    "rede": "tiktok"
   }
  ],
- "nota": "11/12 a 13/12; 11/12 atualizado na rodada 08h47 (status de 06h30-08h30 e Story 13/12 22h15 acrescentado); demais dias da rodada 07h47. 14 a 16/12 sem posts agendados (so GMB)."
+ "nota": "11/12 a 13/12; 11/12 atualizado na rodada 10h47 (10h00-10h15 saiu da fila, URL pendente) (status de 06h30-08h30 e Story 13/12 22h15 acrescentado); demais dias da rodada 07h47. 14 a 16/12 sem posts agendados (so GMB)."
 }
