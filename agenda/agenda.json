@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T15:30",
+ "gerado_em": "2026-12-12T16:10",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -2682,7 +2682,9 @@
    "status": "PENDING",
    "codigo": null,
    "local": "",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-7304480214204876705.mp4"
+   ],
    "n_midias": 1,
    "rede": "instagram"
   },
@@ -3486,7 +3488,7 @@
    "codigo": null,
    "local": "",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-1662214348392867248.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-557399201828843798.mp4"
    ],
    "n_midias": 1,
    "url": null,
@@ -3542,7 +3544,7 @@
    "codigo": null,
    "local": "",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-3719967794382653119.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-16101143539573668435.mp4"
    ],
    "n_midias": 1,
    "url": null,
@@ -3766,7 +3768,7 @@
    "codigo": null,
    "local": "",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-6597565992940716851.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-6191616174086089192.mp4"
    ],
    "n_midias": 1,
    "url": null,
@@ -4004,7 +4006,7 @@
    "codigo": null,
    "local": "",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-6680509109151902905.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-14804442487494894310.mp4"
    ],
    "n_midias": 1,
    "url": null,
