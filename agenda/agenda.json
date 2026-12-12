@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T11:58",
+ "gerado_em": "2026-12-12T15:30",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -2597,6 +2597,18 @@
    "rede": "instagram"
   },
   {
+   "dateTime": "2026-12-12T20:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU51016",
+   "local": "Private Aqua & Gourmet Residence, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 10,
+   "url": null,
+   "rede": "tiktok"
+  },
+  {
    "dateTime": "2026-12-12T21:00",
    "tipo": "POST",
    "draft": false,
@@ -2617,6 +2629,18 @@
    "midias": [],
    "n_midias": 1,
    "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-12T21:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU8964",
+   "local": "Frames, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 10,
+   "url": null,
+   "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-12T22:00",
@@ -2799,12 +2823,26 @@
   {
    "dateTime": "2026-12-13T08:30",
    "tipo": "STORY",
-   "draft": false,
+   "draft": true,
    "status": "PENDING",
    "codigo": null,
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-18382193214464258713.mp4"
+   ],
+   "n_midias": 1,
+   "url": null,
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-13T08:30",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": null,
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-446245558234382141.mp4"
    ],
    "n_midias": 1,
    "url": null,
@@ -4099,5 +4137,5 @@
    "rede": "instagram"
   }
  ],
- "nota": "12/12 rodada 09h47: status e URLs atualizados ate 09h30 de 12/12 (12/12 10h em diante e 15/12 conferidos no Metricool, sem ERROR); 13 e 14/12 como no 08h47; 15/12 so MU8293 06h30 e MU9445 09h (plano em fila/plano_2026-12-15.json). MU7771 13/12 08h e MU9114 14/12 23h seguem rascunho (venda assinada) | 10h58: MU6926<->MU9914 trocados (ceu azul), Story 11h draft (MU9547 ceu azul)"
+ "nota": "12/12 rodada 14h47: Story 13/12 08h30 duelo MU51005 (suspensa) em rascunho, entrou educativo; gemeos TikTok MU51016 20h05 e MU8964 21h05; demais itens como na rodada 09h47 (nao reconsultado por inteiro)"
 }
