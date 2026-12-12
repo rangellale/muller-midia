@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T09:55",
+ "gerado_em": "2026-12-12T10:58",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -2376,7 +2376,7 @@
   {
    "dateTime": "2026-12-12T11:00",
    "tipo": "STORY",
-   "draft": false,
+   "draft": true,
    "status": "PENDING",
    "codigo": null,
    "local": "",
@@ -2392,12 +2392,12 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU6926",
-   "local": "Novo Leblon, Barra da Tijuca",
+   "codigo": "MU9914",
+   "local": "Alvorada da Barra, Recreio dos Bandeirantes",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-17350214512762553697.jpeg"
+    "https://static.metricool.com/planner/202612/7250391-file-6242795805175043100.jpeg"
    ],
-   "n_midias": 13,
+   "n_midias": 11,
    "url": null,
    "rede": "instagram"
   },
@@ -2406,12 +2406,12 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU6926",
-   "local": "",
+   "codigo": "MU9914",
+   "local": "Alvorada da Barra, Recreio dos Bandeirantes",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-1531468241810826090.jpeg"
+    "https://static.metricool.com/planner/202612/7250391-file-396076442868299157.jpeg"
    ],
-   "n_midias": 13,
+   "n_midias": 11,
    "url": null,
    "rede": "tiktok"
   },
@@ -3820,12 +3820,12 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU9914",
-   "local": "Alvorada da Barra, Recreio dos Bandeirantes",
+   "codigo": "MU6926",
+   "local": "Novo Leblon, Barra da Tijuca",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-6242795805175043100.jpeg"
+    "https://static.metricool.com/planner/202612/7250391-file-17350214512762553697.jpeg"
    ],
-   "n_midias": 11,
+   "n_midias": 13,
    "url": null,
    "rede": "instagram"
   },
@@ -3834,12 +3834,12 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU9914",
-   "local": "Alvorada da Barra, Recreio dos Bandeirantes",
+   "codigo": "MU6926",
+   "local": "",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-396076442868299157.jpeg"
+    "https://static.metricool.com/planner/202612/7250391-file-1531468241810826090.jpeg"
    ],
-   "n_midias": 11,
+   "n_midias": 13,
    "url": null,
    "rede": "tiktok"
   },
@@ -4222,5 +4222,5 @@
    "rede": "instagram"
   }
  ],
- "nota": "12/12 rodada 09h47: status e URLs atualizados ate 09h30 de 12/12 (12/12 10h em diante e 15/12 conferidos no Metricool, sem ERROR); 13 e 14/12 como no 08h47; 15/12 so MU8293 06h30 e MU9445 09h (plano em fila/plano_2026-12-15.json). MU7771 13/12 08h e MU9114 14/12 23h seguem rascunho (venda assinada)"
+ "nota": "12/12 rodada 09h47: status e URLs atualizados ate 09h30 de 12/12 (12/12 10h em diante e 15/12 conferidos no Metricool, sem ERROR); 13 e 14/12 como no 08h47; 15/12 so MU8293 06h30 e MU9445 09h (plano em fila/plano_2026-12-15.json). MU7771 13/12 08h e MU9114 14/12 23h seguem rascunho (venda assinada) | 10h58: MU6926<->MU9914 trocados (ceu azul), Story 11h draft (MU9547 ceu azul)"
 }
