@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T19:50",
+ "gerado_em": "2026-12-12T20:52",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -2598,23 +2598,25 @@
    "dateTime": "2026-12-12T20:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU51016",
    "local": "Private Aqua & Gourmet Residence, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 11,
-   "rede": "instagram"
+   "rede": "instagram",
+   "url": "https://www.instagram.com/p/Dg3cL2eiZrq/"
   },
   {
    "dateTime": "2026-12-12T20:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU51016",
    "local": "Private Aqua & Gourmet Residence, Recreio dos Bandeirantes",
    "midias": [],
    "n_midias": 10,
-   "rede": "tiktok"
+   "rede": "tiktok",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7718557668406725940"
   },
   {
    "dateTime": "2026-12-12T21:00",
@@ -3075,7 +3077,7 @@
    "rede": "instagram"
   },
   {
-   "dateTime": "2026-12-13T15:05",
+   "dateTime": "2026-12-14T10:35",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
