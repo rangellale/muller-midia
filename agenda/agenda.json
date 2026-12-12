@@ -4289,6 +4289,18 @@
    "rede": "instagram"
   },
   {
+   "dateTime": "2026-12-15T15:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU51004",
+   "local": null,
+   "midias": [],
+   "n_midias": null,
+   "url": null,
+   "rede": "tiktok"
+  },
+  {
    "dateTime": "2026-12-15T15:15",
    "tipo": "STORY",
    "draft": false,
