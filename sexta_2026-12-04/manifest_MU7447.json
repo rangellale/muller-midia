@@ -1,0 +1,49 @@
+{
+ "slot": "2026-12-04T06:30:00-03:00",
+ "codigo": "MU7447",
+ "preco": 7000000,
+ "condominio": "Pedra de Itaúna",
+ "bairro": "Barra da Tijuca",
+ "texto": "Casa à venda no Pedra de Itaúna, Barra da Tijuca\n\nEsta casa é para quem já decidiu que o fim de semana se passa em casa. Com piscina, área gourmet e 1.000 m² de terreno, difícil vai ser arranjar motivo para sair.\n\nCasa triplex no condomínio Pedra de Itaúna, na Barra da Tijuca, com 5 suítes, 4 vagas e 987 m² de área útil em terreno de 1.000 m². Na nossa leitura, é planta para família grande que recebe com frequência: o lazer fica do lado de fora e a rotina segue tranquila do lado de dentro.\n\n✨ Destaques:\n✔️ 5 suítes\n✔️ Piscina\n✔️ Área gourmet\n✔️ Sala multiambientes\n✔️ Terreno de 1.000 m²\n✔️ 4 vagas na garagem\n\n💰 R$ 7.000.000\n📍 Pedra de Itaúna, Barra da Tijuca\n🔑 Cód. MU7447\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #pedradeitauna #barradatijuca #casaavenda #casatriplex",
+ "midias": [
+  "sexta_2026-12-04/MU7447/00_capa.jpg",
+  "sexta_2026-12-04/MU7447/01_fachada-a1.jpg",
+  "sexta_2026-12-04/MU7447/02_piscina-g8.jpg",
+  "sexta_2026-12-04/MU7447/03_piscina-10.jpg",
+  "sexta_2026-12-04/MU7447/04_piscina-g9.jpg",
+  "sexta_2026-12-04/MU7447/05_fachada-a6.jpg",
+  "sexta_2026-12-04/MU7447/06_jardim-a.jpg",
+  "sexta_2026-12-04/MU7447/07_gourmet-g.jpg",
+  "sexta_2026-12-04/MU7447/08_gourmet-g1.jpg",
+  "sexta_2026-12-04/MU7447/09_lazer-g2.jpg",
+  "sexta_2026-12-04/MU7447/10_varanda-o3.jpg",
+  "sexta_2026-12-04/MU7447/11_sala-c1.jpg",
+  "sexta_2026-12-04/MU7447/12_suite-j.jpg"
+ ],
+ "altText": [
+  "Capa com a fachada da casa triplex no Pedra de Itaúna, Barra da Tijuca, com texto de bairro, valor, suítes e código do imóvel",
+  "Fachada da casa triplex com varanda de colunas brancas, palmeiras e jardim no Pedra de Itaúna, Barra da Tijuca",
+  "Piscina com espreguiçadeiras e jardim vertical ao fundo no Pedra de Itaúna, Barra da Tijuca",
+  "Piscina com mesa de refeições ao lado e muro verde no Pedra de Itaúna, Barra da Tijuca",
+  "Piscina com piso amplo e a área gourmet coberta ao fundo no Pedra de Itaúna, Barra da Tijuca",
+  "Entrada da casa com varanda coberta, palmeira e vasos de plantas no Pedra de Itaúna, Barra da Tijuca",
+  "Deck de madeira com jardim e os fundos da casa no Pedra de Itaúna, Barra da Tijuca",
+  "Área gourmet coberta com balcão comprido e banquetas no Pedra de Itaúna, Barra da Tijuca",
+  "Bancada da área gourmet com armários amarelos, cooktop e forno no Pedra de Itaúna, Barra da Tijuca",
+  "Varanda coberta com sofá grande e TV, aberta para a área de lazer, no Pedra de Itaúna, Barra da Tijuca",
+  "Varanda com teto de madeira, sofá e vista para o jardim no Pedra de Itaúna, Barra da Tijuca",
+  "Sala de estar com sofá em L, tapete e painel de TV no Pedra de Itaúna, Barra da Tijuca",
+  "Suíte com cama de casal, cortinas claras e piso de mármore no Pedra de Itaúna, Barra da Tijuca"
+ ],
+ "familia": "B",
+ "estilo_abertura": "D",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/triplex-com-poco-artesiano-a-venda-na-barra/",
+ "c2s_ok_em": "2026-12-02",
+ "checagens": {
+  "c2s": "ATIVO em 02/12. R$ 7.000.000 (reconferir no dia 04/12)",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, sem contradicoes na ficha (coletor.baixar + extrai_ficha em 02/12)",
+  "capa_site": "vista a olho em 02/12, sem selo de vendido",
+  "auditoria": "12 fotos escolhidas das 15 entregues em 02/12 + capa escrita (arte_texto.py, molde capa_instagram, sobre a fachada-a1) como 1a midia e a mesma foto limpa como 2a. Todas 4:5 (1122x1402), ceu azul ensolarado, sem faixa desfocada. Fora: cozinha-e2 (arvore de Natal pequena na bancada), sala-lareira-d3 (arvore de Natal na borda esquerda), jantar-d (porta-retrato com foto de pessoa sem borrao no aparador). Sem foto no post: cozinha, jantar, sauna, adega, jardim de inverno, hidromassagem, churrasqueira, forno a lenha, forno de pizza, placa solar e poco artesiano (constam na ficha; ficaram fora do texto). Lareira nao consta na ficha. Diferenca de pixel contra a foto do site (audita_vic) NAO medida."
+ }
+}

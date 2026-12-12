@@ -1,0 +1,42 @@
+[
+ {
+  "slot": "2026-12-02T09:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "-",
+  "midia": "quarta_2026-12-02/stories/0915_edu.mp4",
+  "musica": "mixkit_56",
+  "estilo": "base",
+  "tema": "Sítio ou condomínio? Dois jeitos de morar.",
+  "fundos": "MU8208 fotos 9:16 aprovadas Vic (fim de tarde), ATIVO C2S 01/12, checa_repeticao LIVRE 14 dias",
+  "web": "nada a conferir"
+ },
+ {
+  "slot": "2026-12-02T14:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "-",
+  "midia": "quarta_2026-12-02/stories/1415_edu.mp4",
+  "musica": "mixkit_533",
+  "estilo": "centro",
+  "tema": "Casa antiga não é problema. Preço errado é.",
+  "fundos": "MU8401 fotos 9:16 aprovadas Vic (dia), ATIVO C2S 01/12, checa_repeticao LIVRE 14 dias",
+  "web": "nada a conferir"
+ },
+ {
+  "slot": "2026-12-02T11:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "midia": "quarta_2026-12-02/stories/1115_dica_compra.mp4",
+  "musica": "mixkit_767",
+  "tema": "story da dica compra (condomínio misto)"
+ },
+ {
+  "slot": "2026-12-02T18:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "midia": "quarta_2026-12-02/stories/1815_dica_venda.mp4",
+  "musica": "mixkit_236",
+  "tema": "story da dica venda (decorou a casa)"
+ }
+]

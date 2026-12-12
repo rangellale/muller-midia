@@ -1,0 +1,133 @@
+[
+ {
+  "slot": "2026-12-03T12:15:00-03:00",
+  "tipo": "story aviso do feed modelo B (aviso_feed_B + aviso_video 8 s + marca_story com logo)",
+  "arquivo": "quinta_2026-12-03/stories/1215_aviso_MU9815.mp4",
+  "codigo": "MU9815",
+  "musica": "mixkit_184",
+  "tema": "aviso do post de feed das 12h (tarja, Riviera Del Sol)",
+  "post_avisado": "feed 12h00",
+  "textos": {
+   "faixa": "MULLER · EDIÇÃO DE HOJE · 03.12",
+   "l1": "Novo",
+   "l2": "no feed.",
+   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
+   "info": "3 suítes · piscina no pátio · R$ 4.400.000",
+   "cta": "Arraste as fotos no nosso feed",
+   "selo": "MU9815"
+  },
+  "foto": "quinta_2026-12-03/MU9815/02_6551_clean.jpg (4:5, recorte central 9:16 do gerador, sem esticar)",
+  "checagens": "C2S 02/12: ATIVO R$ 4.400.000 (reconferir 03/12); dados do manifest_MU9815.json; sem endereco; quadro do meio e ultimo conferidos"
+ },
+ {
+  "slot": "2026-12-03T12:30:00-03:00",
+  "tipo": "story educativo (story_edu2 estilo painel + marca_story --sem-logo)",
+  "arquivo": "quinta_2026-12-03/stories/1230_edu.mp4",
+  "codigo": "-",
+  "musica": "mixkit_479",
+  "tema": "A casa é para a família. A visita também. (comprador: 1a visita sozinho, 2a com quem vai morar, voltar em outro horário)",
+  "publico": "comprar",
+  "duracao_s": 16,
+  "textos": {
+   "kicker": "Para quem vai comprar",
+   "titulo": "A casa é para a família. A visita também.",
+   "itens": [
+    {
+     "n": "1",
+     "titulo": "A primeira visita é sua",
+     "texto": "Olhe a planta, a luz e a posição da casa sem pressa. É a hora de saber se ela entra na lista."
+    },
+    {
+     "n": "2",
+     "titulo": "A segunda é de todo mundo",
+     "texto": "Leve quem vai morar. A gente vê muito: os filhos entram na casa e a decisão muda."
+    },
+    {
+     "n": "3",
+     "titulo": "Volte em outro horário",
+     "texto": "De manhã e no fim da tarde a casa é outra: a luz muda, o movimento do condomínio também."
+    }
+   ],
+   "cta": "Quer visitar com calma, quantas vezes precisar?|WhatsApp 21 99361-7508"
+  },
+  "fundos": "MU9959 trabalho/MU9959/aprovadas 02,03,05,06,01 (9:16, fim de tarde; ja foi Story tela cheia); C2S 02/12 ATIVO; checa_repeticao 14 dias LIVRE; sem nome de condominio no quadro",
+  "fonte": "conhecimento_muller.md (audio geral Recreio: 'filhos mudam a decisao'), escrito na voz 'a gente', sem numero",
+  "web": "nada a conferir"
+ },
+ {
+  "slot": "2026-12-03T13:30:00-03:00",
+  "tipo": "story aviso do feed modelo B (aviso_feed_B + aviso_video 8 s + marca_story com logo)",
+  "arquivo": "quinta_2026-12-03/stories/1330_aviso_MU9947.mp4",
+  "codigo": "MU9947",
+  "musica": "mixkit_124",
+  "tema": "aviso do post de feed das 13h (repost, Art Life)",
+  "post_avisado": "feed 13h00",
+  "textos": {
+   "faixa": "MULLER · EDIÇÃO DE HOJE · 03.12",
+   "l1": "Triplex",
+   "l2": "com subsolo.",
+   "local": "Art Life, Recreio dos Bandeirantes",
+   "info": "4 suítes · piscina · R$ 4.500.000",
+   "cta": "Veja o post no nosso feed",
+   "selo": "MU9947"
+  },
+  "foto": "quinta_2026-12-03/repost_MU9947/02_07.jpg (4:5, recorte central 9:16 do gerador, sem esticar)",
+  "obs": "degrade preto do topo reforcado (copia temporaria do gerador) porque a 2a linha dourada sumia sobre o telhado claro; video remontado com a mesma trilha",
+  "checagens": "C2S 02/12: ATIVO R$ 4.500.000 (reconferir 03/12); dados do manifest_repost_MU9947.json; sem endereco; quadro do meio e ultimo conferidos"
+ },
+ {
+  "slot": "2026-12-03T21:00:00-03:00",
+  "tipo": "story institucional sem casa propria (story_edu2 estilo centro, sem numeros + marca_story --sem-logo)",
+  "arquivo": "quinta_2026-12-03/stories/2100_institucional.mp4",
+  "codigo": "-",
+  "musica": "mixkit_106",
+  "tema": "Comprar ou vender casa pede confiança (confiança, credibilidade, segurança no negócio)",
+  "duracao_s": 16,
+  "textos": {
+   "kicker": "Nosso jeito de trabalhar",
+   "titulo": "Comprar ou vender casa pede confiança.",
+   "itens": [
+    {
+     "n": "",
+     "titulo": "Confiança",
+     "texto": "A gente mostra cada casa como ela é: o que ela tem e o que ela não tem."
+    },
+    {
+     "n": "",
+     "titulo": "Credibilidade",
+     "texto": "Valor e disponibilidade conferidos antes de a casa chegar até você."
+    },
+    {
+     "n": "",
+     "titulo": "Segurança",
+     "texto": "Da primeira visita à assinatura, a gente acompanha cada etapa do negócio com você."
+    }
+   ],
+   "cta": "Vamos conversar sobre a sua próxima casa?|WhatsApp 21 99361-7508"
+  },
+  "fundos": "MU9652 trabalho/MU9652/aprovadas 01,02,04,03,06 (9:16, luz de dia; ja foi Story tela cheia), escurecidas pelo estilo centro; C2S 02/12 ATIVO; checa_repeticao 14 dias LIVRE",
+  "fonte": "valores de marca (confianca, credibilidade, fechar negocio com seguranca); sem numero de mercado"
+ },
+ {
+  "slot": "2026-12-03T22:00:00-03:00",
+  "tipo": "story resumo do feed (story_resumo layout c + marca_story --sem-logo)",
+  "arquivo": "quinta_2026-12-03/stories/2200_resumo.mp4",
+  "codigo": "MU9947+MU6881+MU7611+MU7928",
+  "musica": "mixkit_56",
+  "tema": "Resumo do feed de 03/12: 13h MU9947, 14h MU6881, 19h MU7611, 21h MU7928",
+  "duracao_s": 14,
+  "itens": [
+   "MU9947:NOVO::4500000:Art_Life,_Recreio",
+   "MU6881:NOVO::5950000:Pedra_de_Itaúna,_Barra",
+   "MU7611:NOVO::9500000:Jardim_do_Itanhangá",
+   "MU7928:NOVO::8599000:Santa_Monica_Jardins,_Barra"
+  ],
+  "fotos": [
+   "quinta_2026-12-03/repost_MU9947/02_07.jpg",
+   "quinta_2026-12-03/MU6881/01_foto01_piscina_capa.jpg",
+   "quinta_2026-12-03/MU7611/01_fachada-6564.jpg",
+   "quinta_2026-12-03/MU7928/01_piscina-casa-0122.jpg"
+  ],
+  "checagens": "C2S 02/12: todas ATIVAS com os mesmos precos dos manifests (reconferir 03/12); WhatsApp 21 99361-7508 no fecho; quadro do meio e ultimo conferidos"
+ }
+]

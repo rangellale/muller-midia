@@ -1,0 +1,35 @@
+{
+ "data": "2026-12-02 (preparo da quinta 03/12)",
+ "itens": [
+  {
+   "dica": "venda 11h",
+   "afirmacao": "IPTU depende de area e valor venal; terreno grande pesa no IPTU",
+   "fonte": "WebSearch 01/12: carioca.rio (consulta de valor do m2 por logradouro, VUP) e Demarest (IPTU por municipio); area e parametro do valor venal",
+   "resultado": "coerente: a arte so diz 'na visao do Muller' que terreno grande pesa no IPTU; nenhum valor, aliquota ou lei citados. Formula exata do Rio NAO verificada, por isso sem numero"
+  },
+  {
+   "dica": "venda 11h",
+   "afirmacao": "placa solar reduz a conta de luz e a fatura nao zera",
+   "fonte": "WebSearch 01/12: canaltech.com.br, olhardigital.com.br, seudinheiro.com (taxa minima de disponibilidade e iluminacao publica continuam)",
+   "resultado": "confirmado; percentuais de economia NAO usados (variam por fonte); 'reduz so a luz' e fala do Muller"
+  },
+  {
+   "dica": "compra 18h",
+   "afirmacao": "condominio de uma rua so, cliente se apaixona por casa especifica; pouca liquidez em alguns",
+   "fonte": "docs/conhecimento_muller.md linhas 14-18, 120, 126, 132, 170",
+   "resultado": "nada a conferir na internet (opiniao do Muller, nenhum condominio citado); atribuido a ele"
+  },
+  {
+   "dica": "edu 09h15",
+   "afirmacao": "estado, obra, projeto, ano e terreno pesam no valor",
+   "fonte": "conhecimento_muller.md linhas 34, 39, 69, 82",
+   "resultado": "nada a conferir (opiniao, sem numero)"
+  },
+  {
+   "dica": "edu 14h15",
+   "afirmacao": "condominios antigos trocam portaria e investem em lazer moderno (beach tennis, squash, padel, futevolei, academia)",
+   "fonte": "conhecimento_muller.md linhas 42 e 104",
+   "resultado": "nada a conferir (opiniao do Muller, sem nome de condominio)"
+  }
+ ]
+}

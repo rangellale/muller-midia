@@ -1,0 +1,55 @@
+{
+ "slot_sugerido": "2026-12-05T22:00:00-03:00",
+ "codigo": "MU9741",
+ "repost": "sim",
+ "familia_capa": "B (capa_instagram original reaproveitada na 1ª; 2ª = mesma foto limpa)",
+ "estilo_abertura": "A (cena vivida)",
+ "texto": "Casa à venda no Santa Marina, Barra da Tijuca\n\nEscada curva de ferro, lustre de cristal e piso claro que reflete tudo: a entrada já avisa o tom do resto da casa.\n\nCasa duplex no condomínio Santa Marina, na Barra da Tijuca, com 1.000 m² de área útil em terreno de 700 m², 4 suítes e 4 vagas. A fachada clássica com colunas se abre para a piscina com prainha e para a área gourmet com churrasqueira. Na nossa leitura, é casa para quem recebe a família inteira e gosta de espaço de sobra.\n\n✨ Destaques:\n✔️ 4 suítes\n✔️ 1.000 m² de área útil em terreno de 700 m²\n✔️ Piscina com prainha\n✔️ Área gourmet com churrasqueira\n✔️ Escritório independente\n✔️ Suíte master com hidromassagem\n✔️ Jardim\n✔️ 4 vagas na garagem\n\n💰 R$ 10.900.000\n📍 Santa Marina, Barra da Tijuca\n🔑 Cód. MU9741\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e agende uma visita reservada.\n\n#mullerimoveisrj #santamarina #barradatijuca #casaavenda #casaduplex",
+ "midias": [
+  "sabado_2026-12-05/MU9741/01_capaB.jpg",
+  "sabado_2026-12-05/MU9741/02_piscina_fachada.jpg",
+  "sabado_2026-12-05/MU9741/03_piscina.jpg",
+  "sabado_2026-12-05/MU9741/04_gourmet.jpg",
+  "sabado_2026-12-05/MU9741/05_hall.jpg",
+  "sabado_2026-12-05/MU9741/06_sala.jpg",
+  "sabado_2026-12-05/MU9741/07_estar.jpg",
+  "sabado_2026-12-05/MU9741/08_estar_sup.jpg",
+  "sabado_2026-12-05/MU9741/09_suite.jpg",
+  "sabado_2026-12-05/MU9741/10_banheiro.jpg"
+ ],
+ "midias_urls_raw_sha": [
+  "https://raw.githubusercontent.com/rangellale/muller-midia/e849efca2d737848da0f961f13bac5ce1848619e/sabado_2026-12-05/MU9741/01_capaB.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/e849efca2d737848da0f961f13bac5ce1848619e/sabado_2026-12-05/MU9741/02_piscina_fachada.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/e849efca2d737848da0f961f13bac5ce1848619e/sabado_2026-12-05/MU9741/03_piscina.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/e849efca2d737848da0f961f13bac5ce1848619e/sabado_2026-12-05/MU9741/04_gourmet.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/e849efca2d737848da0f961f13bac5ce1848619e/sabado_2026-12-05/MU9741/05_hall.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/e849efca2d737848da0f961f13bac5ce1848619e/sabado_2026-12-05/MU9741/06_sala.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/e849efca2d737848da0f961f13bac5ce1848619e/sabado_2026-12-05/MU9741/07_estar.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/e849efca2d737848da0f961f13bac5ce1848619e/sabado_2026-12-05/MU9741/08_estar_sup.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/e849efca2d737848da0f961f13bac5ce1848619e/sabado_2026-12-05/MU9741/09_suite.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/e849efca2d737848da0f961f13bac5ce1848619e/sabado_2026-12-05/MU9741/10_banheiro.jpg"
+ ],
+ "altText": [
+  "Capa com a piscina e a fachada clássica com colunas da casa duplex, com texto de bairro, valor, suítes e código do imóvel",
+  "Piscina com prainha e a fachada clássica com colunas, vista do jardim no Santa Marina, Barra da Tijuca",
+  "Piscina com prainha, espreguiçadeiras e palmeira ao lado da casa no Santa Marina, Barra da Tijuca",
+  "Área gourmet com bancada comprida em pedra clara e banquetas no Santa Marina, Barra da Tijuca",
+  "Hall com escada curva de guarda-corpo de ferro e lustre de cristal no Santa Marina, Barra da Tijuca",
+  "Sala ampla com sofás, mesa de apoio e iluminação embutida no Santa Marina, Barra da Tijuca",
+  "Estar com sofá de fibra, poltronas e portas de vidro no Santa Marina, Barra da Tijuca",
+  "Estar do andar superior com sofá, tapete e guarda-corpo de ferro no Santa Marina, Barra da Tijuca",
+  "Suíte com cama de casal, mesa de trabalho, piso de madeira e lustre no Santa Marina, Barra da Tijuca",
+  "Banheiro com banheira de hidromassagem e box de vidro no Santa Marina, Barra da Tijuca"
+ ],
+ "url_site": "https://mullerimoveisrj.com.br/imovel/mansao-de-alto-padrao-no-santa-marina-mu9741/",
+ "c2s_ok_em": "03/12/2026 ~09h BRT (src/c2s_check.py); RECONFERIR no dia e 1 h antes do post",
+ "preco_c2s": 10900000,
+ "checagens": {
+  "c2s": "ATIVO, R$ 10.900.000 (= preço do post original, sem apagar_antigo)",
+  "site": "página ficha 200 em 03/12, R$ 10.900.000, duplex 4 suítes, 1.000 m² úteis, terreno 700 m², 4 vagas; comodidades: escritório independente, suíte master, hidromassagem, piscina com prainha, área gourmet, churrasqueira, jardim",
+  "repeticao": "REPOST 6.7/6.1: original feed 05/11 10h (processados auto-2026-11-05-MU9741), 30 dias completos em 05/12; também 1 das 4 casas da dica de 20/11 (15 dias, não é post próprio); checa_repeticao 30d aponta JA USADO por esses registros",
+  "auditoria": "mídias já editadas reaproveitadas de muller-midia/MU9741 (revisadas foto a foto: céu azul com nuvens, mobiliada, sem luz laranja); 9 fotos distintas + capa B (mínimo 8 OK); capa original em 1ª (B) e limpa em 2ª; métrica do original NÃO conferida [Não verificado]",
+  "endereco": "NÃO usado"
+ },
+ "n_midias": 10
+}

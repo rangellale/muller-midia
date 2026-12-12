@@ -1,0 +1,55 @@
+[
+ {
+  "slot": "2026-12-01T13:00:00-03:00",
+  "rede": "instagram",
+  "tipo": "dica",
+  "codigo": null,
+  "familia": "E",
+  "tema": "Onde o Recreio começa hoje (O Muller responde, compra, sem casas no meio)",
+  "texto": "Casa a venda no Recreio dos Bandeirantes ou na Barra da Tijuca: onde fica a divisa hoje?\n\nVocê abre o anúncio e fica na dúvida: isso é Barra ou Recreio? Você não está sozinho.\n\nO Muller responde, neste carrossel:\n📍 Onde o Recreio começa: na visão dele, a divisa entre Barra e Recreio nunca foi uma linha que todo mundo desenha no mesmo lugar.\n🏡 O que mudou: segundo o Muller, a Barra foi se esticando, e condomínios que antes eram chamados de Recreio hoje são apresentados como Barra da Tijuca.\n🔑 Por que importa na compra: na experiência dele, quem vem do começo da Barra, da Zona Sul ou do Centro costuma ter receio de passar do meio do Recreio.\n🧭 Como decidir: o comprador pesa onde a casa fica dentro do bairro, a infraestrutura e o lazer, e o tamanho e o estilo da casa. Vale visitar os dois lados.\n\nTudo isso é a visão do Muller, de quem vive esse mercado.\n\nManda para quem está escolhendo entre Barra e Recreio.\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e conte o que você procura.\n\n#mullerimoveisrj #recreiodosbandeirantes #barradatijuca #casaavenda",
+  "midias": [
+   "terca_2026-12-01/dica_recreio_divisa/01.jpg",
+   "terca_2026-12-01/dica_recreio_divisa/02.jpg",
+   "terca_2026-12-01/dica_recreio_divisa/03.jpg",
+   "terca_2026-12-01/dica_recreio_divisa/04.jpg",
+   "terca_2026-12-01/dica_recreio_divisa/05.jpg",
+   "terca_2026-12-01/dica_recreio_divisa/06.jpg"
+  ],
+  "altText": [
+   "O Muller, de terno bege, aponta para cima e para o lado em uma sala decorada, com a pergunta: onde o Recreio começa hoje?",
+   "Casa moderna com varandas de vidro, em condomínio no Recreio dos Bandeirantes, ao entardecer",
+   "Casa contemporânea com jardim gramado, piscina e palmeiras em condomínio na Barra da Tijuca",
+   "Fundos de casa com jardim tropical, plantas e área gourmet em condomínio no Recreio dos Bandeirantes",
+   "Casa linear com piscina, deck e quintal gramado em condomínio na Barra da Tijuca",
+   "Muller de costas em uma varanda com vista para a cidade, com o convite para visitar os dois lados, Barra e Recreio"
+  ],
+  "tiktok": {
+   "title": "Onde o Recreio começa hoje? Barra ou Recreio",
+   "texto": "Barra ou Recreio? Onde fica a divisa hoje, na visão do Muller. Na visão dele, a divisa nunca foi uma linha só e a Barra foi se esticando. Quem vem do começo da Barra costuma ter receio de passar do meio do Recreio. Vale visitar os dois lados. Manda para quem está escolhendo entre Barra e Recreio.\n\n📲 Chame pelo WhatsApp 21 99361-7508\n\n#mullerimoveisrj #recreiodosbandeirantes #barradatijuca",
+   "midias": [
+    "terca_2026-12-01/dica_recreio_divisa/tiktok1080/01.jpg",
+    "terca_2026-12-01/dica_recreio_divisa/tiktok1080/02.jpg",
+    "terca_2026-12-01/dica_recreio_divisa/tiktok1080/03.jpg",
+    "terca_2026-12-01/dica_recreio_divisa/tiktok1080/04.jpg",
+    "terca_2026-12-01/dica_recreio_divisa/tiktok1080/05.jpg",
+    "terca_2026-12-01/dica_recreio_divisa/tiktok1080/06.jpg"
+   ]
+  },
+  "checagens": {
+   "termos_proibidos": "nenhum",
+   "n_midias": 6,
+   "fotos_muller": "capa 2026-11-09_11 (aponta, texto no alto a direita), selo 2026-11-09_10, fecho Facetune 22-41-10 (de costas); nenhuma usada desde 22/11",
+   "fundos": "MU9861 (Recreio inicio), MU8322 (Barra), MU8982 (Recreio), MU8845 (Barra); nenhum citado pelo nome; checa_repeticao nao aplicada a fundo de dica",
+   "musica": "Mixkit #740",
+   "checagem_web": "ver relatorio"
+  }
+ },
+ {
+  "slot": "2026-12-01T13:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "midia": "terca_2026-12-01/dica_recreio_divisa/story_1315.mp4",
+  "musica": "Mixkit #740",
+  "duracao": "15.6s 1080x1920, marca_story --sem-logo aplicado"
+ }
+]

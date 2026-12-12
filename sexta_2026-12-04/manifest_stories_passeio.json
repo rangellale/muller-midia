@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "2026-12-04T09:00:00-03:00",
+  "rede": "instagram",
+  "tipo": "story passeio tela cheia",
+  "arquivo": "sexta_2026-12-04/stories/0900_passeio_MU9207.mp4",
+  "codigo": "MU9207",
+  "preco": 2790000,
+  "musica": "mixkit_327",
+  "fotos": [
+   "MU9207_fachada_story.jpg",
+   "MU9207_lazer_story.jpg",
+   "MU9207_lazer-estar_story.jpg",
+   "MU9207_sala_story.jpg",
+   "MU9207_cozinha_story.jpg",
+   "MU9207_suite_story.jpg"
+  ],
+  "textos": {
+   "gancho": "Triplex com 3 suítes e 320 m²",
+   "rotulo_1a_foto": "R$ 2.790.000 | Art Life | 3 suítes · 320 m² | Cód. MU9207",
+   "fecho": "Art Life | R$ 2.790.000 | 3 suítes · 320 m² | Cód. MU9207 | Agende uma visita reservada | WhatsApp 21 99361-7508",
+   "selo": "MU9207",
+   "marca": "logo dourado + @mullerimoveis.rj"
+  },
+  "duracao_s": 14,
+  "checagens": "C2S 02/12 ATIVO R$ 2.790.000 (= preco do site na triagem de 02/12); checar_disponivel ok 02/12; checa_repeticao 14d LIVRE; 6 fotos 9:16 1080x1920 da Vic de 02/12, fim de tarde, nenhuma reprovada (porta-retratos da suite borrados); quadros 1 s, 2,2 s, 6 s, 9 s e ultimo conferidos",
+  "alertas": "arquivos da Vic vieram SEM o prefixo s2- (MU9207_*_story.jpg, criados 02/12 10h03 BRT; nao ha outra versao na pasta). Coletor deu 403 duas vezes: ficha minima montada com fila/scan_site.json + C2S (suites 3, area util 320 m2). RECONFERIR C2S no dia 04/12."
+ }
+]
