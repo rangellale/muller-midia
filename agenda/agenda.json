@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T08:55",
+ "gerado_em": "2026-12-12T09:55",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -2265,56 +2265,56 @@
    "dateTime": "2026-12-12T09:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7742",
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13748409286199843314.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dg2QkGOlbVL/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-12T09:00",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9360523138317453550.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4050497370390958395",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-12T09:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-16390261431011092161.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4050504009009453367",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-12T09:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14554872650522670721.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4050511880399255041",
    "rede": "instagram"
   },
   {
@@ -4222,5 +4222,5 @@
    "rede": "instagram"
   }
  ],
- "nota": "12/12 rodada 08h47: status e URLs atualizados ate 08h30 de 12/12; 12 e 13/12 conferidos no Metricool (sem duplicata, sem ERROR); 14 a 17/12 como no 07h47. MU7771 13/12 08h (IG e TikTok) segue rascunho (venda assinada)."
+ "nota": "12/12 rodada 09h47: status e URLs atualizados ate 09h30 de 12/12 (12/12 10h em diante e 15/12 conferidos no Metricool, sem ERROR); 13 e 14/12 como no 08h47; 15/12 so MU8293 06h30 e MU9445 09h (plano em fila/plano_2026-12-15.json). MU7771 13/12 08h e MU9114 14/12 23h seguem rascunho (venda assinada)"
 }
