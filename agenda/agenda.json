@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T14:58",
+ "gerado_em": "2026-12-13T11:50",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -2987,42 +2987,42 @@
    "dateTime": "2026-12-13T11:00",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-15290242664687248909.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4051283374804430470",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-13T11:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9179",
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-8431428217875558631.jpeg"
    ],
    "n_midias": 13,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dg5DagDjw7Z/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-13T11:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9179",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9339252398496769742.jpeg"
    ],
    "n_midias": 13,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7718790072291609862",
    "rede": "tiktok"
   },
   {
@@ -5214,5 +5214,5 @@
    "url": null
   }
  ],
- "nota": "13/12 a 16/12 lidos ao vivo na rodada 10h47 (16/12 sem miniaturas nem gemeos TikTok detalhados; gemeos 16/12 nao reconferidos). 17 e 18/12 da leitura anterior. Feed 17h vazio nos dias de Reel. Rascunhos nao liberados: MU7771 (13/12 08h), Story 12h30 13/12, Story 09h30 14/12, MU9114 (14/12 23h)."
+ "nota": "13 e 14/12 lidos ao vivo na rodada 11h47; 15/12 (06h30 e Reels 15 e 16/12) conferidos ao vivo parcialmente; 15 a 18/12 restantes da leitura 10h47/11h12. Feed 17h vazio nos dias de Reel. Rascunhos nao liberados: MU7771 (13/12 08h), Story 12h30 13/12, Story 09h30 14/12, MU9114 (14/12 23h). TikTok MU8964 (12/12 21h05) em ERROR 40002 sem vaga no teto 12/24h."
 }
