@@ -1,0 +1,52 @@
+{
+ "slot_sugerido": "2026-12-06T20:00:00-03:00",
+ "codigo": "MU9482",
+ "repost": "sim",
+ "familia_capa": "A (capa foto limpa original na 1ª; sem capa com texto)",
+ "estilo_abertura": "E (número)",
+ "texto": "Casa à venda no Del Lago, Barra da Tijuca\n\nCinco suítes, 700 m² de área útil e uma escada de vidro no meio da sala. Pé-direito duplo, jardim vertical e um piano de cauda: difícil atravessar a porta e seguir direto.\n\nCasa triplex no condomínio Del Lago, na Barra da Tijuca, com 5 suítes, 4 vagas e 700 m² de área útil em terreno de 600 m². As salas integradas têm escada de vidro, pé-direito duplo e jardim vertical, e a piscina com prainha fica diante da área gourmet coberta. Na nossa leitura, é casa para quem gosta de receber e quer espaço para isso.\n\n✨ Destaques:\n✔️ 5 suítes\n✔️ Escada de vidro e pé-direito duplo\n✔️ Jardim vertical\n✔️ Piscina com prainha\n✔️ Área gourmet coberta\n✔️ 700 m² de área útil em terreno de 600 m²\n✔️ 4 vagas na garagem\n\n💰 R$ 13.900.000\n📍 Del Lago, Barra da Tijuca\n🔑 Cód. MU9482\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #dellago #barradatijuca #casaavenda #casatriplex",
+ "midias": [
+  "domingo_2026-12-06/MU9482/01_fachada_capa.jpg",
+  "domingo_2026-12-06/MU9482/02_piscina.jpg",
+  "domingo_2026-12-06/MU9482/03_piscina2.jpg",
+  "domingo_2026-12-06/MU9482/04_sala_escada.jpg",
+  "domingo_2026-12-06/MU9482/05_sala_piano.jpg",
+  "domingo_2026-12-06/MU9482/06_jantar.jpg",
+  "domingo_2026-12-06/MU9482/07_cozinha.jpg",
+  "domingo_2026-12-06/MU9482/08_gourmet.jpg",
+  "domingo_2026-12-06/MU9482/09_suite.jpg"
+ ],
+ "midias_urls_raw_sha": [
+  "https://raw.githubusercontent.com/rangellale/muller-midia/6b75fd9f5ea674464025c68451a4039a2e38cb2e/domingo_2026-12-06/MU9482/01_fachada_capa.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/6b75fd9f5ea674464025c68451a4039a2e38cb2e/domingo_2026-12-06/MU9482/02_piscina.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/6b75fd9f5ea674464025c68451a4039a2e38cb2e/domingo_2026-12-06/MU9482/03_piscina2.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/6b75fd9f5ea674464025c68451a4039a2e38cb2e/domingo_2026-12-06/MU9482/04_sala_escada.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/6b75fd9f5ea674464025c68451a4039a2e38cb2e/domingo_2026-12-06/MU9482/05_sala_piano.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/6b75fd9f5ea674464025c68451a4039a2e38cb2e/domingo_2026-12-06/MU9482/06_jantar.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/6b75fd9f5ea674464025c68451a4039a2e38cb2e/domingo_2026-12-06/MU9482/07_cozinha.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/6b75fd9f5ea674464025c68451a4039a2e38cb2e/domingo_2026-12-06/MU9482/08_gourmet.jpg",
+  "https://raw.githubusercontent.com/rangellale/muller-midia/6b75fd9f5ea674464025c68451a4039a2e38cb2e/domingo_2026-12-06/MU9482/09_suite.jpg"
+ ],
+ "altText": [
+  "Fachada da casa triplex com palmeira, porta de madeira e ripado de madeira sob céu azul no Del Lago, Barra da Tijuca",
+  "Piscina com prainha e os fundos da casa triplex de vidro e madeira no Del Lago, Barra da Tijuca",
+  "Piscina em diagonal com deck, gramado e a casa ao fundo no Del Lago, Barra da Tijuca",
+  "Sala com escada de vidro e pé-direito duplo no Del Lago, Barra da Tijuca",
+  "Sala com piano de cauda, sofás claros e jardim vertical no Del Lago, Barra da Tijuca",
+  "Sala de jantar com mesa clara de oito lugares e cortinas no Del Lago, Barra da Tijuca",
+  "Cozinha branca em L com coifa de inox e janela baixa no Del Lago, Barra da Tijuca",
+  "Área gourmet coberta com churrasqueira, bancada com banquetas e mesa no Del Lago, Barra da Tijuca",
+  "Suíte com cama de casal, sofá e porta de vidro para o verde no Del Lago, Barra da Tijuca"
+ ],
+ "url_site": "https://mullerimoveisrj.com.br/imovel/casa-triplex-na-barra-da-tijuca-mu9482/",
+ "c2s_ok_em": "03/12/2026 ~09h BRT (src/c2s_check.py); RECONFERIR no dia e 1 h antes do post",
+ "preco_c2s": 13900000,
+ "checagens": {
+  "c2s": "ATIVO, R$ 13.900.000 (= preço do original)",
+  "site": "página ficha 200 em 03/12, R$ 13.900.000, triplex 5 suítes, 700 m² úteis, terreno 600 m², 4 vagas",
+  "repeticao": "REPOST: original feed 05/11 20h30 (auto-2026-11-05-MU9482), 31 dias em 06/12 20h; checa_repeticao 30d aponta uso por esses registros (buracos_feed_2026-11-05, teste_hora_em_hora_2026-11-03)",
+  "auditoria": "mídias já editadas de muller-midia/MU9482 revistas: céu azul com nuvens, mobiliada; 9 fotos distintas (mínimo 8 OK), capa original (foto limpa) em 1ª; arte com texto do original NÃO usada; métrica do original NÃO conferida [Não verificado]",
+  "endereco": "NÃO usado"
+ },
+ "n_midias": 9
+}

@@ -1,0 +1,45 @@
+{
+ "slot": "2026-12-04T15:00:00-03:00",
+ "codigo": "MU9803",
+ "preco": 13500000,
+ "condominio": "Del Lago",
+ "bairro": "Barra da Tijuca",
+ "texto": "Casa à venda no Del Lago, Barra da Tijuca\n\nO café sai da cozinha, passa pela sala e ninguém esbarra em ninguém. Com 900 m² de área útil, cada um tem a sua rota dentro de casa.\n\nCasa triplex no condomínio Del Lago, na Barra da Tijuca, com 5 suítes e 8 vagas em terreno de 700 m². A planta ampla favorece a circulação e organiza os ambientes nos três níveis, o que pesa a favor de quem tem família grande, recebe hóspedes e não abre mão de uma rotina prática.\n\n✨ Destaques:\n✔️ 5 suítes\n✔️ 900 m² de área útil\n✔️ Três pavimentos\n✔️ Planta ampla\n✔️ 8 vagas na garagem\n✔️ Terreno de 700 m²\n\n💰 R$ 13.500.000\n📍 Del Lago, Barra da Tijuca\n🔑 Cód. MU9803\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e agende uma visita reservada.\n\n#mullerimoveisrj #dellago #barradatijuca #casaavenda #casaaltopadrao",
+ "midias": [
+  "sexta_2026-12-04/MU9803/00_capa.jpg",
+  "sexta_2026-12-04/MU9803/01_lazer-4711.jpg",
+  "sexta_2026-12-04/MU9803/02_cozinha-sala-4709.jpg",
+  "sexta_2026-12-04/MU9803/03_gourmet-4710.jpg",
+  "sexta_2026-12-04/MU9803/04_hall-escada-4702.jpg",
+  "sexta_2026-12-04/MU9803/05_sala-4700.jpg",
+  "sexta_2026-12-04/MU9803/06_cozinha-4707.jpg",
+  "sexta_2026-12-04/MU9803/07_cozinha-4708.jpg",
+  "sexta_2026-12-04/MU9803/08_suite-4727.jpg",
+  "sexta_2026-12-04/MU9803/09_suite-4721.jpg",
+  "sexta_2026-12-04/MU9803/10_banheiro-spa-4729.jpg"
+ ],
+ "altText": [
+  "Capa com a varanda de lazer da casa triplex no Del Lago, Barra da Tijuca, com texto de bairro, valor, suítes e código do imóvel",
+  "Varanda de lazer com forro ripado de madeira, sofás de fibra e a piscina ao lado no Del Lago, Barra da Tijuca",
+  "Cozinha gourmet com bancada de granito preto integrada à sala de jantar e à varanda no Del Lago, Barra da Tijuca",
+  "Espaço gourmet com churrasqueira, bancada revestida de madeira e armários cinza no Del Lago, Barra da Tijuca",
+  "Hall com escada branca de guarda-corpo de vidro e piso de porcelanato no Del Lago, Barra da Tijuca",
+  "Sala de estar com sofá, duas poltronas e quadro colorido no Del Lago, Barra da Tijuca",
+  "Cozinha com ilha, cooktop, coifa de inox e mesa de refeições no Del Lago, Barra da Tijuca",
+  "Cozinha com armários planejados, geladeira de inox e mesa de madeira no Del Lago, Barra da Tijuca",
+  "Suíte ampla com piso de madeira e painel de TV iluminado no Del Lago, Barra da Tijuca",
+  "Suíte com piso de madeira, cortinas claras e porta de vidro para a varanda no Del Lago, Barra da Tijuca",
+  "Banheiro com bancada, banheira de hidromassagem e jardim interno envidraçado no Del Lago, Barra da Tijuca"
+ ],
+ "familia": "B",
+ "estilo_abertura": "A",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/mansao-moderna-na-barra-da-tijuca-com-5-quartos-mu9803-2/",
+ "c2s_ok_em": "2026-12-02",
+ "checagens": {
+  "c2s": "ATIVO em 02/12. R$ 13.500.000 (reconferir no dia 04/12)",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, sem contradicoes na ficha (coletor em 02/12). A ficha do site NAO lista comodidades (campo vazio): o texto usa so suites, vagas, areas e a descricao.",
+  "capa_site": "vista a olho em 02/12, sem selo de vendido",
+  "auditoria": "RESSALVA FORTE: a entrega de 02/12 (14 fotos) NAO tem foto da piscina com a casa nem da fachada (a capa do site e a piscina). A foto mais forte disponivel e a varanda de lazer (lazer-4711), que mostra duas lixeiras a esquerda e portas abertas; virou a capa escrita (arte_texto.py, molde capa_instagram, sem logo; titulo cai sobre os moveis de fibra e o piso, nao sobre a estrutura da casa) e a 2a midia limpa. Recomendo pedir a Vic piscina e fachada em 4:5 antes de agendar. 10 fotos escolhidas + capa, todas 4:5 (1122x1402), luz de dia, sem faixa desfocada. Fora: sala-estar-4705 (porta-retratos na estante e mesa em primeiro plano), hall-4699 (repete o hall-escada), suite-4723 (repete a suite-4721), banheiro-4704 (banheiro simples com vaso em destaque). Aceita com ressalva: gourmet-4710 (lixeiras ao fundo, mesa de vidro em primeiro plano). Piscina, churrasqueira, hidromassagem e jardim interno aparecem nas fotos mas NAO constam na ficha: so no altText. Diferenca de pixel contra a foto do site (audita_vic) NAO medida."
+ }
+}

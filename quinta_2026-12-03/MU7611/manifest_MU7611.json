@@ -1,0 +1,46 @@
+{
+ "slot": "2026-12-03T19:00:00-03:00",
+ "codigo": "MU7611",
+ "preco": 9500000,
+ "condominio": "Jardim do Itanhangá",
+ "bairro": "Itanhangá",
+ "texto": "Casa à venda no Jardim do Itanhangá, Itanhangá\n\nDez vagas na garagem. O almoço de domingo pode crescer à vontade que ninguém fica sem lugar para o carro.\n\nCasa duplex no Jardim do Itanhangá, no Itanhangá, com 4 suítes e 10 vagas em um terreno de 3.200 m². Para a família que quer espaço de sobra para receber, com cada um no seu canto e o verde em volta.\n\n✨ Destaques:\n✔️ 4 suítes\n✔️ Sala multiambientes\n✔️ Home theater\n✔️ Terreno de 3.200 m²\n✔️ 10 vagas na garagem\n\n💰 R$ 9.500.000\n📍 Jardim do Itanhangá, Itanhangá\n🔑 Cód. MU7611\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #jardimdoitanhanga #itanhanga #casaavenda #casaaltopadrao",
+ "midias": [
+  "quinta_2026-12-03/MU7611/00_capa.jpg",
+  "quinta_2026-12-03/MU7611/01_fachada-6564.jpg",
+  "quinta_2026-12-03/MU7611/02_fachada-piscina-6562.jpg",
+  "quinta_2026-12-03/MU7611/03_piscina-6560.jpg",
+  "quinta_2026-12-03/MU7611/04_piscina-vista-6557.jpg",
+  "quinta_2026-12-03/MU7611/05_jardim-fachada-6524.jpg",
+  "quinta_2026-12-03/MU7611/06_gourmet-6566.jpg",
+  "quinta_2026-12-03/MU7611/07_sala-6536.jpg",
+  "quinta_2026-12-03/MU7611/08_lounge-jantar-6538.jpg",
+  "quinta_2026-12-03/MU7611/09_home-6587.jpg",
+  "quinta_2026-12-03/MU7611/10_cozinha-6549.jpg",
+  "quinta_2026-12-03/MU7611/11_adega-6568.jpg",
+  "quinta_2026-12-03/MU7611/12_suite-6591.jpg"
+ ],
+ "altText": [
+  "Capa com a fachada e a piscina da casa no Jardim do Itanhangá, Itanhangá, com valor e código do imóvel",
+  "Fachada da casa duplex com piscina ao entardecer no Jardim do Itanhangá, Itanhangá",
+  "Vista lateral da casa com piscina e área gourmet ao fundo no Jardim do Itanhangá, Itanhangá",
+  "Piscina com raia e varanda da casa no Jardim do Itanhangá, Itanhangá",
+  "Piscina com vista para o verde e as montanhas no Jardim do Itanhangá, Itanhangá",
+  "Gramado amplo com a casa ao fundo no Jardim do Itanhangá, Itanhangá",
+  "Área gourmet com forno de pizza, churrasqueira e mesa grande no Jardim do Itanhangá, Itanhangá",
+  "Sala de estar ampla com vários ambientes e janelas para o jardim no Jardim do Itanhangá, Itanhangá",
+  "Lounge com poltronas de fibra e sala de jantar em nível acima no Jardim do Itanhangá, Itanhangá",
+  "Home theater com sofá, TV e nichos iluminados no Jardim do Itanhangá, Itanhangá",
+  "Cozinha com ilha central em inox e banquetas no Jardim do Itanhangá, Itanhangá",
+  "Adega com prateleiras de garrafas e piso de madeira no Jardim do Itanhangá, Itanhangá",
+  "Suíte com piso de madeira e porta para a varanda no Jardim do Itanhangá, Itanhangá"
+ ],
+ "familia": "B",
+ "estilo_abertura": "E",
+ "checagens": {
+  "c2s": "ATIVO em 02/12, R$ 9.500.000 (reconferir no dia 03/12)",
+  "site": "pagina 200, checar_disponivel ok, preco do site R$ 9.500.000 igual ao C2S; descricao da pagina vazia, dados so da ficha resumida",
+  "capa_site": "vista a olho, sem selo de vendido",
+  "auditoria": "12 de 15 aprovadas. Fora: aerea-0989 (luz de dia, destoa do fim de tarde), sala-estar-6544 (quase metade do quadro e piso completado), jantar-6541 (cerca de 40% do quadro e teto vazio completado). Arandelas acesas na fachada: naturais a olho, mas estavam apagadas na original (aviso da Vic). Area util de 2.100 m2 da ficha nao usada na legenda (parece alta para o imovel). Piscina, gourmet e adega aparecem nas fotos mas nao constam nas comodidades da ficha: ficaram so no altText."
+ }
+}

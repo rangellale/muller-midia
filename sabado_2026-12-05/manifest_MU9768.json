@@ -1,0 +1,42 @@
+{
+ "slot": "2026-12-05T19:00:00-03:00",
+ "codigo": "MU9768",
+ "preco": 3300000,
+ "condominio": "Rio Mar",
+ "bairro": "Barra da Tijuca",
+ "texto": "Casa à venda no Rio Mar, Barra da Tijuca\n\nEsta é para quem recebe em casa e faz questão de comandar o cardápio. Churrasqueira e forno de pizza na área gourmet, piscina cercada de coqueiros logo ali e os convidados sem a menor pressa de ir embora.\n\nCasa triplex no condomínio Rio Mar, na Barra da Tijuca, com 4 suítes, 2 vagas e 391 m² em terreno de 400 m². Para quem quer quintal de verdade: o jardim com coqueiros envolve a piscina e a área gourmet fica ao lado.\n\n✨ Destaques:\n✔️ 4 suítes\n✔️ Piscina\n✔️ Jardim com coqueiros\n✔️ Área gourmet com churrasqueira e forno de pizza\n✔️ Terreno de 400 m²\n✔️ 2 vagas na garagem\n\n💰 R$ 3.300.000\n📍 Rio Mar, Barra da Tijuca\n🔑 Cód. MU9768\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #riomar #barradatijuca #casaavenda #casacompiscina",
+ "midias": [
+  "sabado_2026-12-05/MU9768/01_piscina-coqueiros.jpg",
+  "sabado_2026-12-05/MU9768/02_jardim-piscina.jpg",
+  "sabado_2026-12-05/MU9768/03_gourmet-forno.jpg",
+  "sabado_2026-12-05/MU9768/04_varanda.jpg",
+  "sabado_2026-12-05/MU9768/05_piscina-casa.jpg",
+  "sabado_2026-12-05/MU9768/06_sala-jantar.jpg",
+  "sabado_2026-12-05/MU9768/07_jantar.jpg",
+  "sabado_2026-12-05/MU9768/08_jantar-jardim.jpg",
+  "sabado_2026-12-05/MU9768/09_copa.jpg"
+ ],
+ "altText": [
+  "Piscina cercada de coqueiros com a casa triplex ao fundo no fim de tarde no Rio Mar, Barra da Tijuca",
+  "Jardim com coqueiros visto da varanda, com a piscina e a área gourmet ao fundo no Rio Mar, Barra da Tijuca",
+  "Área gourmet com churrasqueira e forno de pizza no Rio Mar, Barra da Tijuca",
+  "Varanda coberta com poltronas e mesa de centro no fim de tarde no Rio Mar, Barra da Tijuca",
+  "Piscina com os fundos da casa e a varanda ao entardecer no Rio Mar, Barra da Tijuca",
+  "Sala de jantar com mesa de vidro posta e a sala de estar ao fundo no Rio Mar, Barra da Tijuca",
+  "Sala de jantar com mesa de vidro, quadro e janela para o jardim no Rio Mar, Barra da Tijuca",
+  "Mesa de jantar posta diante da janela com vista para o jardim no Rio Mar, Barra da Tijuca",
+  "Copa da cozinha com mesa posta e esquadria de vidro para o jardim no Rio Mar, Barra da Tijuca"
+ ],
+ "familia": "A",
+ "estilo_abertura": "D",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/mansao-de-alto-padrao-na-barra-da-tijuca-mu9768-2/",
+ "c2s_ok_em": "2026-12-02",
+ "checagens": {
+  "c2s": "ATIVO em 02/12. R$ 3.300.000 (reconferir no dia 05/12)",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, sem contradicoes na ficha (coletor.baixar + extrai_ficha em 02/12)",
+  "capa_site": "vista a olho em 02/12, sem selo de vendido",
+  "repeticao": "checa_repeticao --dias 7 = saida 0 (LIVRE)",
+  "auditoria": "POST NO LIMITE: 9 fotos das 12 novas de 02/12, todas 4:5 (1122x1402), luz de fim de tarde suave (ceu rosado pastel, sem laranja forte), sem faixa desfocada. Sem nenhuma foto de suite, banheiro ou sala de estar limpa (a Vic nao entregou suite; as salas estao baguncadas). Fora: sala-8282 e sala-8283 (manta infantil estampada em destaque no sofa, mesa de centro cheia de objetos), cozinha-8289 (bancada cheia de utensilios, bonecos e tapetes), IMG_8270 e IMG_8271 (antigas, repetem a piscina e tem ceu mais azul que o resto). Aceitas com ressalva: piscina-8275 (torre de antena atras da casa, folhas na agua, prateleira dentro do box de vidro), sala-8280 (a manta estampada aparece pequena ao fundo; boneco sobre o aparador), cozinha-8287 (copa arrumada, com bonecos decorativos na bancada). Se a Ale preferir nao usar as 3 com ressalva, sobram 6 e o post nao atinge o minimo de 8. Sotao consta no titulo da ficha mas nao tem foto: fora do texto. Diferenca de pixel contra a foto do site (audita_vic) NAO medida."
+ }
+}

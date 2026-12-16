@@ -1,0 +1,42 @@
+{
+ "slot": "2026-12-04T23:00:00-03:00",
+ "codigo": "MU9611",
+ "preco": 5290000,
+ "condominio": "Rio Mar",
+ "bairro": "Barra da Tijuca",
+ "texto": "Casa à venda no Rio Mar, Barra da Tijuca\n\nPara quem passa a semana inteira pensando no sábado: piscina com deck, gramado e área gourmet aberta para o jardim. O almoço de domingo só precisa de convidados.\n\nCasa triplex no condomínio Rio Mar, na Barra da Tijuca, com 5 suítes, 3 vagas e 375 m² de área útil em terreno de 430 m². Na nossa leitura, é casa para família grande: cada um com a sua suíte e todo mundo se encontrando na área externa.\n\n✨ Destaques:\n✔️ 5 suítes\n✔️ Piscina com deck\n✔️ Gramado\n✔️ Área gourmet\n✔️ Terreno de 430 m²\n✔️ 3 vagas na garagem\n\n💰 R$ 5.290.000\n📍 Rio Mar, Barra da Tijuca\n🔑 Cód. MU9611\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #riomar #barradatijuca #casaavenda #casatriplex",
+ "midias": [
+  "sexta_2026-12-04/MU9611/01_fachada-02.jpg",
+  "sexta_2026-12-04/MU9611/02_piscina-01.jpg",
+  "sexta_2026-12-04/MU9611/03_gourmet-03.jpg",
+  "sexta_2026-12-04/MU9611/04_sala-04.jpg",
+  "sexta_2026-12-04/MU9611/05_sala-07.jpg",
+  "sexta_2026-12-04/MU9611/06_cozinha-06.jpg",
+  "sexta_2026-12-04/MU9611/07_suite-08.jpg",
+  "sexta_2026-12-04/MU9611/08_banheiro-09.jpg",
+  "sexta_2026-12-04/MU9611/09_banheiro-10.jpg"
+ ],
+ "altText": [
+  "Fundos da casa triplex com piscina comprida, deck de madeira e gramado no Rio Mar, Barra da Tijuca",
+  "Jardim com gramado, palmeira e piscina ao lado da casa no Rio Mar, Barra da Tijuca",
+  "Área gourmet com mesa de madeira e portas de vidro abertas para o jardim no Rio Mar, Barra da Tijuca",
+  "Sala de estar com sofá de couro escuro, almofadas amarelas e painel de TV no Rio Mar, Barra da Tijuca",
+  "Canto da sala com duas poltronas de madeira e dois quadros na parede no Rio Mar, Barra da Tijuca",
+  "Cozinha com armários escuros, ilha com cooktop e bancada de madeira no Rio Mar, Barra da Tijuca",
+  "Suíte com cama de casal, cabeceira preta e armário espelhado no Rio Mar, Barra da Tijuca",
+  "Banheiro com banheira de imersão e dois chuveiros de teto no Rio Mar, Barra da Tijuca",
+  "Banheiro com bancada branca, espelho grande e revestimento cinza no Rio Mar, Barra da Tijuca"
+ ],
+ "familia": "A",
+ "estilo_abertura": "D",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/casa-contemporanea-no-rio-mar-mu9611/",
+ "c2s_ok_em": "2026-12-02",
+ "checagens": {
+  "c2s": "ATIVO em 02/12 21h. R$ 5.290.000 (reconferir no dia 04/12)",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, coletor sem contradicoes (02/12 21h16)",
+  "capa_site": "vista a olho em 02/12, sem selo de vendido",
+  "repeticao": "checa_repeticao 14 dias: LIVRE",
+  "auditoria": "9 fotos escolhidas das 10 entregues em 02/12, todas 4:5 (1122x1402 reduzidas para 1080x1350 sem corte), ceu ensolarado, sem faixa desfocada, casa mobiliada. Fora: sala-05 (arvore de Natal ao fundo). Na sala-07 a arvore citada pela Vic nao aparece; na sala-04 ha um enfeite vermelho pequeno no sofa. Porta-retratos da suite-08 estao borrados. Aviso da Vic (coluna K): plugin completou teto/piso nas horizontais (sobra teto em sala-04, sala-07 e suite-08). Sem foto: escritorio, rooftop, hidromassagem (constam na ficha; fora do texto). Diferenca de pixel contra a foto do site (audita_vic) NAO medida: segundo a Vic a galeria do site e IA."
+ }
+}

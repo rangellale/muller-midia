@@ -1,0 +1,38 @@
+[
+ {
+  "slot": "2026-12-01T07:30:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU7781",
+  "midia": "terca_2026-12-01/stories/0730_MU7781_bomdia.mp4",
+  "musica": "mixkit_135",
+  "checagens": "C2S 30/11 ~23h50 e 01/12 (c2s_check) ATIVO R$ 4.800.000 (= site/ficha); Bom dia layout d (Bom dia 30/11 foi b, Boa noite 30/11 c, Boa noite 01/12 a), estrutura afirmacao; encadeado: responde Boa noite 30/11 MU9639 ('por onde comecar?') com a varanda da suite master (descricao do site); 7 fotos Vic 9:16 ensolaradas (fachada, terraco, gourmet, cozinha, suite, quarto, banheiro), sala-03 DESCARTADA (55% teto vazio, audita SEM PAR por corte) = 7 em vez de 8; audita_vic: todas editadas (dif 9,6 a 23,1; edicao modesta, ceu/luz ok); lampadas soltas existem no original; sem endereco/m2 contraditorio; acentos e ultimo quadro conferidos; selo MU e @ ok; pico -2,3 dBFS; casa de feed ainda livre (checa_repeticao 14 dias LIVRE)"
+ },
+ {
+  "slot": "2026-12-01T07:45:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU7781",
+  "midia": "terca_2026-12-01/stories/0745_MU7781_passeio.mp4",
+  "musica": "mixkit_470",
+  "checagens": "C2S 30/11 ~23h50 e 01/12 (c2s_check) ATIVO R$ 4.800.000; passeio tela cheia 14 s, 6 fotos 9:16 Vic (fachada, gourmet, cozinha, suite, terraco, quarto), fecho com preco, 4 suites, 450 m2 e WhatsApp 21 99361-7508; mesma casa do Bom dia; selo MU fixo, @; ultimo quadro conferido; pico -3,4 dBFS"
+ },
+ {
+  "slot": "2026-12-01T08:00:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU9879+MU7984",
+  "midia": "terca_2026-12-01/stories/0800_MU9879_MU7984_comparativo.mp4",
+  "musica": "mixkit_839",
+  "checagens": "C2S 30/11 ~23h50 e 01/12 (c2s_check) ATIVO R$ 3.800.000 (MU9879) e 3.600.000 (MU7984), iguais ao site/ficha; Art Life, diferenca R$ 200 mil; duelo com 2 fotos por casa (piscina/fachada + sala), todas ensolaradas e editadas pela Vic (audita: dif 19 a 24); troca na metade; pergunta final 'Qual tem a sua cara?' sem WhatsApp; selo MU por casa; sub 'Mesmo condominio, valor quase igual'; ultimo quadro conferido; pico -1,8 dBFS; MU9879 sala tem TV desligada e vaso com flores (decoracao original), sem objeto pessoal; ficha MU9879 gerada por coletor em trabalho/MU9879"
+ },
+ {
+  "slot": "2026-12-01T08:30:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU9700",
+  "midia": "terca_2026-12-01/stories/0830_MU9700_valor.mp4",
+  "musica": "mixkit_1147",
+  "checagens": "C2S 30/11 ~23h50 e 01/12 (c2s_check) ATIVO R$ 6.500.000 (= site/ficha); layout d (10.2b), titulo BARRA; SEM texto de negociacao: pedido de 13/11 da Talita nao esta em fila/processados.json (so aparece como post de feed 14/11 'MU9700 capa A'), entao so diferenciais da ficha (piscina, area gourmet e dois terracos da descricao; 7 suites, 862 m2) e preco; sem permuta; 6 fotos Vic 9:16 fim de tarde (fachada, piscina, sala, cozinha, quarto, terraco), todas editadas (dif 8,8 a 33), conferidas lado a lado com o site: teto continua teto, sem luminaria nova, moveis iguais (casa vazia); fachada e terraco com ceu de por do sol (so ceu aberto); sem endereco; acentos e ultimo quadro conferidos; selo MU e @; pico -2,1 dBFS e -15,9 LUFS (abaixo do alvo -12/-14 para respeitar o pico); musica trocada de #113 para #1147 porque o Story 12h15 MU50954 usa #113"
+ }
+]

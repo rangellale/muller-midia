@@ -1,0 +1,47 @@
+{
+ "slot": "2026-12-04T08:00:00-03:00",
+ "codigo": "MU7321",
+ "preco": 7500000,
+ "condominio": "Del Lago",
+ "bairro": "Barra da Tijuca",
+ "texto": "Casa à venda no Del Lago, Barra da Tijuca\n\nA adega mora ao lado da mesa de jantar. Quem recebe em casa sabe: a segunda garrafa nunca deveria ficar longe.\n\nCasa triplex no condomínio Del Lago, na Barra da Tijuca, com 4 suítes, 4 vagas e 700 m² de área útil em terreno de 750 m². É casa de quem gosta de receber: a piscina e a área gourmet dão conta do almoço que vira jantar sem ninguém olhar o relógio.\n\n✨ Destaques:\n✔️ 4 suítes\n✔️ Piscina\n✔️ Área gourmet\n✔️ Adega\n✔️ Terreno de 750 m²\n✔️ 4 vagas na garagem\n\n💰 R$ 7.500.000\n📍 Del Lago, Barra da Tijuca\n🔑 Cód. MU7321\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #dellago #barradatijuca #casaavenda #casatriplex",
+ "midias": [
+  "sexta_2026-12-04/MU7321/01_lazer-i6.jpg",
+  "sexta_2026-12-04/MU7321/02_piscina-raia-i4.jpg",
+  "sexta_2026-12-04/MU7321/03_lazer-i5.jpg",
+  "sexta_2026-12-04/MU7321/04_fachada-1874.jpg",
+  "sexta_2026-12-04/MU7321/05_gourmet-i15.jpg",
+  "sexta_2026-12-04/MU7321/06_sala-d3.jpg",
+  "sexta_2026-12-04/MU7321/07_sala-d2.jpg",
+  "sexta_2026-12-04/MU7321/08_jantar-e19.jpg",
+  "sexta_2026-12-04/MU7321/09_sala-tv-f17.jpg",
+  "sexta_2026-12-04/MU7321/10_cozinha-h15.jpg",
+  "sexta_2026-12-04/MU7321/11_mezanino-j13.jpg",
+  "sexta_2026-12-04/MU7321/12_suite-j2.jpg"
+ ],
+ "altText": [
+  "Lounge externo com sofás sob vela de sombreamento azul e piscina ao fundo no Del Lago, Barra da Tijuca",
+  "Piscina em formato de raia ao lado de muro de pedra e jardim tropical no Del Lago, Barra da Tijuca",
+  "Área de lazer com sofás, pufes azuis e a casa ao fundo no Del Lago, Barra da Tijuca",
+  "Fachada da casa triplex com palmeira e portão escuro no Del Lago, Barra da Tijuca",
+  "Área gourmet com mesa longa, bancos e forro de madeira no Del Lago, Barra da Tijuca",
+  "Sala de estar com pé-direito alto, escada e adega sob a escada no Del Lago, Barra da Tijuca",
+  "Sala de estar com sofá branco e quadro azul na parede no Del Lago, Barra da Tijuca",
+  "Sala de jantar com mesa branca, lustre de cristal e adega ao lado no Del Lago, Barra da Tijuca",
+  "Sala de TV com sofá amplo e painel de madeira no Del Lago, Barra da Tijuca",
+  "Cozinha com ilha em granito preto, banquetas e coifa de inox no Del Lago, Barra da Tijuca",
+  "Mezanino com forro de madeira, aparador iluminado e escada no Del Lago, Barra da Tijuca",
+  "Suíte com cama de casal, painel ripado de madeira e saída para a varanda no Del Lago, Barra da Tijuca"
+ ],
+ "familia": "A",
+ "estilo_abertura": "C",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/casa-triplex-com-vista-para-a-lagoa-no-del-lago/",
+ "c2s_ok_em": "2026-12-02",
+ "checagens": {
+  "c2s": "ATIVO em 02/12. R$ 7.500.000 (reconferir no dia 04/12)",
+  "site": "checar_disponivel ok em 02/12. O coletor completo deu 403 na 1a tentativa e 'codigo nao encontrado' na 2a (bloqueio momentaneo); a pagina foi lida depois com coletor.baixar + extrai_ficha: preco R$ 7.500.000 igual ao C2S, 4 suites, 4 vagas, 700 m2 uteis, terreno 750 m2, status ok. Contradicoes (checa_contradicoes) NAO rodadas nesta leitura; a ficha de 06/11 em trabalho/MU7321 tem os mesmos dados e contradicoes vazias.",
+  "capa_site": "vista a olho em 02/12, sem selo de vendido",
+  "auditoria": "12 fotos escolhidas das 14 novas de 02/12, todas 4:5 (1122x1402), ceu ensolarado, sem faixa desfocada. Fora: quarto-k5 (objetos soltos na bancada), suite-j3 (pendente em primeiro plano cobrindo o quarto; repete suite). Adega aparece na jantar-e19 e na sala-d3. Sem foto: academia, sotao, hidromassagem e closet (constam na ficha; fora do texto). 'Vista para a lagoa' esta so no titulo do site e nao tem foto: fora do texto. Capa = lounge com piscina (a casa aparece na 3a foto); a fachada entregue e de rua, com muito calcamento, ficou em 4o. Diferenca de pixel contra a foto do site (audita_vic) NAO medida."
+ }
+}

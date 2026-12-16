@@ -1,0 +1,63 @@
+[
+ {
+  "slot": "2026-12-02T10:15:00-03:00",
+  "hora": "10h15",
+  "rede": "instagram",
+  "tipo": "story educativo (story_edu2 + marca_story --sem-logo)",
+  "arquivo": "quarta_2026-12-02/stories/1015_edu.mp4",
+  "codigo": "-",
+  "tema": "Chegou uma proposta abaixo do pedido. E agora?",
+  "publico": "vender",
+  "textos": {
+   "kicker": "Para quem vai vender",
+   "titulo": "Chegou uma proposta abaixo do pedido. E agora?",
+   "itens": [
+    {
+     "n": "1",
+     "titulo": "Proposta é começo de conversa",
+     "texto": "Quem faz proposta já escolheu a sua casa entre várias. Vale ouvir até o fim antes de dizer não."
+    },
+    {
+     "n": "2",
+     "titulo": "Olhe o conjunto, não só o valor",
+     "texto": "Prazo, forma de pagamento e o que fica na casa entram na conta junto com o número."
+    },
+    {
+     "n": "3",
+     "titulo": "Responda com contraproposta",
+     "texto": "O silêncio esfria o comprador. Uma resposta clara mantém a negociação viva, e a gente conduz essa conversa por você."
+    }
+   ],
+   "cta": "Quer vender com quem negocia por você?|WhatsApp 21 99361-7508"
+  },
+  "musica": "mixkit_160",
+  "estilo": "painel",
+  "duracao_s": 16,
+  "fundos": "MU9611 trabalho/MU9611/aprovadas v01,v03,v04,v02,v05 (9:16 Vic, fim de tarde); C2S ativo na lista de 01/12 23h44; checa_repeticao 14 dias LIVRE; sem post em 01, 02 e 03/12 nos manifestos",
+  "fonte": "orientacao pratica, sem dado de mercado, sem fala atribuida ao Muller, sem valores de negociacao",
+  "web": "nada a conferir"
+ },
+ {
+  "slot": "2026-12-02T21:15:00-03:00",
+  "hora": "21h15",
+  "rede": "instagram",
+  "tipo": "story aviso do feed modelo B (aviso_feed_B + aviso_video + marca_story com logo)",
+  "arquivo": "quarta_2026-12-02/stories/2115_aviso_feed_MU9263.mp4",
+  "codigo": "MU9263",
+  "textos": {
+   "faixa": "MULLER · EDIÇÃO DE HOJE · 02.12",
+   "l1": "Novo",
+   "l2": "no feed.",
+   "local": "Parque das Palmeiras, Recreio dos Bandeirantes",
+   "info": "4 suítes · piscina privativa · R$ 3.900.000",
+   "cta": "Veja o post no nosso feed",
+   "selo": "MU9263"
+  },
+  "musica": "mixkit_452",
+  "estilo": "modelo B, imagem parada com fade, 8 s",
+  "duracao_s": 8,
+  "foto": "quarta_2026-12-02/MU9263/01_fundos-9700.jpg (4:5, recorte central 9:16 do gerador, sem esticar; laterais cortadas)",
+  "checagens": "C2S lista de 01/12 23h44: active R$ 3.900.000 (reconferir em 02/12); dados do manifest_MU9263.json; sem endereco",
+  "post_avisado": "feed 21h00"
+ }
+]

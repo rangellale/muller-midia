@@ -1,0 +1,35 @@
+{
+  "slot": "2026-12-03T19:00:00-03:00",
+  "codigo": "MU7765",
+  "preco": 2700000,
+  "condominio": "Rio Mar",
+  "bairro": "Barra da Tijuca",
+  "tipo_post": "feed carrossel 4:5, capa familia A (foto limpa)",
+  "estilo_abertura": "D",
+  "texto": "Casa à venda no Rio Mar, Barra da Tijuca\n\nPara quem procura terreno e metragem na Barra e faz questão de escolher o próprio acabamento. A casa entra com 480 m², a decoração fica por sua conta.\n\nCasa duplex no Rio Mar, na Barra da Tijuca, com 2 suítes, 4 vagas e 480 m² de área útil em terreno de 490 m². Um bom ponto de partida para quem pensa em reformar ou ampliar, com piscina e jardim já no lugar.\n\n✨ Destaques:\n✔️ Piscina\n✔️ Jardim com piso de pedra\n✔️ Sala de estar e jantar integradas, com forro de madeira\n✔️ Janelas amplas na sala\n✔️ Cozinha com bancada em granito\n✔️ Suítes com forro e piso de madeira\n\n💰 R$ 2.700.000\n📍 Rio Mar, Barra da Tijuca\n🔑 Cód. MU7765\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #riomar #barradatijuca #casaavenda #casaemcondominio",
+  "midias": [
+    "quinta_2026-12-03/MU7765/01_externa-7823.jpg",
+    "quinta_2026-12-03/MU7765/02_sala-7816.jpg",
+    "quinta_2026-12-03/MU7765/03_sala-jantar-7812.jpg",
+    "quinta_2026-12-03/MU7765/04_jantar-7800.jpg",
+    "quinta_2026-12-03/MU7765/05_sala-estar-7796.jpg",
+    "quinta_2026-12-03/MU7765/06_cozinha-7807.jpg",
+    "quinta_2026-12-03/MU7765/07_suite-7780.jpg",
+    "quinta_2026-12-03/MU7765/08_suite-7782.jpg"
+  ],
+  "altText": [
+    "Área externa com piso de pedra, piscina e a casa duplex de telhado cerâmico ao fundo, Rio Mar, Barra da Tijuca.",
+    "Sala de estar com forro de madeira, sofás claros e janelas amplas para o jardim, casa no Rio Mar, Barra da Tijuca.",
+    "Sala de estar e sala de jantar integradas, com varanda envidraçada ao fundo, casa no Rio Mar, Barra da Tijuca.",
+    "Sala de jantar com mesa longa de madeira, lustre e forro de madeira, casa no Rio Mar, Barra da Tijuca.",
+    "Ambiente de estar e jantar com forro de madeira e lustre, casa no Rio Mar, Barra da Tijuca.",
+    "Cozinha com bancada em granito, armários e janelas basculantes, casa no Rio Mar, Barra da Tijuca.",
+    "Suíte com forro e piso de madeira e armário espelhado, casa no Rio Mar, Barra da Tijuca.",
+    "Suíte com forro de madeira, duas janelas com cortinas e piso de madeira, casa no Rio Mar, Barra da Tijuca."
+  ],
+  "checagens": {
+    "c2s": "ATIVO em 01/12, R$ 2.700.000 (src/c2s_check.py). Reconferir no dia do post.",
+    "site": "Página ao vivo 200, sem selo de vendido, R$ 2.700.000,00, igual ao C2S. Ficha: casa duplex, 2 quartos sendo 2 suítes, 4 vagas, 480 m² úteis, terreno 490 m². As fotos mostram mais dormitórios do que a ficha informa.",
+    "auditoria": "12 fotos da Vic vistas em prancha. ATENÇÃO: a única externa (capa) está com céu de fim de tarde e os interiores em luz de dia, luz misturada no post; e a capa é fraca (casa de lado, metade do quadro é piso, cadeiras plásticas). Fora: sala-tv-7792 (TV de tubo, móveis datados), banheiro-7789 (simples), quarto-7761 (pelúcias, ar de janela), quarto-7770 (parede descascada junto à cortina). Ficou no mínimo de 8 fotos."
+  }
+}

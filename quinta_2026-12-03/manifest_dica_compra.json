@@ -1,0 +1,49 @@
+{
+ "slot": "2026-12-03T18:00:00-03:00",
+ "rede": "instagram",
+ "tipo": "dica",
+ "publico": "compra",
+ "familia": "E",
+ "formato": "carrossel_classico_layout_C",
+ "codigo": null,
+ "tema": "Lazer de clube ou condomínio de uma rua só? (compra, carrossel clássico LAYOUT C, 4 dicas)",
+ "texto": "Casa em condomínio no Rio de Janeiro: lazer de clube ou condomínio de uma rua só?\n\nÉ uma das dúvidas que o Muller mais ouve de quem vai comprar casa: o condomínio com lazer de clube ou o de uma rua só? O Muller conta, neste carrossel:\n🏠 Uma rua só: são condomínios pequenos e, segundo ele, o cliente costuma se apaixonar por uma casa específica.\n📍 Sem lazer, com localização: muitos não têm lazer, e o Muller vê atrair quem quer casa bem cuidada, em bom local e por um valor razoável.\n🔁 Pense na venda: na visão dele, alguns condomínios de uma rua só têm pouca liquidez.\n🏊 Quer lazer de clube? É outro tipo de condomínio, e outra conta no mês. Visite os dois tipos antes de decidir.\n\nManda para quem está escolhendo a casa.\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e peça para ver os dois tipos.\n\n#mullerimoveisrj #casaemcondominio #comprarcasa #riodejaneiro #casaavenda",
+ "midias": [
+  "quinta_2026-12-03/dica_compra/01.jpg",
+  "quinta_2026-12-03/dica_compra/02.jpg",
+  "quinta_2026-12-03/dica_compra/03.jpg",
+  "quinta_2026-12-03/dica_compra/04.jpg",
+  "quinta_2026-12-03/dica_compra/05.jpg",
+  "quinta_2026-12-03/dica_compra/06.jpg"
+ ],
+ "altText": [
+  "O Muller, de blazer bege, ao volante de um carro, com o título: lazer de clube ou uma rua só?",
+  "Fundo desfocado de fachada de casa, na dica 1: uma rua só, o cliente se apaixona por uma casa específica",
+  "Fundo desfocado de jardim com casa ao fundo, na dica 2: sem lazer, com localização",
+  "Fundo desfocado de sala ampla e clara, na dica 3: pergunte pela venda",
+  "Fundo desfocado de piscina entre palmeiras, na dica 4: quer lazer de clube?",
+  "O Muller, de camiseta azul-marinho, sentado em um sofá claro, com a chamada: uma rua só ou lazer de clube? A gente mostra os dois"
+ ],
+ "tiktok": {
+  "title": "Lazer de clube ou condomínio de uma rua só?",
+  "texto": "Lazer de clube ou condomínio de uma rua só? Na visão do Muller, em condomínio de uma rua só o cliente costuma se apaixonar por uma casa específica, mas alguns têm pouca liquidez. Visite os dois tipos antes de decidir. Manda para quem está escolhendo a casa.\n\n📲 Chame pelo WhatsApp 21 99361-7508\n\n#mullerimoveisrj #comprarcasa #casaemcondominio",
+  "midias": [
+   "quinta_2026-12-03/dica_compra/01.jpg",
+   "quinta_2026-12-03/dica_compra/02.jpg",
+   "quinta_2026-12-03/dica_compra/03.jpg",
+   "quinta_2026-12-03/dica_compra/04.jpg",
+   "quinta_2026-12-03/dica_compra/05.jpg",
+   "quinta_2026-12-03/dica_compra/06.jpg"
+  ]
+ },
+ "story": {
+  "slot": "2026-12-03T18:15:00-03:00",
+  "midia": "quinta_2026-12-03/stories/1815_dica_compra.mp4",
+  "musica": "mixkit_327",
+  "duracao": "15.6s 1080x1920, quadros 9:16 nativos (copia do gerador com modo Story em scratchpad, zona segura), story_dica_video + marca_story --sem-logo"
+ },
+ "fotos_muller": "capa 3706A7C7 (carro, blazer bege, boca fechada, logo a direita), selo 22-54-58 (ao telefone, sueter bege), fecho 22-53-50 (sofa, camiseta azul-marinho, logo a direita). RISCO: so havia 2 fotos de boca fechada livres dos ultimos 7 dias (usadas no bloco A); estas 3 foram usadas entre 27 e 30/11 (capa 21/11, selo 27/11; selo 28/11; fecho 30/11 montado)",
+ "fundos": "MU7166 (fachada, jardim, sala, piscina; luz de fim de tarde), ATIVO C2S 01/12 (R$ 5.490.000, reconferir 03/12), checa_repeticao 14 dias livre, nenhum condominio/bairro citado",
+ "midias_obs": "6 quadros (capa, 4 dicas, fecho)",
+ "fonte": "docs/conhecimento_muller.md linhas 14-18 (Casablanca: uma rua, sem lazer, pouca liquidez, atrai casa honesta e bem cuidada), 132 (Village Biarritz), 120, 126 (gancho 'condominio com lazer de clube ou de uma rua so?'), 170 (uma ou duas ruas, cliente se apaixona por casa especifica, podem nao ter lazer). Generalizacao a 'alguns condominios' [Inferencia]; nomes de condominio NAO citados"
+}

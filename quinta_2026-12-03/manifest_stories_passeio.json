@@ -1,0 +1,26 @@
+[
+ {
+  "slot": "2026-12-03T09:00:00-03:00",
+  "rede": "instagram",
+  "tipo": "story passeio tela cheia",
+  "arquivo": null,
+  "codigo": "MU8131",
+  "preco": 3500000,
+  "musica": null,
+  "fotos": [],
+  "textos": null,
+  "checagens": "NAO PREPARADO: checa_repeticao 14d saida 3 (pedidos_vic_2026-11-24: Boa noite de 25/11) e ja existe passeio da mesma casa em quarta_2026-12-02/stories/0900_MU8131_passeio.mp4 (slot 02/12 09h). C2S 02/12 ATIVO R$ 3.500.000. Fotos s2 nao baixadas nem auditadas."
+ },
+ {
+  "slot": "2026-12-03T15:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story passeio tela cheia",
+  "arquivo": null,
+  "codigo": "MU7171",
+  "preco": 5500000,
+  "musica": null,
+  "fotos": [],
+  "textos": null,
+  "checagens": "NAO PREPARADO: checa_repeticao 14d saida 3 (plano_2026-11-30: Story comparativo MU9706xMU7171 as 08h de 30/11; nao verificado se foi ao ar). C2S 02/12 ATIVO R$ 5.500.000. Fotos s2 nao baixadas nem auditadas."
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "slot": "2026-12-03T09:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "-",
+  "midia": "quinta_2026-12-03/stories/0915_edu.mp4",
+  "musica": "mixkit_560",
+  "estilo": "base",
+  "tema": "Mesmo condomínio, preços diferentes: o que muda? (estado da casa, obra/projeto/idade, terreno e benfeitorias)",
+  "fundos": "MU7180 fotos 9:16 Vic (REELS 9:16, luz de dia), ATIVO C2S 01/12, checa_repeticao LIVRE 14 dias",
+  "web": "nada a conferir (opiniao do Muller, sem numero, lei ou nome de lugar)",
+  "duracao": "16.0s"
+ },
+ {
+  "slot": "2026-12-03T14:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "-",
+  "midia": "quinta_2026-12-03/stories/1415_edu.mp4",
+  "musica": "mixkit_49",
+  "estilo": "centro",
+  "tema": "Condomínio antigo também se renova (portaria nova, lazer moderno, o que olhar)",
+  "fundos": "MU8618 fotos 9:16 Vic (REELS 9:16, luz de dia), ATIVO C2S 01/12, checa_repeticao LIVRE 14 dias",
+  "web": "nada a conferir (opiniao do Muller, sem nome de condominio ou numero)",
+  "duracao": "16.0s"
+ },
+ {
+  "slot": "2026-12-03T11:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "midia": "quinta_2026-12-03/stories/1115_dica_venda.mp4",
+  "musica": "mixkit_466",
+  "tema": "story da dica venda (custo de manter a casa)"
+ },
+ {
+  "slot": "2026-12-03T18:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "midia": "quinta_2026-12-03/stories/1815_dica_compra.mp4",
+  "musica": "mixkit_327",
+  "tema": "story da dica compra (lazer de clube ou uma rua so)"
+ }
+]

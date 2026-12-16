@@ -1,0 +1,55 @@
+[
+ {
+  "slot": "2026-12-03T20:00:00-03:00",
+  "rede": "instagram",
+  "tipo": "feed",
+  "codigo": "MU9939",
+  "familia": "B",
+  "texto": "Casa a venda no Riviera Del Sol, Recreio dos Bandeirantes\n\nQuatro suítes, quatro vagas e 550 m² de área útil, prontos para morar.\n\nCasa triplex de esquina no condomínio Riviera Del Sol, Recreio dos Bandeirantes, com 4 suítes, 4 vagas, 550 m² de área útil e terreno de 400 m². Venda porteira fechada, com acabamentos em travertino e ambientes integrados.\n\n✨ Destaques:\n✔️ Casa triplex com 4 suítes\n✔️ 550 m² de área útil e terreno de 400 m²\n✔️ Casa de esquina, vendida porteira fechada\n✔️ Piscina e área gourmet privativas\n✔️ 4 vagas na garagem\n\n💰 R$ 5.700.000\n📍 Riviera Del Sol, Recreio dos Bandeirantes\n🔑 Cód. MU9939\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #rivieradelsol #recreiodosbandeirantes #casatriplex #casaavenda",
+  "midias": [
+   "quinta_2026-12-03/MU9939/01_capa_texto.jpg",
+   "quinta_2026-12-03/MU9939/02_04_clean.jpg",
+   "quinta_2026-12-03/MU9939/03_01_fachada.jpg",
+   "quinta_2026-12-03/MU9939/04_05_gourmet.jpg",
+   "quinta_2026-12-03/MU9939/05_06_sala.jpg",
+   "quinta_2026-12-03/MU9939/06_07_jantar.jpg",
+   "quinta_2026-12-03/MU9939/07_08_cozinha.jpg",
+   "quinta_2026-12-03/MU9939/08_09_tv.jpg",
+   "quinta_2026-12-03/MU9939/09_11_closet.jpg",
+   "quinta_2026-12-03/MU9939/10_13_suite.jpg",
+   "quinta_2026-12-03/MU9939/11_14_banheiro.jpg",
+   "quinta_2026-12-03/MU9939/12_20_terraco.jpg"
+  ],
+  "altText": [
+   "Piscina com deck de madeira, parede de pedra com plantas e a casa ao fundo no Riviera Del Sol, Recreio dos Bandeirantes, com texto de bairro, valor e código",
+   "Piscina com deck de madeira, parede de pedra com plantas e a casa ao fundo no Riviera Del Sol, Recreio dos Bandeirantes",
+   "Fachada da casa triplex de esquina com muro de pedra e jardim no Riviera Del Sol, Recreio dos Bandeirantes",
+   "Área gourmet com mesa redonda, cadeiras de palha e bancada na casa do Riviera Del Sol, Recreio dos Bandeirantes",
+   "Sala de estar com sofá branco, painel de madeira e TV na casa do Riviera Del Sol, Recreio dos Bandeirantes",
+   "Sala de jantar com mesa de tampo claro, cadeiras e adega ao fundo na casa do Riviera Del Sol, Recreio dos Bandeirantes",
+   "Cozinha com ilha branca, bancada e portas de vidro na casa do Riviera Del Sol, Recreio dos Bandeirantes",
+   "Sala de TV integrada ao escritório, com poltrona e piso de madeira na casa do Riviera Del Sol, Recreio dos Bandeirantes",
+   "Closet com prateleiras, cabides e sapateiras na casa do Riviera Del Sol, Recreio dos Bandeirantes",
+   "Suíte com poltrona, cortina e piso de madeira na casa do Riviera Del Sol, Recreio dos Bandeirantes",
+   "Banheiro com bancada branca, gabinete de madeira e box de vidro na casa do Riviera Del Sol, Recreio dos Bandeirantes",
+   "Terraço com sofás de palha, banheira e vista para a montanha no Riviera Del Sol, Recreio dos Bandeirantes"
+  ],
+  "tiktok": {
+   "title": "Casa triplex 4 suítes porteira fechada no Riviera Del Sol, Recreio. R$ 5.700.000. MU9939",
+   "texto": "Casa a venda no Riviera Del Sol, Recreio dos Bandeirantes\nCasa triplex de esquina com 4 suítes, 4 vagas, 550 m² de área útil e terreno de 400 m². Porteira fechada.\n\n💰 R$ 5.700.000\n📍 Riviera Del Sol, Recreio dos Bandeirantes\n🔑 Cód. MU9939\n\n📲 Chame pelo WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #rivieradelsol #recreiodosbandeirantes #casaavenda",
+   "midias": [
+    "quinta_2026-12-03/MU9939/01_capa_texto.jpg",
+    "quinta_2026-12-03/MU9939/02_04_clean.jpg",
+    "quinta_2026-12-03/MU9939/03_01_fachada.jpg",
+    "quinta_2026-12-03/MU9939/04_05_gourmet.jpg",
+    "quinta_2026-12-03/MU9939/05_06_sala.jpg",
+    "quinta_2026-12-03/MU9939/06_07_jantar.jpg",
+    "quinta_2026-12-03/MU9939/07_08_cozinha.jpg",
+    "quinta_2026-12-03/MU9939/08_09_tv.jpg",
+    "quinta_2026-12-03/MU9939/09_11_closet.jpg",
+    "quinta_2026-12-03/MU9939/10_13_suite.jpg"
+   ]
+  },
+  "checagens": "C2S ATIVO R$ 5.700.000 (01/12); site 200, preço igual; checa_repeticao LIVRE. audita_vic: 14 de 15 editadas visíveis (dif 18 a 39), conferidas a olho; entrada-03 SEM PAR (14 inliers; 1 foto do site veio como HTML por rate limit): FICOU FORA, não verificada. Capa B = piscina-04 (2a = limpa). Fachada-01 entrou (rua à frente, sem carro). Fora: banheiro-12/16, escritorio-10, entrada-03. Casa Triplex 4 suítes. 12 mídias = capa + 11 distintas. Fim de tarde. 'lote de esquina' do site virou 'casa de esquina'; endereço não copiado."
+ }
+]

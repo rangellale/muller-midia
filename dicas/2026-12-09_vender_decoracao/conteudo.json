@@ -1,0 +1,41 @@
+{
+ "titulo_capa": [
+  "GASTOU NA DECORAÇÃO?",
+  "O MERCADO OLHA A CASA."
+ ],
+ "dicas": [
+  {
+   "titulo": "Decoração é gosto, preço é mercado",
+   "texto": "Quem decora a casa quer recuperar o investimento no preço. Na visão do Muller, o mercado responde a outro valor."
+  },
+  {
+   "titulo": "Compare com casas à venda hoje",
+   "texto": "O comprador compara a sua casa com outras anunciadas no mesmo condomínio. Esse é o parâmetro, não o quanto você gastou."
+  },
+  {
+   "titulo": "Mostre o que o comprador leva",
+   "texto": "Acabamento, marcenaria planejada e ambientes bem aproveitados entram na conta dele. O que sai com a mudança, não."
+  },
+  {
+   "titulo": "Foto boa vende a visita",
+   "texto": "Antes de conhecer a casa, o comprador conhece o anúncio. Luz natural e ambientes arrumados fazem a primeira impressão."
+  },
+  {
+   "titulo": "Converse antes de anunciar",
+   "texto": "Uma avaliação feita com casas parecidas evita casa parada por preço fora do mercado."
+  }
+ ],
+ "titulo_fecho": "Vai vender a sua casa? A gente avalia com você.",
+ "_comando": "DICA_STORY=1 python3 src/carrossel_dicas_vender.py conteudo.json saida/ --capa-estilo degrade --fotos <fotos> --selo <selo> --selo-box <selo_box>",
+ "fotos": [
+  "/home/user/muller-midia/dicas/2026-12-09_vender_decoracao/capa_story.jpg",
+  "/home/user/Automa-o-Muller/trabalho/_d0912/MU6560/MU6560_gourmet-02-site_insta.jpg",
+  "/home/user/Automa-o-Muller/trabalho/_d0912/MU6560/MU6560_varanda-03-site_insta.jpg",
+  "/home/user/Automa-o-Muller/trabalho/_d0912/MU6560/MU6560_sala-04-site_insta.jpg",
+  "/home/user/Automa-o-Muller/trabalho/_d0912/MU6560/MU6560_suite-08-site_insta.jpg",
+  "/home/user/Automa-o-Muller/trabalho/_d0912/MU6560/MU6560_04-sala_reels.jpg",
+  "/home/user/Automa-o-Muller/trabalho/_d0912/MU6560/MU6560_01-fachada-piscina_reels.jpg"
+ ],
+ "selo": "/home/user/Automa-o-Muller/config/referencias/muller/take_port_4475_limpo.png",
+ "selo_box": "180,545,760,1125"
+}

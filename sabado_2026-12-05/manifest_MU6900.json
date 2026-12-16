@@ -1,0 +1,48 @@
+{
+ "slot": "2026-12-05T09:00:00-03:00",
+ "codigo": "MU6900",
+ "preco": 7500000,
+ "condominio": "Village Marapendi",
+ "bairro": "",
+ "texto": "Casa à venda no Village Marapendi\n\nO dia começa na raia da piscina, passa pela jacuzzi e termina na área gourmet, com lugar para todo mundo. No meio do caminho, salas para todo tipo de conversa.\n\nCasa triplex no condomínio Village Marapendi, com 6 suítes e 4 vagas em garagem coberta. Na nossa leitura, é casa para quem recebe muito: a sala multiambientes separa o jantar do estar, e o lazer acontece do lado de fora, em volta da piscina.\n\n✨ Destaques:\n✔️ 6 suítes\n✔️ Piscina com raia\n✔️ Jacuzzi\n✔️ Área gourmet\n✔️ Sala multiambientes\n✔️ 4 vagas em garagem coberta\n\n💰 R$ 7.500.000\n📍 Village Marapendi\n🔑 Cód. MU6900\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #villagemarapendi #casaavenda #casatriplex #casacompiscina",
+ "midias": [
+  "sabado_2026-12-05/MU6900/00_capa.jpg",
+  "sabado_2026-12-05/MU6900/01_piscina-01.jpg",
+  "sabado_2026-12-05/MU6900/02_gourmet-03.jpg",
+  "sabado_2026-12-05/MU6900/03_sala-04.jpg",
+  "sabado_2026-12-05/MU6900/04_sala-05.jpg",
+  "sabado_2026-12-05/MU6900/05_sala-06.jpg",
+  "sabado_2026-12-05/MU6900/06_jantar-08.jpg",
+  "sabado_2026-12-05/MU6900/07_sala-09.jpg",
+  "sabado_2026-12-05/MU6900/08_cozinha-10.jpg",
+  "sabado_2026-12-05/MU6900/09_suite-13.jpg",
+  "sabado_2026-12-05/MU6900/10_quarto-14.jpg",
+  "sabado_2026-12-05/MU6900/11_banheiro-16.jpg"
+ ],
+ "altText": [
+  "Capa com a piscina e a casa triplex no Village Marapendi, com texto de condomínio, valor, suítes e código do imóvel",
+  "Piscina com raia e jacuzzi, com a casa triplex e a área gourmet ao fundo no Village Marapendi",
+  "Área gourmet coberta com bancada comprida, banquetas e forno a lenha no Village Marapendi",
+  "Sala multiambientes com estar, jantar e lustres no Village Marapendi",
+  "Sala de jantar com mesa de vidro, cadeiras brancas e estante iluminada no Village Marapendi",
+  "Sala de estar com sofás claros, tapete e lustres redondos no Village Marapendi",
+  "Sala de jantar com dois lustres de cristal e estante branca no Village Marapendi",
+  "Sala com pé-direito duplo, poltronas vermelhas e lustre de esferas no Village Marapendi",
+  "Cozinha com ilha central, cooktop, coifa e armários brancos no Village Marapendi",
+  "Suíte ampla com cama de casal, piso de madeira e porta de vidro para a varanda no Village Marapendi",
+  "Quarto com cama de casal, cortinas rosadas e piso de madeira no Village Marapendi",
+  "Banheiro com revestimento de mármore, bancada branca e espelho iluminado no Village Marapendi"
+ ],
+ "familia": "B",
+ "estilo_abertura": "A",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/belissima-mansao-triplex-a-venda-na-barra-da-tijuca/",
+ "c2s_ok_em": "2026-12-02",
+ "checagens": {
+  "c2s": "ATIVO em 02/12 21h. R$ 7.500.000 (reconferir no dia 05/12)",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, coletor sem contradicoes (02/12 21h16). ATENCAO: a descricao da pagina diz 'no Recreio dos Bandeirantes', 'aproximadamente 900 m2' e 'terreno de 1.100 m2'; a ficha resumida diz Barra da Tijuca, 1.100 m2 de area util e 1.000 m2 de terreno. Bairro e metragens ficaram FORA da legenda, da capa e do alt text (so condominio, regra 6.3)",
+  "capa_site": "vista a olho em 02/12, sem selo de vendido (mostra bicicletas na garagem; nao usada)",
+  "repeticao": "checa_repeticao 14 dias: LIVRE",
+  "auditoria": "11 fotos escolhidas das 16 entregues em 02/12 + capa escrita (arte_texto.py, molde capa_instagram, sobre a piscina-01, linha 1 = condominio) como 1a midia e a mesma foto limpa como 2a. Todas 4:5 (1122x1402 reduzidas para 1080x1350 sem corte), fim de tarde suave, sem faixa desfocada. Capa SEM bicicletas (conferida ampliada); ao fundo, pequenos, aparecem casinha e brinquedos de crianca junto a casa. Fora: piscina-02 (brinquedos e casinha de crianca bem visiveis), home-theater-12 (TV coberta por pano, geladeira com marca e muito piso completado pelo plugin), sala-07 (comodo com brinquedos na borda esquerda), sala-11 (quase so piso completado pelo plugin), banheiro-15 (repete banheiro). Porta-retratos da sala-09 estao borrados. Aviso da Vic (coluna K): plugin completou teto/piso nas horizontais. Sem foto no post: adega, academia, home theater, sauna, cascata e prainha (constam na ficha; fora do texto). Diferenca de pixel contra a foto do site NAO medida: segundo a Vic a galeria do site e IA."
+ }
+}

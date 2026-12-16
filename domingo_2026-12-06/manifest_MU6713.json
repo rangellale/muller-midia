@@ -1,0 +1,51 @@
+{
+ "slot": "2026-12-06T13:00:00-03:00",
+ "codigo": "MU6713",
+ "preco": 12000000,
+ "condominio": "Santa Monica Jardins",
+ "bairro": "Barra da Tijuca",
+ "texto": "Casa à venda no Santa Monica Jardins, Barra da Tijuca\n\nVocê mede uma casa pelo número de suítes ou pela altura do teto? Aqui dá para medir pelos dois.\n\nCasa duplex no condomínio Santa Monica Jardins, na Barra da Tijuca, com 5 suítes, 4 vagas e 700 m² de área útil em terreno de 800 m². A sala multiambientes tem pé-direito duplo, e a área gourmet com churrasqueira fica de frente para a piscina com deck molhado. Na nossa leitura, é casa para quem recebe muito e quer cada ambiente com folga.\n\n✨ Destaques:\n✔️ 5 suítes\n✔️ Piscina com deck molhado\n✔️ Área gourmet com churrasqueira\n✔️ Sala multiambientes com pé-direito duplo\n✔️ Jardim com paisagismo\n✔️ Terreno de 800 m²\n✔️ 4 vagas na garagem\n\n💰 R$ 12.000.000\n📍 Santa Monica Jardins, Barra da Tijuca\n🔑 Cód. MU6713\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar uma visita reservada.\n\n#mullerimoveisrj #santamonicajardins #barradatijuca #casaavenda #casaduplex",
+ "midias": [
+  "domingo_2026-12-06/MU6713/00_capa.jpg",
+  "domingo_2026-12-06/MU6713/01_piscina-01.jpg",
+  "domingo_2026-12-06/MU6713/02_deck-02.jpg",
+  "domingo_2026-12-06/MU6713/03_sala-04.jpg",
+  "domingo_2026-12-06/MU6713/04_jantar-05.jpg",
+  "domingo_2026-12-06/MU6713/05_jantar-06.jpg",
+  "domingo_2026-12-06/MU6713/06_gourmet-07.jpg",
+  "domingo_2026-12-06/MU6713/07_gourmet-09.jpg",
+  "domingo_2026-12-06/MU6713/08_gourmet-10.jpg",
+  "domingo_2026-12-06/MU6713/09_varanda-11.jpg",
+  "domingo_2026-12-06/MU6713/10_suite-12.jpg",
+  "domingo_2026-12-06/MU6713/11_suite-13.jpg",
+  "domingo_2026-12-06/MU6713/12_banheiro-14.jpg"
+ ],
+ "altText": [
+  "Capa com a piscina, o deck de madeira e a fachada dos fundos da casa duplex no Santa Monica Jardins, Barra da Tijuca, com texto de bairro, valor, suítes e código do imóvel",
+  "Piscina com deck molhado, deck de madeira e a fachada dos fundos da casa duplex no Santa Monica Jardins, Barra da Tijuca",
+  "Deck de madeira com espreguiçadeiras, piscina e jardim com palmeiras no Santa Monica Jardins, Barra da Tijuca",
+  "Sala de estar com pé-direito duplo, cortinas altas, sofás cinza e piano ao fundo no Santa Monica Jardins, Barra da Tijuca",
+  "Sala de jantar com mesa para dez lugares, pendentes e escada branca ao lado no Santa Monica Jardins, Barra da Tijuca",
+  "Sala de jantar integrada à sala de estar, com escada e janelas altas ao fundo, no Santa Monica Jardins, Barra da Tijuca",
+  "Área gourmet com churrasqueira, bancada de madeira e quatro banquetas no Santa Monica Jardins, Barra da Tijuca",
+  "Área gourmet com sofá de fibra, mesa de madeira com bancos e TV no Santa Monica Jardins, Barra da Tijuca",
+  "Área gourmet com mesa redonda de madeira, jardim vertical e cobertura com forro de palha no Santa Monica Jardins, Barra da Tijuca",
+  "Varanda coberta com sofás de fibra, pufes coloridos e jardim vertical no Santa Monica Jardins, Barra da Tijuca",
+  "Suíte com cama de casal, poltrona, tapete cinza e cortinas claras no Santa Monica Jardins, Barra da Tijuca",
+  "Suíte com cama de casal, armário vermelho e pendentes no Santa Monica Jardins, Barra da Tijuca",
+  "Banheiro com bancada dupla, banheira e box de vidro no Santa Monica Jardins, Barra da Tijuca"
+ ],
+ "familia": "B",
+ "estilo_abertura": "B",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/duplex-de-alto-padrao-a-venda-na-barra-da-tijuca/",
+ "c2s_ok_em": "2026-12-03",
+ "checagens": {
+  "c2s": "ATIVO em 03/12. R$ 12.000.000 (reconferir no dia 06/12)",
+  "repeticao": "checa_repeticao --dias 14 em 03/12: LIVRE. Historico: so fundo de Story educativo planejado em 13/11 (pendente_metricool_2026-11-14) e pedido a Vic; sem post proprio no feed em processados.json nem em docs/publicados.md",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, bairro Barra da Tijuca no titulo e na localizacao, sem contradicoes (coletor em 03/12; uma tentativa com 403 momentaneo antes). O endereco da ficha (avenida e numero) ficou fora de tudo.",
+  "capa_site": "vista a olho em 03/12 (foto 13 da galeria, a mesma da piscina), sem selo de vendido",
+  "aviso_vic": "14 fotos, ceu ensolarado; capa sugerida piscina-01; sala-04 e salas de pe-direito alto com bastante teto completado pelo plugin",
+  "auditoria": "12 fotos escolhidas das 14 entregues em 03/12 + capa escrita (arte_texto.py, molde capa_instagram, sobre a piscina-01) como 1a midia e a mesma foto limpa como 2a. Todas 4:5 (1122x1402) redimensionadas inteiras para 1080x1350, ceu ensolarado, uma luz so, sem faixa desfocada, sem pessoa nem reflexo de pessoa. audita_vic contra o site: 14 de 14 'editada' (diferenca 10,9 a 30,3; a mais baixa e a varanda-11). Capa e piscina-01 conferidas ampliadas contra a foto 13 do site: ceu e piso completados pelo plugin para caber no 4:5, casa, moveis e piscina iguais. Fora: sala-03 (quase metade do quadro e teto completado pelo plugin, mais piso vazio em primeiro plano; a sala ja aparece na sala-04) e gourmet-08 (repete o gourmet, com muito teto). Ressalvas: sala-04 tem a faixa de cima (teto e alto das cortinas) completada pelo plugin e o vidro alto mostra as palmeiras mais nitidas que na foto do site [Inferencia: efeito da edicao de luz; conferir se quiser]; suite-12 tem uma cadeira preta de escritorio em primeiro plano. Comodidades da ficha sem foto e por isso fora do texto: sauna, home office, jardim de inverno, closet, captacao de agua da chuva, automacao de som."
+ }
+}

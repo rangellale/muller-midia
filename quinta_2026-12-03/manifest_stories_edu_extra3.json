@@ -1,0 +1,36 @@
+[
+ {
+  "slot": "2026-12-03T09:30:00-03:00",
+  "rede": "instagram",
+  "tipo": "story educativo (story_edu2 estilo centro + marca_story --sem-logo)",
+  "status": "montado, NAO agendado",
+  "codigo": "-",
+  "midia": "quinta_2026-12-03/stories/0930_edu_compra.mp4",
+  "conteudo": "quinta_2026-12-03/stories/0930_edu_compra.json",
+  "musica": "mixkit_175",
+  "estilo": "centro",
+  "publico": "comprar",
+  "tema": "O nome do condomínio pode te enganar",
+  "fundos": "MU8195 trabalho/MU8195/story (9:16 Vic, luz de dia): piscina, sala, jantar, suite, fachada-piscina; C2S 02/12 ATIVO (reconferir 03/12); MU8195 tem Story de passeio em 04/12",
+  "fonte": "conhecimento_muller.md linhas 27, 118, 134, 149, 201 (falas do Muller), sem nomes",
+  "web": "nada a conferir (sem nome de condominio, numero ou lei)",
+  "duracao_s": 17.5
+ },
+ {
+  "slot": "2026-12-03T17:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story educativo (story_edu2 estilo base + marca_story --sem-logo)",
+  "status": "montado, NAO agendado",
+  "codigo": "-",
+  "midia": "quinta_2026-12-03/stories/1715_edu_venda.mp4",
+  "conteudo": "quinta_2026-12-03/stories/1715_edu_venda.json",
+  "musica": "mixkit_533",
+  "estilo": "base",
+  "publico": "vender",
+  "tema": "O condomínio vizinho valorizou. E a sua casa?",
+  "fundos": "MU6748 trabalho/MU6748/story (9:16 Vic, fim de tarde): piscina, gourmet, jantar, sala, suite; C2S 02/12 ATIVO (reconferir 03/12); MU6748 tem Story de passeio em 04/12",
+  "fonte": "planilha do Rafa 17Ai... aba Conteudo (engrenagem) linha 15, fato do Muller, Status 'liberado (vendedor)'; conhecimento_muller.md linha 153",
+  "web": "nada a conferir (opiniao do Muller, sem nome de condominio ou numero)",
+  "duracao_s": 17.5
+ }
+]

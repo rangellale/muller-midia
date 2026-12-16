@@ -1,0 +1,41 @@
+{
+  "slot": "2026-12-02T23:00:00-03:00",
+  "codigo": "MU9331",
+  "preco": 3250000,
+  "condominio": "Riviera Del Sol",
+  "bairro": "Recreio dos Bandeirantes",
+  "tipo_post": "feed carrossel 4:5, capa familia A (foto limpa)",
+  "estilo_abertura": "A",
+  "texto": "Casa à venda no Riviera Del Sol, Recreio dos Bandeirantes\n\nMesa comprida na área gourmet, piscina logo ali e a sala aberta para o quintal. O almoço de domingo já sabe onde vai ser.\n\nCasa triplex no Riviera Del Sol, no Recreio dos Bandeirantes, com 5 quartos, sendo 3 suítes, 4 vagas e 290 m² de área útil em terreno de 350 m². A convivência fica toda no térreo e os quartos sobem para os outros dois andares: movimento embaixo, sossego em cima.\n\n✨ Destaques:\n✔️ Piscina privativa\n✔️ Área gourmet\n✔️ Sala ampla em dois ambientes, integrada à área externa\n✔️ Cozinha planejada\n✔️ Suíte master com closet\n\n💰 R$ 3.250.000\n📍 Riviera Del Sol, Recreio dos Bandeirantes\n🔑 Cód. MU9331\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #rivieradelsol #recreiodosbandeirantes #casaavenda #casaemcondominio",
+  "midias": [
+    "quarta_2026-12-02/MU9331/01_fundos-0855.jpg",
+    "quarta_2026-12-02/MU9331/02_gourmet-0857.jpg",
+    "quarta_2026-12-02/MU9331/03_lazer-0859.jpg",
+    "quarta_2026-12-02/MU9331/04_sala-0863.jpg",
+    "quarta_2026-12-02/MU9331/05_sala-0865.jpg",
+    "quarta_2026-12-02/MU9331/06_jantar-0867.jpg",
+    "quarta_2026-12-02/MU9331/07_cozinha-0874.jpg",
+    "quarta_2026-12-02/MU9331/08_cozinha-0872.jpg",
+    "quarta_2026-12-02/MU9331/09_suite-0882.jpg",
+    "quarta_2026-12-02/MU9331/10_suite-0888.jpg",
+    "quarta_2026-12-02/MU9331/11_banheiro-0886.jpg"
+  ],
+  "altText": [
+    "Fundos da casa triplex com piscina privativa, varanda e área gourmet no Riviera Del Sol, Recreio dos Bandeirantes.",
+    "Área gourmet com mesa comprida de madeira, bancada e banquetas azuis, casa no Riviera Del Sol, Recreio dos Bandeirantes.",
+    "Varanda com poltronas, painel de madeira e parede de pedra junto ao jardim, Riviera Del Sol, Recreio dos Bandeirantes.",
+    "Sala de estar com sofá claro, TV e escada com guarda-corpo de vidro, casa no Riviera Del Sol, Recreio dos Bandeirantes.",
+    "Sala ampla em dois ambientes com a sala de jantar ao fundo, casa no Riviera Del Sol, Recreio dos Bandeirantes.",
+    "Vista da sala em direção ao jantar, com painel de madeira e escada, casa no Riviera Del Sol, Recreio dos Bandeirantes.",
+    "Cozinha planejada com bancada escura, armários cinza e painel de madeira, Riviera Del Sol, Recreio dos Bandeirantes.",
+    "Cozinha planejada com península, pendente preto e janela sobre a pia, casa no Riviera Del Sol, Recreio dos Bandeirantes.",
+    "Suíte com painel de madeira, cabeceira estofada e poltrona, casa no Riviera Del Sol, Recreio dos Bandeirantes.",
+    "Suíte master com painel ripado, TV e acesso ao closet e ao banheiro, Riviera Del Sol, Recreio dos Bandeirantes.",
+    "Banheiro da suíte com bancada branca, gavetas em madeira e box duplo, casa no Riviera Del Sol, Recreio dos Bandeirantes."
+  ],
+  "checagens": {
+    "c2s": "ATIVO em 01/12, R$ 3.250.000 (src/c2s_check.py). Reconferir no dia do post.",
+    "site": "Página ao vivo 200, sem selo de vendido, R$ 3.250.000,00, igual ao C2S. Ficha: casa triplex, 5 quartos sendo 3 suítes, 4 vagas, 290 m² úteis, terreno 350 m².",
+    "auditoria": "14 fotos da Vic vistas em prancha, todas em luz de dia. Fora: closet-0884 (roupas), banheiro-0904 (simples, vaso em destaque), quarto-0898 (escritório com brinquedos e portas, fraco). Sauna com mergulho e churrasqueira giratória estão na ficha mas não aparecem nas fotos, por isso fora dos Destaques."
+  }
+}

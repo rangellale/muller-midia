@@ -1,0 +1,47 @@
+{
+ "slot": "2026-12-05T12:00:00-03:00",
+ "codigo": "MU9560",
+ "preco": 4250000,
+ "condominio": "Riviera Del Sol",
+ "bairro": "Recreio dos Bandeirantes",
+ "texto": "Casa à venda no Riviera Del Sol, Recreio dos Bandeirantes\n\nCinco suítes, quatro vagas, uma raia. A conta fecha para a família grande e para quem jurou que este ano volta a nadar.\n\nCasa triplex no Riviera Del Sol, no Recreio dos Bandeirantes, com 5 suítes, 4 vagas e 495 m² em terreno de 450 m². Os ambientes são amplos e o social se abre para a área externa, do jeito que pede quem gosta de almoço comprido à beira da piscina.\n\n✨ Destaques:\n✔️ 5 suítes\n✔️ Piscina com raia e hidro\n✔️ Área gourmet\n✔️ Varandão\n✔️ 4 vagas na garagem\n\n💰 R$ 4.250.000\n📍 Riviera Del Sol, Recreio dos Bandeirantes\n🔑 Cód. MU9560\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #rivieradelsol #recreiodosbandeirantes #casaavenda #casacompiscina",
+ "midias": [
+  "sabado_2026-12-05/MU9560/01_piscina-casa-01.jpg",
+  "sabado_2026-12-05/MU9560/02_piscina-fachada-02.jpg",
+  "sabado_2026-12-05/MU9560/03_piscina-raia-05.jpg",
+  "sabado_2026-12-05/MU9560/04_gourmet-08.jpg",
+  "sabado_2026-12-05/MU9560/05_fachada-03.jpg",
+  "sabado_2026-12-05/MU9560/06_sala-10.jpg",
+  "sabado_2026-12-05/MU9560/07_sala-11.jpg",
+  "sabado_2026-12-05/MU9560/08_jantar-12.jpg",
+  "sabado_2026-12-05/MU9560/09_sala-tv-14.jpg",
+  "sabado_2026-12-05/MU9560/10_cozinha-16.jpg",
+  "sabado_2026-12-05/MU9560/11_suite-22.jpg",
+  "sabado_2026-12-05/MU9560/12_varanda-28.jpg"
+ ],
+ "altText": [
+  "Piscina com a casa triplex e a área gourmet ao fundo no fim de tarde no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Piscina com hidro e os fundos da casa com varandão no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Piscina com raia e deck de madeira ao entardecer no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Área gourmet com bancada e mesas ao lado da piscina no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Fachada da casa com palmeiras e muro de pedra no fim de tarde no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Sala de estar com estante de madeira e parede de pedra no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Sala de estar com sofás claros e sancas iluminadas no teto no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Sala de jantar com mesa de vidro e pendente de madeira no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Sala de TV com sofá e forro de madeira no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Cozinha com mesa de madeira e cadeiras amarelas no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Suíte com cama de casal, TV e cortinas no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Varandão com sofás e guarda-corpo de madeira no Riviera Del Sol, Recreio dos Bandeirantes"
+ ],
+ "familia": "A",
+ "estilo_abertura": "E",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/lar-sofisticado-no-riviera-del-sol-mu9560/",
+ "c2s_ok_em": "2026-12-02",
+ "checagens": {
+  "c2s": "ATIVO em 02/12. R$ 4.250.000 (reconferir no dia 05/12)",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, sem contradicoes na ficha (coletor em 02/12)",
+  "capa_site": "vista a olho em 02/12, sem selo de vendido",
+  "auditoria": "12 fotos escolhidas das 15 novas de 02/12, todas 4:5 (1122x1402), luz de fim de tarde suave (ceu azul com horizonte quente, sem laranja forte), sem faixa desfocada. Fora: gourmet-06 (plaquinha na parede com nome proprio, 'Boteco do ...'), piscina-30 (rua com carros estacionados e lixeira no quadro), fachada-04 (repete a fachada-03, quase so muro e rua). Antigos MU9560_02_insta e MU9560_10_insta ignorados. Aceita com ressalva: cozinha-16 (utensilios sobre a bancada, arrumados). Sem foto: sauna, sala de jogos, closet, pe direito duplo, churrasqueira (so aparecia na gourmet-06 reprovada); ficaram fora do texto. A ficha diz 495 m² de area construida na descricao e 495 m² de area util no quadro: a legenda usa so '495 m²'. Diferenca de pixel contra a foto do site (audita_vic) NAO medida."
+ }
+}
