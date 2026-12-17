@@ -1,0 +1,46 @@
+{
+ "cod": "MU7567",
+ "local": "Malibu · Barra da Tijuca",
+ "partes": [
+  {
+   "foto": "trabalho/MU7567/aprovadas/01_MU7567_fachada-01_story.jpg",
+   "kicker": "Capa",
+   "titulo": "1.000 m²",
+   "sub": "de terreno no Malibu, Barra da Tijuca.",
+   "fy": 0.5
+  },
+  {
+   "foto": "trabalho/MU7567/aprovadas/04_MU7567_sala-de-estar-35_story.jpg",
+   "kicker": "O ambiente",
+   "titulo": "780 m² de casa.",
+   "sub": "Em subsolo e dois pavimentos."
+  },
+  {
+   "foto": "trabalho/MU7567/aprovadas/03_MU7567_area-gourmet-22_story.jpg",
+   "kicker": "O detalhe",
+   "titulo": "Área gourmet.",
+   "sub": "E ainda sauna, academia e piscina."
+  },
+  {
+   "foto": "trabalho/MU7567/aprovadas/05_MU7567_sala-de-jantar-25_story.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 14.800.000",
+   "sub": "Malibu, Barra da Tijuca.",
+   "destaque": "4 suítes · 780 m² · 4 vagas"
+  },
+  {
+   "foto": "trabalho/MU7567/aprovadas/06_MU7567_suite-master-11_story.jpg",
+   "kicker": "A visita",
+   "titulo": "Bora visitar?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508"
+  }
+ ],
+ "musicas": [
+  "mixkit_66",
+  "mixkit_755",
+  "mixkit_1141",
+  "mixkit_1186",
+  "mixkit_1185"
+ ]
+}
