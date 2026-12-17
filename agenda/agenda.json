@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T19:47",
+ "gerado_em": "2026-12-17T20:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -5779,7 +5779,7 @@
    "dateTime": "2026-12-17T20:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9931 MU7082 MU7741 MU8220",
    "local": "Recreio dos Bandeirantes",
    "midias": [
@@ -5788,13 +5788,14 @@
    "n_midias": 9,
    "rede": "instagram",
    "id": 471861757,
-   "uuid": "5839079004041529898"
+   "uuid": "5839079004041529898",
+   "url": "https://www.instagram.com/p/DhEUIBeDLIV/"
   },
   {
    "dateTime": "2026-12-17T20:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9931 MU7082 MU7741 MU8220",
    "local": "Recreio dos Bandeirantes",
    "midias": [
@@ -5803,7 +5804,8 @@
    "n_midias": 9,
    "rede": "tiktok",
    "id": 471861871,
-   "uuid": "5761353140248330359"
+   "uuid": "5761353140248330359",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7720413137668803861"
   },
   {
    "dateTime": "2026-12-17T21:00",
@@ -9495,5 +9497,5 @@
    "uuid": "6647538754914503908"
   }
  ],
- "nota": "Rodada 17/12 19h47: 17/12 16h a 22/12 relidos do Metricool."
+ "nota": "Rodada 17/12 20h47: 17/12 19h a 18/12 relidos do Metricool; 19 a 22/12 da rodada das 19h47."
 }
