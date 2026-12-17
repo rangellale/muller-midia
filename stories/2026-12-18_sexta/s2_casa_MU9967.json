@@ -1,0 +1,56 @@
+{
+ "cod": "MU9967",
+ "local": "Blue Houses · Barra da Tijuca",
+ "partes": [
+  {
+   "foto": "trabalho/MU9967/aprovadas/01_MU9967_piscina-01_story.jpg",
+   "kicker": "Capa",
+   "titulo": "5 suítes",
+   "sub": "e academia envidraçada, no Blue Houses.",
+   "fx": 0.5,
+   "fy": 0.55
+  },
+  {
+   "foto": "trabalho/MU9967/aprovadas/03_MU9967_sala-06_story.jpg",
+   "kicker": "O ambiente",
+   "titulo": "A sala.",
+   "sub": "Parte dos 360 m² de área útil.",
+   "fx": 0.5,
+   "fy": 0.5
+  },
+  {
+   "foto": "trabalho/MU9967/aprovadas/08_MU9967_closet-23_story.jpg",
+   "kicker": "O detalhe",
+   "titulo": "Closet.",
+   "sub": "Daqueles que a gente repara na visita.",
+   "fx": 0.5,
+   "fy": 0.5,
+   "zoom": 1.45
+  },
+  {
+   "foto": "trabalho/MU9967/aprovadas/02_MU9967_fachada-04_story.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 10.500.000",
+   "sub": "Blue Houses, Barra da Tijuca.",
+   "destaque": "5 suítes · 360 m² · 2 vagas",
+   "fx": 0.5,
+   "fy": 0.5
+  },
+  {
+   "foto": "trabalho/MU9967/aprovadas/06_MU9967_suite-19_story.jpg",
+   "kicker": "A visita",
+   "titulo": "Quer conhecer?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508",
+   "fx": 0.5,
+   "fy": 0.5
+  }
+ ],
+ "musicas": [
+  "mixkit_44",
+  "mixkit_1110",
+  "mixkit_419",
+  "mixkit_240",
+  "mixkit_796"
+ ]
+}
