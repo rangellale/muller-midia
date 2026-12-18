@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T13:47",
+ "gerado_em": "2026-12-18T14:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -6356,7 +6356,7 @@
    "dateTime": "2026-12-18T14:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7440",
    "local": "Interlagos de Itaúna, Barra da Tijuca",
    "midias": [
@@ -6377,13 +6377,14 @@
    "n_midias": 13,
    "rede": "instagram",
    "id": 468583421,
-   "uuid": "-2172532828063054674"
+   "uuid": "-2172532828063054674",
+   "url": "https://www.instagram.com/p/DhGQfTelNeJ/"
   },
   {
    "dateTime": "2026-12-18T14:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7440",
    "local": "Interlagos de Itaúna, Barra da Tijuca",
    "midias": [
@@ -6404,7 +6405,8 @@
    "n_midias": 13,
    "rede": "tiktok",
    "id": 469823942,
-   "uuid": "2974183170301644437"
+   "uuid": "2974183170301644437",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7720693265980230920"
   },
   {
    "dateTime": "2026-12-18T14:15",
