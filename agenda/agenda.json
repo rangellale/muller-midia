@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T07:47",
+ "gerado_em": "2026-12-18T08:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -6003,7 +6003,7 @@
    "dateTime": "2026-12-18T08:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9244",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [
@@ -6012,13 +6012,14 @@
    "n_midias": 9,
    "rede": "instagram",
    "id": 472623687,
-   "uuid": "-7257980593370216696"
+   "uuid": "-7257980593370216696",
+   "url": "https://www.instagram.com/p/DhFmzdEFLVU/"
   },
   {
    "dateTime": "2026-12-18T08:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -6027,13 +6028,14 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 473625724,
-   "uuid": "-6531751141187434216"
+   "uuid": "-6531751141187434216",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4054830230517964139"
   },
   {
    "dateTime": "2026-12-18T08:45",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -6042,7 +6044,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 473625801,
-   "uuid": "294435795896782363"
+   "uuid": "294435795896782363",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4054837592787869850"
   },
   {
    "dateTime": "2026-12-18T09:00",
@@ -6369,8 +6372,8 @@
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 469824182,
-   "uuid": "-4159859936719450356",
+   "id": 468640263,
+   "uuid": "-2004016647490679029",
    "thumb": true
   },
   {
