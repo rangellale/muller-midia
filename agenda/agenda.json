@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T20:47",
+ "gerado_em": "2026-12-18T07:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -5787,9 +5787,9 @@
    ],
    "n_midias": 9,
    "rede": "instagram",
+   "url": "https://www.instagram.com/p/DhEUIBeDLIV/",
    "id": 471861757,
-   "uuid": "5839079004041529898",
-   "url": "https://www.instagram.com/p/DhEUIBeDLIV/"
+   "uuid": "5839079004041529898"
   },
   {
    "dateTime": "2026-12-17T20:05",
@@ -5803,30 +5803,15 @@
    ],
    "n_midias": 9,
    "rede": "tiktok",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7720413137668803861",
    "id": 471861871,
-   "uuid": "5761353140248330359",
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7720413137668803861"
-  },
-  {
-   "dateTime": "2026-12-17T21:00",
-   "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-3489261032920814123.mp4"
-   ],
-   "n_midias": 1,
-   "rede": "instagram",
-   "id": 466541658,
-   "uuid": "-7747044882487162883"
+   "uuid": "5761353140248330359"
   },
   {
    "dateTime": "2026-12-17T21:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU50954",
    "local": "Ilha Pura, Barra da Tijuca",
    "midias": [
@@ -5834,14 +5819,31 @@
    ],
    "n_midias": 11,
    "rede": "instagram",
+   "url": "https://www.instagram.com/p/DhEbLRvEdyx/",
    "id": 470937525,
    "uuid": "-370841757837737081"
+  },
+  {
+   "dateTime": "2026-12-17T21:00",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PUBLISHED",
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-3489261032920814123.mp4"
+   ],
+   "n_midias": 1,
+   "rede": "instagram",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4054484447406845180",
+   "id": 466541658,
+   "uuid": "-7747044882487162883"
   },
   {
    "dateTime": "2026-12-17T21:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU50954",
    "local": "Ilha Pura, Barra da Tijuca",
    "midias": [
@@ -5849,6 +5851,7 @@
    ],
    "n_midias": 11,
    "rede": "tiktok",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7720428524305141013",
    "id": 470937662,
    "uuid": "-4028554407932966887"
   },
@@ -5856,7 +5859,7 @@
    "dateTime": "2026-12-17T22:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7116",
    "local": "Joá, Rio de Janeiro",
    "midias": [
@@ -5864,6 +5867,7 @@
    ],
    "n_midias": 13,
    "rede": "instagram",
+   "url": "https://www.instagram.com/p/DhEh9Naj1Kt/",
    "id": 466540283,
    "uuid": "1398083978678716059"
   },
@@ -5871,7 +5875,7 @@
    "dateTime": "2026-12-17T22:00",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -5879,6 +5883,7 @@
    ],
    "n_midias": 1,
    "rede": "instagram",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4054513809032633948",
    "id": 473606985,
    "uuid": "5387745250313061352"
   },
@@ -5886,7 +5891,7 @@
    "dateTime": "2026-12-17T22:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -5894,6 +5899,7 @@
    ],
    "n_midias": 1,
    "rede": "instagram",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4054528332703012127",
    "id": 473607035,
    "uuid": "-5220695168870101843"
   },
@@ -5901,7 +5907,7 @@
    "dateTime": "2026-12-17T23:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "Dica: 5 perguntas antes de anunciar",
    "midias": [
@@ -5909,6 +5915,7 @@
    ],
    "n_midias": 7,
    "rede": "instagram",
+   "url": "https://www.instagram.com/p/DhEooKtDQST/",
    "id": 466647268,
    "uuid": "2745459767792713935"
   },
@@ -5916,7 +5923,7 @@
    "dateTime": "2026-12-17T23:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "Dica: 5 perguntas antes de anunciar",
    "midias": [
@@ -5924,6 +5931,7 @@
    ],
    "n_midias": 7,
    "rede": "tiktok",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7720459276468161812",
    "id": 466647372,
    "uuid": "487163553333069371"
   },
@@ -5931,7 +5939,7 @@
    "dateTime": "2026-12-17T23:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -5939,6 +5947,7 @@
    ],
    "n_midias": 1,
    "rede": "instagram",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4054550890253463159",
    "id": 473607070,
    "uuid": "6950736087109683799"
   },
@@ -5946,7 +5955,7 @@
    "dateTime": "2026-12-18T06:30",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8552",
    "local": "Del Lago, Barra da Tijuca",
    "midias": [
@@ -5954,6 +5963,7 @@
    ],
    "n_midias": 13,
    "rede": "instagram",
+   "url": "https://www.instagram.com/p/DhFcBfblLaf/",
    "id": 471507166,
    "uuid": "8565033995273716952"
   },
@@ -5961,7 +5971,7 @@
    "dateTime": "2026-12-18T06:35",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8552",
    "local": "Del Lago, Barra da Tijuca",
    "midias": [
@@ -5969,6 +5979,7 @@
    ],
    "n_midias": 13,
    "rede": "tiktok",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7720575299095661825",
    "id": 471507540,
    "uuid": "-1542181335897192990"
   },
@@ -5976,7 +5987,7 @@
    "dateTime": "2026-12-18T07:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -5984,6 +5995,7 @@
    ],
    "n_midias": 1,
    "rede": "instagram",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4054799915875136855",
    "id": 473625635,
    "uuid": "5915548456522432874"
   },
@@ -6357,13 +6369,13 @@
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 468640263,
-   "uuid": "-2004016647490679029",
+   "id": 469824182,
+   "uuid": "-4159859936719450356",
    "thumb": true
   },
   {
    "dateTime": "2026-12-18T16:35",
-   "tipo": "POST",
+   "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
    "codigo": "",
@@ -7053,7 +7065,7 @@
   },
   {
    "dateTime": "2026-12-19T16:35",
-   "tipo": "POST",
+   "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
    "codigo": "",
@@ -7102,8 +7114,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": "MU9244",
+   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5424730512813444862.mp4"
    ],
@@ -7223,7 +7235,7 @@
    "draft": false,
    "status": "PENDING",
    "codigo": "MU7250",
-   "local": "",
+   "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14114015991652428111.jpeg"
    ],
@@ -7788,7 +7800,7 @@
   },
   {
    "dateTime": "2026-12-20T16:35",
-   "tipo": "POST",
+   "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
    "codigo": "",
@@ -7836,8 +7848,8 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": "MU8591",
+   "local": "Pedra de Itaúna, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3060334612513874100.mp4"
    ],
@@ -8507,7 +8519,7 @@
   },
   {
    "dateTime": "2026-12-21T16:40",
-   "tipo": "POST",
+   "tipo": "REEL",
    "draft": false,
    "status": "PENDING",
    "codigo": "",
@@ -8540,8 +8552,8 @@
    "tipo": "STORY",
    "draft": true,
    "status": "PENDING",
-   "codigo": "",
-   "local": "",
+   "codigo": "MU50849",
+   "local": "Union Square Home, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-15073218926860902238.mp4"
    ],
@@ -9348,21 +9360,6 @@
   },
   {
    "dateTime": "2026-12-22T21:00",
-   "tipo": "STORY",
-   "draft": true,
-   "status": "PENDING",
-   "codigo": "",
-   "local": "",
-   "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-11418979645637551267.mp4"
-   ],
-   "n_midias": 1,
-   "rede": "instagram",
-   "id": 473175988,
-   "uuid": "6970076008308231926"
-  },
-  {
-   "dateTime": "2026-12-22T21:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
@@ -9375,6 +9372,21 @@
    "rede": "instagram",
    "id": 473436488,
    "uuid": "8196269292398395850"
+  },
+  {
+   "dateTime": "2026-12-22T21:00",
+   "tipo": "STORY",
+   "draft": true,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-11418979645637551267.mp4"
+   ],
+   "n_midias": 1,
+   "rede": "instagram",
+   "id": 473175988,
+   "uuid": "6970076008308231926"
   },
   {
    "dateTime": "2026-12-22T21:00",
@@ -9496,6 +9508,5 @@
    "id": 473162888,
    "uuid": "6647538754914503908"
   }
- ],
- "nota": "Rodada 17/12 20h47: 17/12 19h a 18/12 relidos do Metricool; 19 a 22/12 da rodada das 19h47."
+ ]
 }
