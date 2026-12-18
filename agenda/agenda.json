@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T09:47",
+ "gerado_em": "2026-12-18T10:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -6157,7 +6157,7 @@
    "dateTime": "2026-12-18T10:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9549",
    "local": "Village Biarritz, Recreio dos Bandeirantes",
    "midias": [
@@ -6174,7 +6174,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-13387751712536664864.jpeg"
    ],
    "n_midias": 11,
-   "url": "",
+   "url": "https://www.instagram.com/p/DhF0lmjFEkf/",
    "rede": "instagram",
    "id": 468565665,
    "uuid": "2813073058556755968"
@@ -6199,12 +6199,12 @@
    "dateTime": "2026-12-18T10:30",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9577",
    "local": "",
    "midias": [],
    "n_midias": 0,
-   "url": "",
+   "url": "https://local.google.com/place?id=2330151794559440740&use=posts&lpsid=CAIQACoeChxtc3BfaDpkWEVlX3lIbU96UWl4ZFkxb0FZbzlB",
    "rede": "gmb",
    "id": 469268058,
    "uuid": "4744281959686751475"
