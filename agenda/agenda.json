@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T12:47",
+ "gerado_em": "2026-12-18T13:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -6312,7 +6312,7 @@
    "dateTime": "2026-12-18T13:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9158",
    "local": "Parque das Palmeiras, Recreio dos Bandeirantes",
    "midias": [
@@ -6333,13 +6333,14 @@
    "n_midias": 13,
    "rede": "instagram",
    "id": 468582851,
-   "uuid": "504373703504972891"
+   "uuid": "504373703504972891",
+   "url": "https://www.instagram.com/p/DhGI5jSlKkW/"
   },
   {
    "dateTime": "2026-12-18T13:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": null,
    "midias": [
@@ -6348,7 +6349,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 474665727,
-   "uuid": "-1597557231333980651"
+   "uuid": "-1597557231333980651",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4054981295221424246"
   },
   {
    "dateTime": "2026-12-18T14:00",
@@ -6803,11 +6805,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-3903240077816884873.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-5721465704186166477.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473626122,
+   "id": 474689667,
    "uuid": "977902178937489488"
   },
   {
@@ -6894,11 +6896,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-3866660982911091090.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-12913974480546201280.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473626196,
+   "id": 474689751,
    "uuid": "3551059998221422476"
   },
   {
@@ -6961,11 +6963,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-13880833900956266451.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-3386335661661015001.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473626245,
+   "id": 474689797,
    "uuid": "-3272264909859241814"
   },
   {
@@ -6976,11 +6978,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-3362588019201179978.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-420137818032744576.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473626331,
+   "id": 474689869,
    "uuid": "6864486398752147467"
   },
   {
@@ -7226,11 +7228,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-7448323919950036663.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-13868326392209712531.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473626374,
+   "id": 474689912,
    "uuid": "-2364818766120729106"
   },
   {
@@ -7293,11 +7295,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-11771939566777151364.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-16963520329597855750.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473626445,
+   "id": 474689978,
    "uuid": "-1082510375867038620"
   },
   {
@@ -7404,11 +7406,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-14998922044913488284.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-8909943567729354900.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473626494,
+   "id": 474690047,
    "uuid": "-6645561092414945524"
   },
   {
@@ -7419,11 +7421,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-15932569498291632308.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-12373469099101957332.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473626571,
+   "id": 474690096,
    "uuid": "3245671269590847435"
   },
   {
@@ -7521,11 +7523,11 @@
    "codigo": "MU9244",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-5424730512813444862.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-5674691279843273284.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473538007,
+   "id": 474690162,
    "uuid": "-4359366629095030708"
   },
   {
@@ -7787,11 +7789,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-5293340260086247429.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-12009860381576882347.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473626679,
+   "id": 474690219,
    "uuid": "894258846418749672"
   },
   {
@@ -7898,11 +7900,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-2730778576199165311.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-10438146711640935338.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473626789,
+   "id": 474690356,
    "uuid": "83173556785005141"
   },
   {
@@ -7969,11 +7971,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-7346078086361554450.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-11442664966223271494.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473626837,
+   "id": 474690429,
    "uuid": "2021438725107893467"
   },
   {
@@ -7984,11 +7986,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-2754684324674806150.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-17427649152083559468.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473626881,
+   "id": 474690493,
    "uuid": "4693602999705159240"
   },
   {
@@ -8243,11 +8245,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-9188774406956427626.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-9000025856860284513.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473626920,
+   "id": 474690577,
    "uuid": "492916410267421707"
   },
   {
@@ -8404,11 +8406,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-5706590391172323134.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-10095359095709282519.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473626963,
+   "id": 474690652,
    "uuid": "-7134164696043272451"
   },
   {
@@ -8419,11 +8421,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-12012836112972041431.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-7098661512579761913.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473627016,
+   "id": 474690716,
    "uuid": "-885994259232307406"
   },
   {
@@ -8507,11 +8509,11 @@
    "codigo": "MU8591",
    "local": "Pedra de Itaúna, Barra da Tijuca",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-3060334612513874100.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-7562768900663436708.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473538040,
+   "id": 474690791,
    "uuid": "-7548165564924932561"
   },
   {
@@ -8783,11 +8785,11 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-14353514813472427811.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-678796766259729731.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "id": 473627056,
+   "id": 474690837,
    "uuid": "-1621105822661589371"
   },
   {
