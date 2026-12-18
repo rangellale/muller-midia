@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T14:47",
+ "gerado_em": "2026-12-18T15:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -6427,7 +6427,7 @@
    "dateTime": "2026-12-18T15:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8786",
    "local": "Reserva do Itanhangá, Itanhangá",
    "midias": [
@@ -6445,13 +6445,14 @@
    "n_midias": 10,
    "rede": "instagram",
    "id": 471511108,
-   "uuid": "5424579931844265195"
+   "uuid": "5424579931844265195",
+   "url": "https://www.instagram.com/p/DhGXJZwlItn/"
   },
   {
    "dateTime": "2026-12-18T15:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8786",
    "local": "Reserva do Itanhangá, Itanhangá",
    "midias": [
@@ -6469,13 +6470,14 @@
    "n_midias": 10,
    "rede": "tiktok",
    "id": 471511338,
-   "uuid": "-8264599790263058360"
+   "uuid": "-8264599790263058360",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7720707980060003602"
   },
   {
    "dateTime": "2026-12-18T15:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": null,
    "midias": [
@@ -6484,13 +6486,14 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 474665882,
-   "uuid": "-8091885799887516256"
+   "uuid": "-8091885799887516256",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4055033954649497344"
   },
   {
    "dateTime": "2026-12-18T15:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": null,
    "midias": [
@@ -6499,7 +6502,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 474666104,
-   "uuid": "-2088774800766907610"
+   "uuid": "-2088774800766907610",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4055042211307577577"
   },
   {
    "dateTime": "2026-12-18T16:15",
