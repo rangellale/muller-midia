@@ -1,0 +1,66 @@
+{
+ "cod": "MU9747",
+ "local": "Mandala · Barra da Tijuca",
+ "partes": [
+  {
+   "foto": "trabalho/MU9747/aprovadas/01_MU9747_IMG_4027_story.jpg",
+   "kicker": "Capa",
+   "titulo": "1.800 m²",
+   "sub": "de terreno no Mandala, Barra da Tijuca."
+  },
+  {
+   "foto": "trabalho/MU9747/aprovadas/02_MU9747_IMG_4015_story.jpg",
+   "kicker": "O ambiente",
+   "titulo": "800 m² de casa.",
+   "sub": "Duplex, com 4 suítes."
+  },
+  {
+   "foto": "trabalho/MU9747/aprovadas/03_MU9747_IMG_4031_story.jpg",
+   "kicker": "O detalhe",
+   "titulo": "Gourmet envidraçado.",
+   "sub": "Com churrasqueira. E ainda academia."
+  },
+  {
+   "foto": "trabalho/MU9747/aprovadas/04_MU9747_IMG_4020_story.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 9.500.000",
+   "sub": "Mandala, Barra da Tijuca.",
+   "destaque": "4 suítes · 800 m² · 3 vagas"
+  },
+  {
+   "foto": "trabalho/MU9747/aprovadas/05_MU9747_IMG_4046_story.jpg",
+   "kicker": "A visita",
+   "titulo": "Bora visitar?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508"
+  }
+ ],
+ "cenas": [
+  {
+   "foto": "trabalho/MU9747/aprovadas/01_MU9747_IMG_4027_story.jpg",
+   "parte": 0
+  },
+  {
+   "foto": "trabalho/MU9747/aprovadas/02_MU9747_IMG_4015_story.jpg",
+   "parte": 1
+  },
+  {
+   "foto": "trabalho/MU9747/aprovadas/03_MU9747_IMG_4031_story.jpg",
+   "parte": 2
+  },
+  {
+   "foto": "trabalho/MU9747/aprovadas/04_MU9747_IMG_4020_story.jpg",
+   "parte": 3
+  },
+  {
+   "foto": "trabalho/MU9747/aprovadas/05_MU9747_IMG_4046_story.jpg",
+   "parte": 4
+  },
+  {
+   "foto": "trabalho/MU9747/aprovadas/01_MU9747_IMG_4027_story.jpg",
+   "parte": null,
+   "zoom": 1.08
+  }
+ ],
+ "variante": 3
+}
