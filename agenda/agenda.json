@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T15:47-03:00",
+ "gerado_em": "2026-12-19T16:47-03:00",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -7451,7 +7451,7 @@
    "dateTime": "2026-12-19T16:30",
    "tipo": "REEL",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -7461,20 +7461,22 @@
    "rede": "instagram",
    "id": 471091684,
    "uuid": "-5327470493334486809",
-   "thumb": true
+   "thumb": true,
+   "url": "https://www.instagram.com/reel/DhJFbsaBq1s/"
   },
   {
    "dateTime": "2026-12-19T16:35",
    "tipo": "REEL",
    "rede": "tiktok",
    "codigo": "",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "",
    "midias": [],
    "n_midias": 0,
    "uuid": "-8131586443437260105",
-   "id": 471091800
+   "id": 471091800,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7721100982096006408"
   },
   {
    "dateTime": "2026-12-19T17:15",
