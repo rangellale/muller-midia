@@ -10106,9 +10106,11 @@
    "status": "PENDING",
    "draft": false,
    "local": "Blue Houses, Barra da Tijuca",
-   "midias": [],
-   "n_midias": 0,
-   "id": 474348999,
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/d7d49b17d2315dd4e7d75b44b1580d16f0eb202c/tiktok/2026-12-23/1223_MU8713.mp4"
+   ],
+   "n_midias": 1,
+   "id": 475948385,
    "uuid": "-2335591546350714104"
   },
   {
