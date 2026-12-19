@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T10:47-03:00",
+ "gerado_em": "2026-12-19T13:20-03:00",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -7178,7 +7178,7 @@
    "dateTime": "2026-12-19T12:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7810, MU8642",
    "local": "Maramar, Recreio dos Bandeirantes",
    "midias": [
@@ -7193,13 +7193,14 @@
    "n_midias": 7,
    "rede": "instagram",
    "id": 473433025,
-   "uuid": "983548359788283448"
+   "uuid": "983548359788283448",
+   "url": "https://www.instagram.com/p/DhImzafFJ3O/"
   },
   {
    "dateTime": "2026-12-19T12:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7810, MU8642",
    "local": "Maramar, Recreio dos Bandeirantes",
    "midias": [
@@ -7214,7 +7215,8 @@
    "n_midias": 7,
    "rede": "tiktok",
    "id": 475740560,
-   "uuid": "-2568007680057520811"
+   "uuid": "-2568007680057520811",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7721032392659668245"
   },
   {
    "dateTime": "2026-12-19T12:30",
@@ -10125,6 +10127,331 @@
    "n_midias": 0,
    "id": 474652432,
    "uuid": "5132732094440424674"
+  },
+  {
+   "dateTime": "2026-12-23T09:00",
+   "tipo": "POST",
+   "rede": "instagram",
+   "codigo": null,
+   "status": "PENDING",
+   "draft": false,
+   "local": null,
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/DICA09/00.jpg"
+   ],
+   "n_midias": 6,
+   "id": 476024148,
+   "uuid": "5076845991414352386"
+  },
+  {
+   "dateTime": "2026-12-23T10:00",
+   "tipo": "POST",
+   "rede": "instagram",
+   "codigo": "MU9661",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Malibu, Barra da Tijuca",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/MU9661_rp/00_capa.jpg"
+   ],
+   "n_midias": 13,
+   "id": 476024496,
+   "uuid": "-8514709649274027068"
+  },
+  {
+   "dateTime": "2026-12-23T10:10",
+   "tipo": "POST",
+   "rede": "tiktok",
+   "codigo": "MU9661",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Malibu, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 1,
+   "id": 476036492,
+   "uuid": "-9135330057233218969"
+  },
+  {
+   "dateTime": "2026-12-23T11:00",
+   "tipo": "POST",
+   "rede": "instagram",
+   "codigo": "MU9342",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Maramar, Recreio dos Bandeirantes",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-11-18/MU9342/03.jpg"
+   ],
+   "n_midias": 12,
+   "id": 476024735,
+   "uuid": "-2264909676912161839"
+  },
+  {
+   "dateTime": "2026-12-23T11:10",
+   "tipo": "POST",
+   "rede": "tiktok",
+   "codigo": "MU9342",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Maramar, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 1,
+   "id": 476036650,
+   "uuid": "-975513641793007973"
+  },
+  {
+   "dateTime": "2026-12-23T12:00",
+   "tipo": "POST",
+   "rede": "instagram",
+   "codigo": "MU9521",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Vivendas do Sol, Recreio dos Bandeirantes",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/MU9521_reducao/00_capa.jpg"
+   ],
+   "n_midias": 10,
+   "id": 476024985,
+   "uuid": "6494482415406108123"
+  },
+  {
+   "dateTime": "2026-12-23T12:10",
+   "tipo": "POST",
+   "rede": "tiktok",
+   "codigo": "MU9521",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Vivendas do Sol, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 1,
+   "id": 476036736,
+   "uuid": "3945959144638202282"
+  },
+  {
+   "dateTime": "2026-12-23T13:00",
+   "tipo": "POST",
+   "rede": "instagram",
+   "codigo": null,
+   "status": "PENDING",
+   "draft": false,
+   "local": null,
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/Q4_BARRA/00_capa.jpg"
+   ],
+   "n_midias": 5,
+   "id": 476025144,
+   "uuid": "5286718475831821863"
+  },
+  {
+   "dateTime": "2026-12-23T13:10",
+   "tipo": "POST",
+   "rede": "tiktok",
+   "codigo": null,
+   "status": "PENDING",
+   "draft": false,
+   "local": null,
+   "midias": [],
+   "n_midias": 1,
+   "id": 476036964,
+   "uuid": "-1131583199825476179"
+  },
+  {
+   "dateTime": "2026-12-23T14:00",
+   "tipo": "POST",
+   "rede": "instagram",
+   "codigo": "MU8056",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Green Place, Recreio dos Bandeirantes",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/MU8056_rp/00_capa.jpg"
+   ],
+   "n_midias": 14,
+   "id": 476025431,
+   "uuid": "-4225142969851294687"
+  },
+  {
+   "dateTime": "2026-12-23T15:00",
+   "tipo": "POST",
+   "rede": "instagram",
+   "codigo": "MU40810",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Península, Barra da Tijuca",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-11-19/MU40810/05_MU40810_DJI_20260618_155104_98_insta.jpg"
+   ],
+   "n_midias": 14,
+   "id": 476025780,
+   "uuid": "8205956887464200341"
+  },
+  {
+   "dateTime": "2026-12-23T15:10",
+   "tipo": "POST",
+   "rede": "tiktok",
+   "codigo": "MU40810",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Península, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 1,
+   "id": 476037046,
+   "uuid": "-8621918165008955843"
+  },
+  {
+   "dateTime": "2026-12-23T18:00",
+   "tipo": "POST",
+   "rede": "instagram",
+   "codigo": "MU9765",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Villa Blanca, Recreio dos Bandeirantes",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/MU9765_tarja/00_capa.jpg"
+   ],
+   "n_midias": 13,
+   "id": 476026094,
+   "uuid": "8127545443959785286"
+  },
+  {
+   "dateTime": "2026-12-23T19:00",
+   "tipo": "POST",
+   "rede": "instagram",
+   "codigo": "MU9496",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Village Marapendi, Barra da Tijuca",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/MU9496/00_capa.jpg"
+   ],
+   "n_midias": 13,
+   "id": 476026380,
+   "uuid": "-6069103906677764963"
+  },
+  {
+   "dateTime": "2026-12-23T19:10",
+   "tipo": "POST",
+   "rede": "tiktok",
+   "codigo": "MU9496",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Village Marapendi, Barra da Tijuca",
+   "midias": [],
+   "n_midias": 1,
+   "id": 476037158,
+   "uuid": "6527171938583529779"
+  },
+  {
+   "dateTime": "2026-12-23T20:00",
+   "tipo": "POST",
+   "rede": "instagram",
+   "codigo": "MU8060",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Concetto Nero, Recreio dos Bandeirantes",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-11-18/MU8060/01_MU8060_IMG_6800.jpg"
+   ],
+   "n_midias": 13,
+   "id": 476026659,
+   "uuid": "-1619742492307603156"
+  },
+  {
+   "dateTime": "2026-12-23T20:10",
+   "tipo": "POST",
+   "rede": "tiktok",
+   "codigo": "MU8060",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Concetto Nero, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 1,
+   "id": 476037210,
+   "uuid": "-5027481657875542040"
+  },
+  {
+   "dateTime": "2026-12-23T21:00",
+   "tipo": "POST",
+   "rede": "instagram",
+   "codigo": "MU9000",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Vivendas do Sol, Recreio dos Bandeirantes",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/MU9000/00_capa.jpg"
+   ],
+   "n_midias": 11,
+   "id": 476026906,
+   "uuid": "-7235225846069311024"
+  },
+  {
+   "dateTime": "2026-12-23T21:10",
+   "tipo": "POST",
+   "rede": "tiktok",
+   "codigo": "MU9000",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Vivendas do Sol, Recreio dos Bandeirantes",
+   "midias": [],
+   "n_midias": 1,
+   "id": 476037316,
+   "uuid": "6853480247971760679"
+  },
+  {
+   "dateTime": "2026-12-23T22:00",
+   "tipo": "POST",
+   "rede": "instagram",
+   "codigo": null,
+   "status": "PENDING",
+   "draft": false,
+   "local": null,
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/DICA22/00.jpg"
+   ],
+   "n_midias": 6,
+   "id": 476027108,
+   "uuid": "661163496078853046"
+  },
+  {
+   "dateTime": "2026-12-23T22:10",
+   "tipo": "POST",
+   "rede": "tiktok",
+   "codigo": null,
+   "status": "PENDING",
+   "draft": false,
+   "local": null,
+   "midias": [],
+   "n_midias": 1,
+   "id": 476037406,
+   "uuid": "-1811685744470833538"
+  },
+  {
+   "dateTime": "2026-12-23T23:00",
+   "tipo": "POST",
+   "rede": "instagram",
+   "codigo": "MU7231",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Jardim do Itanhangá, Itanhangá",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/MU7231_tarja/00_capa.jpg"
+   ],
+   "n_midias": 15,
+   "id": 476027392,
+   "uuid": "-3404457684795047813"
+  },
+  {
+   "dateTime": "2026-12-23T23:10",
+   "tipo": "POST",
+   "rede": "tiktok",
+   "codigo": "MU7231",
+   "status": "PENDING",
+   "draft": false,
+   "local": "Jardim do Itanhangá, Itanhangá",
+   "midias": [],
+   "n_midias": 1,
+   "id": 476037478,
+   "uuid": "1894535515197687856"
   }
  ]
 }
