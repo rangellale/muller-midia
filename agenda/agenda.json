@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T19:47-03:00",
+ "gerado_em": "2026-12-19T20:47-03:00",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -7545,7 +7545,7 @@
    "dateTime": "2026-12-19T20:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7233, MU8808, MU7606, MU7772",
    "local": "Itanhangá, Rio de Janeiro",
    "midias": [
@@ -7562,13 +7562,14 @@
    "n_midias": 9,
    "rede": "instagram",
    "id": 471094209,
-   "uuid": "3224576288713690425"
+   "uuid": "3224576288713690425",
+   "url": "https://www.instagram.com/p/DhJd1ZGlB9r/"
   },
   {
    "dateTime": "2026-12-19T20:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7233, MU8808, MU7606, MU7772",
    "local": "Itanhangá, Rio de Janeiro",
    "midias": [
@@ -7577,13 +7578,14 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 475744919,
-   "uuid": "3137405149884531250"
+   "uuid": "3137405149884531250",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7721155045349149960"
   },
   {
    "dateTime": "2026-12-19T20:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": null,
    "midias": [
@@ -7592,7 +7594,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 473626634,
-   "uuid": "-1132382693639959643"
+   "uuid": "-1132382693639959643",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4055917385415439738"
   },
   {
    "dateTime": "2026-12-19T21:00",
