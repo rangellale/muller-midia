@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T07:47-03:00",
+ "gerado_em": "2026-12-20T08:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -7847,7 +7847,7 @@
    "dateTime": "2026-12-20T08:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9407",
    "local": "Alphaville, Barra da Tijuca",
    "midias": [
@@ -7867,7 +7867,8 @@
    "n_midias": 12,
    "rede": "instagram",
    "id": 472713525,
-   "uuid": "-3591012543998308467"
+   "uuid": "-3591012543998308467",
+   "url": "https://www.instagram.com/p/DhKwXlNlIzW/"
   },
   {
    "dateTime": "2026-12-20T08:00",
@@ -7888,7 +7889,7 @@
    "dateTime": "2026-12-20T08:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": null,
    "midias": [
@@ -7897,7 +7898,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 476073439,
-   "uuid": "2021438725107893467"
+   "uuid": "2021438725107893467",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4056279709250799231"
   },
   {
    "dateTime": "2026-12-20T08:45",
