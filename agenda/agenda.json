@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T21:50:00",
+ "gerado_em": "2026-12-20T22:50:00",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -8342,7 +8342,7 @@
    "dateTime": "2026-12-20T19:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU6270",
    "local": "Arouca, Barra da Tijuca",
    "midias": [
@@ -8351,13 +8351,14 @@
    "n_midias": 12,
    "rede": "instagram",
    "id": 472717281,
-   "uuid": "-6115940063894420698"
+   "uuid": "-6115940063894420698",
+   "url": "https://www.instagram.com/p/DhL7xZ7gE1H/"
   },
   {
    "dateTime": "2026-12-20T19:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU6270",
    "local": "Arouca, Barra da Tijuca",
    "midias": [
@@ -8366,7 +8367,8 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 475753329,
-   "uuid": "-1925801255542896582"
+   "uuid": "-1925801255542896582",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7721510707019140370"
   },
   {
    "dateTime": "2026-12-20T20:00",
@@ -9910,7 +9912,7 @@
    ],
    "n_midias": 11,
    "rede": "instagram",
-   "id": 473160032,
+   "id": 477342082,
    "uuid": "919173188579249104"
   },
   {
@@ -9925,7 +9927,7 @@
    ],
    "n_midias": 1,
    "rede": "tiktok",
-   "id": 475839652,
+   "id": 477342139,
    "uuid": "6647538754914503908"
   },
   {
