@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T11:47",
+ "gerado_em": "2026-12-20T12:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -8102,14 +8102,14 @@
    "dateTime": "2026-12-20T12:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8770",
    "local": "Sagrada Família, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1993927074946959339.jpeg"
    ],
    "n_midias": 12,
-   "url": "",
+   "url": "https://www.instagram.com/p/DhLLp8KmlaN/",
    "rede": "instagram",
    "id": 472715727,
    "uuid": "3629603726324809946"
@@ -8118,7 +8118,7 @@
    "dateTime": "2026-12-20T12:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8770",
    "local": "Sagrada Família, Recreio dos Bandeirantes",
    "midias": [
@@ -8127,7 +8127,8 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 475749584,
-   "uuid": "9013323359452873826"
+   "uuid": "9013323359452873826",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7721403374217760052"
   },
   {
    "dateTime": "2026-12-20T12:30",
