@@ -1,0 +1,13 @@
+{
+ "variantes": {
+  "casa": 1,
+  "1330": 3
+ },
+ "estilos": {
+  "0830": "cinema",
+  "1330": "editorial"
+ },
+ "musicas": {
+  "1330": "mixkit_851"
+ }
+}
