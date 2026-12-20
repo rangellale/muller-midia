@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T16:45",
+ "gerado_em": "2026-12-20T16:50",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -8227,7 +8227,7 @@
    "dateTime": "2026-12-20T15:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9931",
    "local": "Sunrise, Recreio dos Bandeirantes",
    "midias": [
@@ -8236,13 +8236,14 @@
    "n_midias": 11,
    "rede": "instagram",
    "id": 472704312,
-   "uuid": "317841354179299049"
+   "uuid": "317841354179299049",
+   "url": "https://www.instagram.com/p/DhLgxBgD1aI/"
   },
   {
    "dateTime": "2026-12-20T15:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9931",
    "local": "Sunrise, Recreio dos Bandeirantes",
    "midias": [
@@ -8251,7 +8252,8 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 475749263,
-   "uuid": "5381678816950373864"
+   "uuid": "5381678816950373864",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7721449908737248513"
   },
   {
    "dateTime": "2026-12-20T15:15",
@@ -8592,9 +8594,9 @@
    "codigo": "MU9224",
    "local": "Concetto Bianco, Recreio dos Bandeirantes",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-2697631482219293867.jpeg"
+    "https://static.metricool.com/planner/202612/7250391-file-9618395302825246870.mp4"
    ],
-   "n_midias": 13,
+   "n_midias": 1,
    "rede": "tiktok",
    "id": 475784846,
    "uuid": "-5699597121897348215"
@@ -8757,9 +8759,9 @@
    "codigo": "DICA",
    "local": "Barra da Tijuca",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-11828872898215642046.jpeg"
+    "https://static.metricool.com/planner/202612/7250391-file-2358553382206273294.mp4"
    ],
-   "n_midias": 5,
+   "n_midias": 1,
    "rede": "tiktok",
    "id": 475784868,
    "uuid": "7087322018426668464"
@@ -8815,9 +8817,9 @@
    "codigo": "MU7959",
    "local": "Interlagos de Itaúna, Barra da Tijuca",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-11692055785862476473.jpeg"
+    "https://static.metricool.com/planner/202612/7250391-file-5271770596663140369.mp4"
    ],
-   "n_midias": 11,
+   "n_midias": 1,
    "rede": "tiktok",
    "id": 475784942,
    "uuid": "925758967683105062"
@@ -9311,7 +9313,7 @@
    "codigo": "MU9598",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/5d775cd764070fefce1ab468b11f34eb8f25d39d/tiktok/2026-12-22/1222_MU9598.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-15756991458843579388.mp4"
    ],
    "n_midias": 1,
    "rede": "tiktok",
@@ -9401,7 +9403,7 @@
    "codigo": "",
    "local": "",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-2058525583508504278.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-1478258701879876201.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
@@ -9476,7 +9478,7 @@
    "codigo": "MU9751",
    "local": "Lagoa Mar Norte, Barra da Tijuca",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/5d775cd764070fefce1ab468b11f34eb8f25d39d/tiktok/2026-12-22/1222_MU9751.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-17025106128927744960.mp4"
    ],
    "n_midias": 1,
    "rede": "tiktok",
@@ -9521,7 +9523,7 @@
    "codigo": "MU9653, MU9533, MU9766, MU7639",
    "local": "Recreio dos Bandeirantes",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/5d775cd764070fefce1ab468b11f34eb8f25d39d/tiktok/2026-12-22/1222_1110_casas-no-recreio-at-r-2-7-mi.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-3390113168689994797.mp4"
    ],
    "n_midias": 1,
    "rede": "tiktok",
@@ -10033,7 +10035,7 @@
    "draft": false,
    "local": "Blue Houses, Barra da Tijuca",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/d7d49b17d2315dd4e7d75b44b1580d16f0eb202c/tiktok/2026-12-23/1223_MU8713.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-8702824735111007397.mp4"
    ],
    "n_midias": 1,
    "id": 475948385,
@@ -10047,7 +10049,7 @@
    "codigo": "MU6918",
    "local": "Malibu, Barra da Tijuca",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/b24435603d22224fe26d09e6c1bee15286ae7dd3/stories/2026-12-23_quarta/s2_0730_bomdia.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-1369034346351376379.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
@@ -10077,7 +10079,7 @@
    "codigo": "MU7036",
    "local": "São Conrado",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/b24435603d22224fe26d09e6c1bee15286ae7dd3/stories/2026-12-23_quarta/s2_0830_unico.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-13688116766527502.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
@@ -10093,7 +10095,7 @@
    "draft": false,
    "local": "Malibu, Barra da Tijuca",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/MU9661_rp/00_capa.jpg"
+    "https://static.metricool.com/planner/202612/7250391-file-8852108747556718352.jpeg"
    ],
    "n_midias": 13,
    "id": 476024496,
@@ -10107,7 +10109,9 @@
    "status": "PENDING",
    "draft": false,
    "local": "Malibu, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-14100791504784212939.mp4"
+   ],
    "n_midias": 1,
    "id": 476036492,
    "uuid": "-9135330057233218969"
@@ -10121,7 +10125,7 @@
    "draft": false,
    "local": "Maramar, Recreio dos Bandeirantes",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-11-18/MU9342/03.jpg"
+    "https://static.metricool.com/planner/202612/7250391-file-1781035798564056875.jpeg"
    ],
    "n_midias": 12,
    "id": 476024735,
@@ -10135,7 +10139,9 @@
    "status": "PENDING",
    "draft": false,
    "local": "Maramar, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-16426164108996533225.mp4"
+   ],
    "n_midias": 1,
    "id": 476036650,
    "uuid": "-975513641793007973"
@@ -10149,7 +10155,7 @@
    "draft": false,
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/MU9521_reducao/00_capa.jpg"
+    "https://static.metricool.com/planner/202612/7250391-file-5322282811199388515.jpeg"
    ],
    "n_midias": 10,
    "id": 476024985,
@@ -10163,7 +10169,9 @@
    "status": "PENDING",
    "draft": false,
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-9713126319822585195.mp4"
+   ],
    "n_midias": 1,
    "id": 476036736,
    "uuid": "3945959144638202282"
@@ -10176,7 +10184,7 @@
    "codigo": null,
    "local": "Quintas do Pontal, Recreio",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/b24435603d22224fe26d09e6c1bee15286ae7dd3/stories/2026-12-23_quarta/s2_1330.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-15242132002408258194.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
@@ -10192,7 +10200,7 @@
    "draft": false,
    "local": "Green Place, Recreio dos Bandeirantes",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/MU8056_rp/00_capa.jpg"
+    "https://static.metricool.com/planner/202612/7250391-file-15331903072467138471.jpeg"
    ],
    "n_midias": 14,
    "id": 476025431,
@@ -10207,7 +10215,7 @@
    "draft": false,
    "local": "Península, Barra da Tijuca",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-11-19/MU40810/05_MU40810_DJI_20260618_155104_98_insta.jpg"
+    "https://static.metricool.com/planner/202612/7250391-file-14144359572072169410.jpeg"
    ],
    "n_midias": 14,
    "id": 476025780,
@@ -10221,7 +10229,9 @@
    "status": "PENDING",
    "draft": false,
    "local": "Península, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-4114625341818671184.mp4"
+   ],
    "n_midias": 1,
    "id": 476037046,
    "uuid": "-8621918165008955843"
@@ -10234,7 +10244,7 @@
    "codigo": null,
    "local": "Recreio dos Bandeirantes",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/b24435603d22224fe26d09e6c1bee15286ae7dd3/reels/2026-10-16_marcar_reuniao/video.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-15541621648515112978.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
@@ -10249,7 +10259,7 @@
    "codigo": null,
    "local": "Recreio dos Bandeirantes",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/b24435603d22224fe26d09e6c1bee15286ae7dd3/reels/2026-10-16_marcar_reuniao/video.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-9754422714461483641.mp4"
    ],
    "n_midias": 1,
    "rede": "tiktok",
@@ -10265,7 +10275,7 @@
    "draft": false,
    "local": "Villa Blanca, Recreio dos Bandeirantes",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/MU9765_tarja/00_capa.jpg"
+    "https://static.metricool.com/planner/202612/7250391-file-3978517309233017601.jpeg"
    ],
    "n_midias": 13,
    "id": 476026094,
@@ -10279,7 +10289,7 @@
    "codigo": null,
    "local": "Barra da Tijuca",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/b24435603d22224fe26d09e6c1bee15286ae7dd3/stories/2026-12-23_quarta/s2_1815.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-17378825825516595654.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
@@ -10295,7 +10305,7 @@
    "draft": false,
    "local": "Village Marapendi, Barra da Tijuca",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/MU9496/00_capa.jpg"
+    "https://static.metricool.com/planner/202612/7250391-file-1509621408353495873.jpeg"
    ],
    "n_midias": 13,
    "id": 476026380,
@@ -10309,7 +10319,9 @@
    "status": "PENDING",
    "draft": false,
    "local": "Village Marapendi, Barra da Tijuca",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-7774762973688210438.mp4"
+   ],
    "n_midias": 1,
    "id": 476037158,
    "uuid": "6527171938583529779"
@@ -10323,7 +10335,7 @@
    "draft": false,
    "local": "Concetto Nero, Recreio dos Bandeirantes",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-11-18/MU8060/01_MU8060_IMG_6800.jpg"
+    "https://static.metricool.com/planner/202612/7250391-file-14572465020126892240.jpeg"
    ],
    "n_midias": 13,
    "id": 476026659,
@@ -10337,7 +10349,9 @@
    "status": "PENDING",
    "draft": false,
    "local": "Concetto Nero, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-14047011558621316130.mp4"
+   ],
    "n_midias": 1,
    "id": 476037210,
    "uuid": "-5027481657875542040"
@@ -10350,7 +10364,7 @@
    "codigo": null,
    "local": null,
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/b24435603d22224fe26d09e6c1bee15286ae7dd3/stories/2026-12-23_quarta/s2_2030_dica.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-3124744301545489936.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
@@ -10366,7 +10380,7 @@
    "draft": false,
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/MU9000/00_capa.jpg"
+    "https://static.metricool.com/planner/202612/7250391-file-13162659641279358186.jpeg"
    ],
    "n_midias": 11,
    "id": 476026906,
@@ -10380,7 +10394,9 @@
    "status": "PENDING",
    "draft": false,
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-627847512243718914.mp4"
+   ],
    "n_midias": 1,
    "id": 476037316,
    "uuid": "6853480247971760679"
@@ -10394,7 +10410,7 @@
    "draft": false,
    "local": null,
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/DICA22/00.jpg"
+    "https://static.metricool.com/planner/202612/7250391-file-5826558140366473381.jpeg"
    ],
    "n_midias": 6,
    "id": 476027108,
@@ -10408,7 +10424,9 @@
    "status": "PENDING",
    "draft": false,
    "local": null,
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-7650794737530012089.mp4"
+   ],
    "n_midias": 1,
    "id": 476037406,
    "uuid": "-1811685744470833538"
@@ -10421,7 +10439,7 @@
    "codigo": "MU8007",
    "local": "Jardim do Itanhangá, Itanhangá",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/b24435603d22224fe26d09e6c1bee15286ae7dd3/stories/2026-12-23_quarta/s2_2230_boanoite.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-16187266958974875601.mp4"
    ],
    "n_midias": 1,
    "rede": "instagram",
@@ -10437,7 +10455,7 @@
    "draft": false,
    "local": "Jardim do Itanhangá, Itanhangá",
    "midias": [
-    "https://raw.githubusercontent.com/rangellale/muller-midia/795de565ed59109ab54e91aa315a52551d525835/feed/2026-12-23/MU7231_tarja/00_capa.jpg"
+    "https://static.metricool.com/planner/202612/7250391-file-9256261207040477800.jpeg"
    ],
    "n_midias": 15,
    "id": 476027392,
@@ -10451,7 +10469,9 @@
    "status": "PENDING",
    "draft": false,
    "local": "Jardim do Itanhangá, Itanhangá",
-   "midias": [],
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-16855540227242215708.mp4"
+   ],
    "n_midias": 1,
    "id": 476037478,
    "uuid": "1894535515197687856"
@@ -10720,7 +10740,7 @@
    "draft": true,
    "local": "Santa Monica Jardins, Barra da Tijuca",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-14524828228510386384.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-13421265045889832896.mp4"
    ],
    "n_midias": 1,
    "id": 476983490,
@@ -10735,7 +10755,7 @@
    "draft": true,
    "local": "Santa Monica Jardins, Barra da Tijuca",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-5843139620357349010.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-9382049930036170054.mp4"
    ],
    "n_midias": 1,
    "id": 476983558,
