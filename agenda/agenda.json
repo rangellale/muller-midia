@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T08:47",
+ "gerado_em": "2026-12-20T09:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -7920,7 +7920,7 @@
    "dateTime": "2026-12-20T09:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU6807",
    "local": "Portinho do Massaru, Itanhangá",
    "midias": [
@@ -7941,7 +7941,8 @@
    "n_midias": 13,
    "rede": "instagram",
    "id": 472714515,
-   "uuid": "-8980109237850783161"
+   "uuid": "-8980109237850783161",
+   "url": "https://www.instagram.com/p/DhK27LFjjWY/"
   },
   {
    "dateTime": "2026-12-20T09:15",
