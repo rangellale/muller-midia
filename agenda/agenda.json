@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T22:50:00",
+ "gerado_em": "2026-12-20T23:50:00",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -8374,7 +8374,7 @@
    "dateTime": "2026-12-20T20:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU307009",
    "local": "Barra Summer Dream, Barra da Tijuca",
    "midias": [
@@ -8383,13 +8383,14 @@
    "n_midias": 13,
    "rede": "instagram",
    "id": 472736122,
-   "uuid": "-1137989772742931843"
+   "uuid": "-1137989772742931843",
+   "url": "https://www.instagram.com/p/DhMCgHZgAr2/"
   },
   {
    "dateTime": "2026-12-20T20:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU307009",
    "local": "Barra Summer Dream, Barra da Tijuca",
    "midias": [
@@ -8398,13 +8399,14 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 475753374,
-   "uuid": "9124270189803883592"
+   "uuid": "9124270189803883592",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7721526258378591508"
   },
   {
    "dateTime": "2026-12-20T20:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": null,
    "midias": [
@@ -8413,7 +8415,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 473455202,
-   "uuid": "4354544779416520897"
+   "uuid": "4354544779416520897",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4056642174939739419"
   },
   {
    "dateTime": "2026-12-20T21:00",
