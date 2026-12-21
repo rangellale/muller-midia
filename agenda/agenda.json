@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T17:50",
+ "gerado_em": "2026-12-21T18:50",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -9049,7 +9049,7 @@
    "dateTime": "2026-12-21T18:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9319",
    "local": "Porto Bello, Mangaratiba",
    "midias": [
@@ -9058,7 +9058,8 @@
    "n_midias": 15,
    "rede": "instagram",
    "id": 472973583,
-   "uuid": "2740504829356953450"
+   "uuid": "2740504829356953450",
+   "url": "https://www.instagram.com/p/DhOZustpRqa/"
   },
   {
    "dateTime": "2026-12-21T18:15",
@@ -9079,7 +9080,7 @@
    "dateTime": "2026-12-21T18:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -9088,7 +9089,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 476073755,
-   "uuid": "-1543769824769389848"
+   "uuid": "-1543769824769389848",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4057299023185773112"
   },
   {
    "dateTime": "2026-12-21T19:00",
