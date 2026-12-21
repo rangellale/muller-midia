@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T10:00:00",
+ "gerado_em": "2026-12-21T10:47:00",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -8627,7 +8627,7 @@
    "dateTime": "2026-12-21T08:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9835",
    "local": "Villa Verde, Barra da Tijuca",
    "midias": [
@@ -8636,7 +8636,8 @@
    "n_midias": 12,
    "rede": "instagram",
    "id": 472733942,
-   "uuid": "2737905354426895116"
+   "uuid": "2737905354426895116",
+   "url": "https://www.instagram.com/p/DhNU90yFGNN/"
   },
   {
    "dateTime": "2026-12-21T08:00",
@@ -8657,7 +8658,7 @@
    "dateTime": "2026-12-21T08:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": null,
    "midias": [
@@ -8666,7 +8667,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 476073675,
-   "uuid": "-4547320115519536009"
+   "uuid": "-4547320115519536009",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4057004638250515303"
   },
   {
    "dateTime": "2026-12-21T08:45",
@@ -8687,7 +8689,7 @@
    "dateTime": "2026-12-21T09:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8346",
    "local": "Pedra Bonita, Recreio dos Bandeirantes",
    "midias": [
@@ -8696,7 +8698,8 @@
    "n_midias": 13,
    "rede": "instagram",
    "id": 472734440,
-   "uuid": "2943276583239565617"
+   "uuid": "2943276583239565617",
+   "url": "https://www.instagram.com/p/DhNb6PulE6c/"
   },
   {
    "dateTime": "2026-12-21T09:15",
@@ -8732,7 +8735,7 @@
    "dateTime": "2026-12-21T10:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "DICA",
    "local": "Barra da Tijuca",
    "midias": [
@@ -8741,13 +8744,14 @@
    "n_midias": 5,
    "rede": "instagram",
    "id": 473435029,
-   "uuid": "-400739572152119618"
+   "uuid": "-400739572152119618",
+   "url": "https://www.instagram.com/p/DhNi7VIlAsm/"
   },
   {
    "dateTime": "2026-12-21T10:10",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "DICA",
    "local": "Barra da Tijuca",
    "midias": [
@@ -8756,7 +8760,8 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 475784868,
-   "uuid": "7087322018426668464"
+   "uuid": "7087322018426668464",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7721743999639375105"
   },
   {
    "dateTime": "2026-12-21T10:15",
@@ -8777,14 +8782,15 @@
    "dateTime": "2026-12-21T10:30",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8917",
    "local": null,
    "midias": [],
    "n_midias": 0,
    "rede": "gmb",
    "id": 469268280,
-   "uuid": "-922359121482071849"
+   "uuid": "-922359121482071849",
+   "url": "https://local.google.com/place?id=2330151794559440740&use=posts&lpsid=CAIQACoeChxtc3BfaDpVQkJvMGo5azRPZ1F2LTh0b0otU01R"
   },
   {
    "dateTime": "2026-12-21T11:00",
