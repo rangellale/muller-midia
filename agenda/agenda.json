@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T18:50",
+ "gerado_em": "2026-12-21T19:50",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -9096,7 +9096,7 @@
    "dateTime": "2026-12-21T19:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7683",
    "local": "Ministro Lafayette de Andrada, Barra da Tijuca",
    "midias": [
@@ -9105,13 +9105,14 @@
    "n_midias": 11,
    "rede": "instagram",
    "id": 472974027,
-   "uuid": "-479893329947312016"
+   "uuid": "-479893329947312016",
+   "url": "https://www.instagram.com/p/DhOgjq2pTWU/"
   },
   {
    "dateTime": "2026-12-21T19:10",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9319",
    "local": "Porto Bello, Mangaratiba",
    "midias": [
@@ -9120,7 +9121,8 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 475785126,
-   "uuid": "-3700342650312241271"
+   "uuid": "-3700342650312241271",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7721883131111984392"
   },
   {
    "dateTime": "2026-12-21T20:00",
