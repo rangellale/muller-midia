@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T14:50",
+ "gerado_em": "2026-12-21T15:50",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -8954,7 +8954,7 @@
    "dateTime": "2026-12-21T15:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8068",
    "local": "Nova Ipanema, Barra da Tijuca",
    "midias": [
@@ -8963,13 +8963,14 @@
    "n_midias": 11,
    "rede": "instagram",
    "id": 472972804,
-   "uuid": "-2108674832338763010"
+   "uuid": "-2108674832338763010",
+   "url": "https://www.instagram.com/p/DhOFmXUFclL/"
   },
   {
    "dateTime": "2026-12-21T15:10",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9126",
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
    "midias": [
@@ -8978,7 +8979,8 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 475785086,
-   "uuid": "3285651193473552021"
+   "uuid": "3285651193473552021",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7721821632750275846"
   },
   {
    "dateTime": "2026-12-21T15:15",
