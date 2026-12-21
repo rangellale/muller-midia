@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T15:50",
+ "gerado_em": "2026-12-21T16:50",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -9016,7 +9016,7 @@
    "dateTime": "2026-12-21T16:30",
    "tipo": "REEL",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -9026,13 +9026,14 @@
    "rede": "instagram",
    "id": 472973011,
    "uuid": "2401332598786245501",
+   "url": "https://www.instagram.com/reel/DhOO9HmS-P-/",
    "thumb": true
   },
   {
    "dateTime": "2026-12-21T16:40",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -9041,7 +9042,8 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 472979035,
-   "uuid": "-374968405588163593"
+   "uuid": "-374968405588163593",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7721844478360833286"
   },
   {
    "dateTime": "2026-12-21T18:00",
@@ -10022,15 +10024,15 @@
   {
    "dateTime": "2026-12-22T23:00",
    "tipo": "POST",
-   "rede": "instagram",
-   "codigo": "MU9884",
-   "status": "PENDING",
    "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9884",
    "local": "Green Place, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1055937997024660830.jpeg"
    ],
    "n_midias": 11,
+   "rede": "instagram",
    "id": 477361512,
    "uuid": "-5828549069565049808"
   },
@@ -10047,8 +10049,7 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 477424089,
-   "uuid": "-230400847046425856",
-   "erro": "40002 request parameter type is incorrect"
+   "uuid": "-230400847046425856"
   },
   {
    "dateTime": "2026-12-23T06:30",
