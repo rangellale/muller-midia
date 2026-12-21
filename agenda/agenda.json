@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T23:50:00",
+ "gerado_em": "2026-12-21T10:00:00",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -8422,7 +8422,7 @@
    "dateTime": "2026-12-20T21:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7300",
    "local": "São Conrado, Rio de Janeiro",
    "midias": [
@@ -8431,7 +8431,8 @@
    "n_midias": 14,
    "rede": "instagram",
    "id": 472718702,
-   "uuid": "-2954393185304755117"
+   "uuid": "-2954393185304755117",
+   "url": "https://www.instagram.com/p/DhMJUrxnl7O/"
   },
   {
    "dateTime": "2026-12-20T21:00",
@@ -8452,7 +8453,7 @@
    "dateTime": "2026-12-20T21:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7300",
    "local": "São Conrado, Rio de Janeiro",
    "midias": [
@@ -8461,13 +8462,14 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 475753435,
-   "uuid": "-2295964485080432223"
+   "uuid": "-2295964485080432223",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7721541654674509062"
   },
   {
    "dateTime": "2026-12-20T22:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU90284",
    "local": "Village Marapendi, Barra da Tijuca",
    "midias": [
@@ -8476,7 +8478,8 @@
    "n_midias": 13,
    "rede": "instagram",
    "id": 472719414,
-   "uuid": "-5406802617109099968"
+   "uuid": "-5406802617109099968",
+   "url": "https://www.instagram.com/p/DhMQKlIERBX/"
   },
   {
    "dateTime": "2026-12-20T22:00",
@@ -8497,7 +8500,7 @@
    "dateTime": "2026-12-20T22:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU90284",
    "local": "Village Marapendi, Barra da Tijuca",
    "midias": [
@@ -8506,13 +8509,14 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 475753480,
-   "uuid": "6351447037198943135"
+   "uuid": "6351447037198943135",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7721557135234043156"
   },
   {
    "dateTime": "2026-12-20T22:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": null,
    "midias": [
@@ -8521,13 +8525,14 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 474690837,
-   "uuid": "-1621105822661589371"
+   "uuid": "-1621105822661589371",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4056702500222318258"
   },
   {
    "dateTime": "2026-12-20T23:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU50959",
    "local": "Le Parc, Barra da Tijuca",
    "midias": [
@@ -8536,13 +8541,14 @@
    "n_midias": 10,
    "rede": "instagram",
    "id": 472736415,
-   "uuid": "926728682611098740"
+   "uuid": "926728682611098740",
+   "url": "https://www.instagram.com/p/DhMXH8DlLrS/"
   },
   {
    "dateTime": "2026-12-20T23:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU50959",
    "local": "Le Parc, Barra da Tijuca",
    "midias": [
@@ -8551,13 +8557,14 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 475753520,
-   "uuid": "5446047884495113712"
+   "uuid": "5446047884495113712",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7721572587767123221"
   },
   {
    "dateTime": "2026-12-21T06:30",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9224",
    "local": "Concetto Bianco, Recreio dos Bandeirantes",
    "midias": [
@@ -8566,13 +8573,14 @@
    "n_midias": 13,
    "rede": "instagram",
    "id": 472733495,
-   "uuid": "-7313202787112238257"
+   "uuid": "-7313202787112238257",
+   "url": "https://www.instagram.com/p/DhNKazolGzi/"
   },
   {
    "dateTime": "2026-12-21T06:35",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9224",
    "local": "Concetto Bianco, Recreio dos Bandeirantes",
    "midias": [
@@ -8581,13 +8589,14 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 475784846,
-   "uuid": "-5699597121897348215"
+   "uuid": "-5699597121897348215",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7721688537673796885"
   },
   {
    "dateTime": "2026-12-21T07:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": null,
    "midias": [
@@ -8596,7 +8605,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 476073624,
-   "uuid": "959310705608969494"
+   "uuid": "959310705608969494",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4056974256683613871"
   },
   {
    "dateTime": "2026-12-21T07:45",
@@ -10878,6 +10888,20 @@
    "n_midias": 12,
    "id": 476966803,
    "uuid": "-5715862897268208308"
+  },
+  {
+   "dateTime": "2026-12-24T18:15",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU7750, MU9283",
+   "local": "Rio Mar, Barra da Tijuca x Bothanica Nature, Recreio dos Bandeirantes",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-4754456097750582228.mp4"
+   ],
+   "n_midias": 1,
+   "url": null,
+   "rede": "instagram"
   },
   {
    "dateTime": "2026-12-24T19:00",
