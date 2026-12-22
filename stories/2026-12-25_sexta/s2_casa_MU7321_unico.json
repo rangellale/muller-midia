@@ -1,0 +1,68 @@
+{
+ "cod": "MU7321",
+ "local": "Barra da Tijuca",
+ "partes": [
+  {
+   "foto": "trabalho/MU7321/aprovadas/MU7321_piscina_story.jpg",
+   "kicker": "Capa",
+   "titulo": "4 suítes no Del Lago.",
+   "sub": "Casa triplex na Barra da Tijuca."
+  },
+  {
+   "foto": "trabalho/MU7321/aprovadas/MU7321_sala-d2_story.jpg",
+   "kicker": "O ambiente",
+   "titulo": "700 m² de casa.",
+   "sub": "Em terreno de 750 m²."
+  },
+  {
+   "foto": "trabalho/MU7321/aprovadas/MU7321_adega-f2_story.jpg",
+   "kicker": "O detalhe",
+   "titulo": "Adega.",
+   "sub": "E academia também."
+  },
+  {
+   "foto": "trabalho/MU7321/aprovadas/MU7321_suite_story.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 7.500.000",
+   "sub": "Del Lago, Barra da Tijuca.",
+   "destaque": "4 suítes · 700 m² · 4 vagas"
+  },
+  {
+   "foto": "trabalho/MU7321/aprovadas/MU7321_fachada_story.jpg",
+   "kicker": "A visita",
+   "titulo": "Bora visitar?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508"
+  }
+ ],
+ "cenas": [
+  {
+   "foto": "trabalho/MU7321/aprovadas/MU7321_piscina_story.jpg",
+   "parte": 0
+  },
+  {
+   "foto": "trabalho/MU7321/aprovadas/MU7321_sala-d2_story.jpg",
+   "parte": 1
+  },
+  {
+   "foto": "trabalho/MU7321/aprovadas/MU7321_adega-f2_story.jpg",
+   "parte": 2
+  },
+  {
+   "foto": "trabalho/MU7321/aprovadas/MU7321_lazer_story.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU7321/aprovadas/MU7321_cozinha-g2_story.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU7321/aprovadas/MU7321_suite_story.jpg",
+   "parte": 3
+  },
+  {
+   "foto": "trabalho/MU7321/aprovadas/MU7321_fachada_story.jpg",
+   "parte": 4
+  }
+ ]
+}
