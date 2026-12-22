@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T17:50",
+ "gerado_em": "2026-12-22T18:50",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -9818,7 +9818,7 @@
    "dateTime": "2026-12-22T18:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7914",
    "local": "Santa Monica Jardins, Barra da Tijuca",
    "midias": [
@@ -9827,7 +9827,8 @@
    "n_midias": 12,
    "rede": "instagram",
    "id": 473157135,
-   "uuid": "-7879316010854626217"
+   "uuid": "-7879316010854626217",
+   "url": "https://www.instagram.com/p/DhQ-fEmjplx/"
   },
   {
    "dateTime": "2026-12-22T18:15",
@@ -9848,7 +9849,7 @@
    "dateTime": "2026-12-22T18:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -9857,7 +9858,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 476075395,
-   "uuid": "-5821711169655518635"
+   "uuid": "-5821711169655518635",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4058023812367112979"
   },
   {
    "dateTime": "2026-12-22T19:00",
