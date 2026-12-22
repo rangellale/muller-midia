@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T07:50",
+ "gerado_em": "2026-12-22T08:50",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -9381,7 +9381,7 @@
    "dateTime": "2026-12-22T08:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7599",
    "local": "Jardim do Itanhangá, Itanhangá",
    "midias": [
@@ -9390,7 +9390,8 @@
    "n_midias": 13,
    "rede": "instagram",
    "id": 473154360,
-   "uuid": "5900806389524219600"
+   "uuid": "5900806389524219600",
+   "url": "https://www.instagram.com/p/DhP57WXjaqW/"
   },
   {
    "dateTime": "2026-12-22T08:00",
@@ -9411,7 +9412,7 @@
    "dateTime": "2026-12-22T08:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -9420,7 +9421,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 476075327,
-   "uuid": "-5949991387144828916"
+   "uuid": "-5949991387144828916",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4057729421274933577"
   },
   {
    "dateTime": "2026-12-22T08:45",
