@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T17:47",
+ "gerado_em": "2026-12-23T18:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -10390,7 +10390,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-9195595420309365755.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7722586441839773714",
    "rede": "tiktok",
    "id": 477360867
   },
@@ -10413,14 +10413,14 @@
    "dateTime": "2026-12-23T18:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9765",
    "local": "Villa Blanca, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3978517309233017601.jpeg"
    ],
    "n_midias": 13,
-   "url": "",
+   "url": "https://www.instagram.com/p/DhTjU_GIH5p/",
    "rede": "instagram",
    "id": 476026094
   },
@@ -10428,14 +10428,14 @@
    "dateTime": "2026-12-23T18:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
-   "codigo": null,
+   "status": "PUBLISHED",
+   "codigo": "MU9928",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17643182112556921124.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4058748348521058687",
    "rede": "instagram",
    "id": 481367932
   },
