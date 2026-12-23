@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T15:47",
+ "gerado_em": "2026-12-23T16:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -10345,7 +10345,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-4114625341818671184.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7722563626434940168",
    "rede": "tiktok",
    "id": 476037046
   },
@@ -10368,14 +10368,14 @@
    "dateTime": "2026-12-23T16:30",
    "tipo": "REEL",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU90873",
    "local": "Santa Helena, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-8925536599125181261.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/reel/DhTYrg2xarg/",
    "rede": "instagram",
    "id": 477360775
   },
@@ -10383,7 +10383,7 @@
    "dateTime": "2026-12-23T16:40",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU90873",
    "local": "Santa Helena, Barra da Tijuca",
    "midias": [
