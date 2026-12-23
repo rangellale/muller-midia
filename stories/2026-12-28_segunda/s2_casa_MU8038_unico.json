@@ -1,0 +1,73 @@
+{
+ "cod": "MU8038",
+ "local": "Alphaville, Barra da Tijuca",
+ "partes": [
+  {
+   "foto": "trabalho/MU8038/aprovadas/01_MU8038_5031.jpg",
+   "kicker": "Alphaville",
+   "titulo": "600 m² de terreno.",
+   "sub": "Casa duplex no Alphaville.",
+   "painel": "topo"
+  },
+  {
+   "foto": "trabalho/MU8038/aprovadas/04_MU8038_5046.jpg",
+   "kicker": "O ambiente",
+   "titulo": "Sala multiambientes.",
+   "sub": "450 m² de área útil.",
+   "painel": "topo"
+  },
+  {
+   "foto": "trabalho/MU8038/aprovadas/03_MU8038_5044.jpg",
+   "kicker": "O detalhe",
+   "titulo": "Piscina e sauna.",
+   "sub": "O lazer fica em casa.",
+   "painel": "topo"
+  },
+  {
+   "foto": "trabalho/MU8038/aprovadas/05_MU8038_5053.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 14.000.000",
+   "sub": "Alphaville, Barra da Tijuca.",
+   "destaque": "5 suítes · 600 m² · 2 vagas",
+   "painel": "topo"
+  },
+  {
+   "foto": "trabalho/MU8038/aprovadas/06_MU8038_5070.jpg",
+   "kicker": "A visita",
+   "titulo": "Quer ver de perto?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508",
+   "painel": "topo"
+  }
+ ],
+ "cenas": [
+  {
+   "foto": "trabalho/MU8038/aprovadas/01_MU8038_5031.jpg",
+   "parte": 0
+  },
+  {
+   "foto": "trabalho/MU8038/aprovadas/02_MU8038_5033.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU8038/aprovadas/04_MU8038_5046.jpg",
+   "parte": 1
+  },
+  {
+   "foto": "trabalho/MU8038/aprovadas/03_MU8038_5044.jpg",
+   "parte": 2
+  },
+  {
+   "foto": "trabalho/MU8038/aprovadas/05_MU8038_5053.jpg",
+   "parte": 3
+  },
+  {
+   "foto": "trabalho/MU8038/aprovadas/06_MU8038_5070.jpg",
+   "parte": 4
+  },
+  {
+   "foto": "trabalho/MU8038/aprovadas/01_MU8038_5031.jpg",
+   "parte": null
+  }
+ ]
+}
