@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T07:55",
+ "gerado_em": "2026-12-23T08:50",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -10144,27 +10144,29 @@
    "dateTime": "2026-12-23T08:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9844",
    "local": "Lagoa Mar Norte, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-7913119141621707772.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram"
+   "rede": "instagram",
+   "url": "https://www.instagram.com/p/DhSe6U8n92V/"
   },
   {
    "dateTime": "2026-12-23T08:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13688116766527502.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram"
+   "rede": "instagram",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4058454246897860040"
   },
   {
    "dateTime": "2026-12-23T09:00",
