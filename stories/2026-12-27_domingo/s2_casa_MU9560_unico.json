@@ -1,0 +1,68 @@
+{
+ "cod": "MU9560",
+ "local": "Riviera Del Sol, Recreio dos Bandeirantes",
+ "partes": [
+  {
+   "foto": "trabalho/MU9560/aprovadas/01.jpg",
+   "kicker": "Capa",
+   "titulo": "5 suítes.",
+   "sub": "Casa triplex no Riviera Del Sol."
+  },
+  {
+   "foto": "trabalho/MU9560/aprovadas/04.jpg",
+   "kicker": "O ambiente",
+   "titulo": "495 m² de casa.",
+   "sub": "Em terreno de 450 m²."
+  },
+  {
+   "foto": "trabalho/MU9560/aprovadas/03.jpg",
+   "kicker": "O detalhe",
+   "titulo": "Feita para receber.",
+   "sub": "Área social integrada ao lazer."
+  },
+  {
+   "foto": "trabalho/MU9560/aprovadas/06.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 4.250.000",
+   "sub": "Riviera Del Sol, Recreio.",
+   "destaque": "5 suítes · 495 m² · 4 vagas"
+  },
+  {
+   "foto": "trabalho/MU9560/aprovadas/05.jpg",
+   "kicker": "A visita",
+   "titulo": "Bora visitar?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508"
+  }
+ ],
+ "cenas": [
+  {
+   "foto": "trabalho/MU9560/aprovadas/01.jpg",
+   "parte": 0
+  },
+  {
+   "foto": "trabalho/MU9560/aprovadas/02.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU9560/aprovadas/04.jpg",
+   "parte": 1
+  },
+  {
+   "foto": "trabalho/MU9560/aprovadas/03.jpg",
+   "parte": 2
+  },
+  {
+   "foto": "trabalho/MU9560/aprovadas/06.jpg",
+   "parte": 3
+  },
+  {
+   "foto": "trabalho/MU9560/aprovadas/05.jpg",
+   "parte": 4
+  },
+  {
+   "foto": "trabalho/MU9560/aprovadas/01.jpg",
+   "parte": null
+  }
+ ]
+}

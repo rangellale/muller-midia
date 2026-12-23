@@ -1,0 +1,16 @@
+{
+ "variantes": {
+  "casa": 1,
+  "1330": 3,
+  "1815": 1
+ },
+ "estilos": {
+  "0830": "vidro",
+  "1330": "borda",
+  "1815": "etiqueta"
+ },
+ "musicas": {
+  "1330": "mixkit_561",
+  "1815": "mixkit_870"
+ }
+}
