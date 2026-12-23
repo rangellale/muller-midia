@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T18:47",
+ "gerado_em": "2026-12-23T19:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -10443,14 +10443,14 @@
    "dateTime": "2026-12-23T19:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9496",
    "local": "Village Marapendi, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1509621408353495873.jpeg"
    ],
    "n_midias": 13,
-   "url": "",
+   "url": "https://www.instagram.com/p/DhTp9ogpKck/",
    "rede": "instagram",
    "id": 476026380
   },
@@ -10458,14 +10458,14 @@
    "dateTime": "2026-12-23T19:10",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9496",
    "local": "Village Marapendi, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-7774762973688210438.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7722625185240616200",
    "rede": "tiktok",
    "id": 476037158
   },
@@ -12359,7 +12359,7 @@
   {
    "dateTime": "2026-12-27T17:00",
    "tipo": "POST",
-   "draft": false,
+   "draft": true,
    "status": "PENDING",
    "codigo": "MU7131",
    "local": "Joá, Rio de Janeiro",
@@ -12367,13 +12367,29 @@
     "https://static.metricool.com/planner/202612/7250391-file-14345834612502163430.jpeg"
    ],
    "n_midias": 13,
-   "url": null,
-   "rede": "instagram"
+   "url": "",
+   "rede": "instagram",
+   "id": 483184880
+  },
+  {
+   "dateTime": "2026-12-27T17:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9967",
+   "local": "Blue Houses, Barra da Tijuca",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-18039589010413176248.jpeg"
+   ],
+   "n_midias": 13,
+   "url": "",
+   "rede": "instagram",
+   "id": 483194957
   },
   {
    "dateTime": "2026-12-27T17:05",
    "tipo": "POST",
-   "draft": false,
+   "draft": true,
    "status": "PENDING",
    "codigo": "MU7131",
    "local": "Joá, Rio de Janeiro",
@@ -12381,8 +12397,24 @@
     "https://static.metricool.com/planner/202612/7250391-file-3915660498076829147.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "tiktok"
+   "url": "",
+   "rede": "tiktok",
+   "id": 483184908
+  },
+  {
+   "dateTime": "2026-12-27T17:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9967",
+   "local": "Blue Houses, Barra da Tijuca",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-3004634272719271876.mp4"
+   ],
+   "n_midias": 1,
+   "url": "",
+   "rede": "tiktok",
+   "id": 483195062
   },
   {
    "dateTime": "2026-12-27T18:00",
