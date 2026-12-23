@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T08:50",
+ "gerado_em": "2026-12-23T09:50",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -10172,14 +10172,15 @@
    "dateTime": "2026-12-23T09:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9823",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1881869636181802499.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram"
+   "rede": "instagram",
+   "url": "https://www.instagram.com/p/DhSlaK9H2lF/"
   },
   {
    "dateTime": "2026-12-23T10:00",
@@ -10631,8 +10632,8 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "Barra da Tijuca",
+   "codigo": "MU9936,MU7982,MU9996,MU9708",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1633454026240076118.jpeg"
    ],
@@ -10644,8 +10645,8 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
-   "local": "Barra da Tijuca",
+   "codigo": "MU9936,MU7982,MU9996,MU9708",
+   "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11966314182471368458.mp4"
    ],
@@ -11252,7 +11253,7 @@
    ],
    "n_midias": 1,
    "rede": "instagram",
-   "capa": "https://raw.githubusercontent.com/rangellale/muller-midia/535ef56d03685910c39588df9464777fad2391a8/reels/2026-12-25_mu9928_reducao/capa_modelo1.jpg"
+   "capa": "https://static.metricool.com/planner/202612/7250391-file-12848406468060254287.jpeg"
   },
   {
    "dateTime": "2026-12-25T17:00",
