@@ -12511,6 +12511,20 @@
    "rede": "tiktok"
   },
   {
+   "dateTime": "2026-12-28T07:30",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU7749",
+   "local": "",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/claude/nifty-gauss-5ntzuw/stories/2026-12-28_segunda/s2_0730_bomdia.mp4"
+   ],
+   "n_midias": 1,
+   "url": null,
+   "rede": "instagram"
+  },
+  {
    "dateTime": "2026-12-28T08:00",
    "tipo": "POST",
    "draft": false,
@@ -12521,6 +12535,20 @@
     "https://static.metricool.com/planner/202612/7250391-file-1327850140857584057.jpeg"
    ],
    "n_midias": 12,
+   "url": null,
+   "rede": "instagram"
+  },
+  {
+   "dateTime": "2026-12-28T08:30",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU8038",
+   "local": "",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/claude/nifty-gauss-5ntzuw/stories/2026-12-28_segunda/s2_0830_unico.mp4"
+   ],
+   "n_midias": 1,
    "url": null,
    "rede": "instagram"
   },
@@ -12831,6 +12859,20 @@
    "n_midias": 1,
    "url": null,
    "rede": "tiktok"
+  },
+  {
+   "dateTime": "2026-12-28T20:30",
+   "tipo": "STORY",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": null,
+   "local": "",
+   "midias": [
+    "https://raw.githubusercontent.com/rangellale/muller-midia/claude/nifty-gauss-5ntzuw/stories/2026-12-28_segunda/s2_2030_dica.mp4"
+   ],
+   "n_midias": 1,
+   "url": null,
+   "rede": "instagram"
   },
   {
    "dateTime": "2026-12-28T21:00",
