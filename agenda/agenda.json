@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T07:50",
+ "gerado_em": "2026-12-24T11:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -10653,14 +10653,14 @@
    "dateTime": "2026-12-24T08:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9032",
    "local": "Interlagos de Itaúna, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5200681787890551891.jpeg"
    ],
    "n_midias": 13,
-   "url": "",
+   "url": "https://www.instagram.com/p/DhVDxOLjun2/",
    "rede": "instagram",
    "id": 476943831
   },
@@ -10668,14 +10668,14 @@
    "dateTime": "2026-12-24T08:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4631682890373701433.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4059178857746070394",
    "rede": "instagram",
    "id": 476983259
   },
@@ -10683,14 +10683,14 @@
    "dateTime": "2026-12-24T09:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8668",
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-7392963258868095739.jpeg"
    ],
    "n_midias": 11,
-   "url": "",
+   "url": "https://www.instagram.com/p/DhVKO9cGrct/",
    "rede": "instagram",
    "id": 476944046
   },
@@ -10698,14 +10698,14 @@
    "dateTime": "2026-12-24T10:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9936, MU7982, MU9996, MU9708",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1633454026240076118.jpeg"
    ],
    "n_midias": 7,
-   "url": "",
+   "url": "https://www.instagram.com/p/DhVRVnSFPKv/",
    "rede": "instagram",
    "id": 476965841
   },
@@ -10713,14 +10713,14 @@
    "dateTime": "2026-12-24T10:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9936, MU7982, MU9996, MU9708",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11966314182471368458.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7722856421376675080",
    "rede": "tiktok",
    "id": 476965987
   },
@@ -10728,14 +10728,14 @@
    "dateTime": "2026-12-24T11:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU6378",
    "local": "Mansões, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3442581495484494130.jpeg"
    ],
    "n_midias": 13,
-   "url": "",
+   "url": "https://www.instagram.com/p/DhVX_KnIC3z/",
    "rede": "instagram",
    "id": 476944468
   },
@@ -10743,7 +10743,7 @@
    "dateTime": "2026-12-24T11:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU6378",
    "local": "Mansões, Barra da Tijuca",
    "midias": [
