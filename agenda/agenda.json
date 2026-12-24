@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T16:47",
+ "gerado_em": "2026-12-24T17:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11253,6 +11253,20 @@
    "url": "",
    "rede": "tiktok",
    "id": 480381487
+  },
+  {
+   "dateTime": "2026-12-25T11:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9953",
+   "local": "Vivendas do Sol, Recreio dos Bandeirantes",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-14297940102344931953.jpeg"
+   ],
+   "n_midias": 13,
+   "url": "",
+   "rede": "instagram"
   },
   {
    "dateTime": "2026-12-25T12:00",
