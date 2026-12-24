@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T19:47",
+ "gerado_em": "2026-12-24T20:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -10998,42 +10998,42 @@
    "dateTime": "2026-12-24T20:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU50823",
    "local": "Residencial Ibiza",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-18254937331049106028.jpeg"
    ],
    "n_midias": 13,
-   "url": "",
+   "url": "https://www.instagram.com/p/DhWWDBFDM5W/",
    "rede": "instagram"
   },
   {
    "dateTime": "2026-12-24T20:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU50823",
    "local": "Residencial Ibiza",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-15765071405225374810.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723010752054873350",
    "rede": "tiktok"
   },
   {
    "dateTime": "2026-12-24T20:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-7581872983570909428.mp4"
    ],
    "n_midias": 1,
-   "url": "",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4059541306177170013",
    "rede": "instagram"
   },
   {
