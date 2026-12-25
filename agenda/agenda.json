@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T19:47",
+ "gerado_em": "2026-12-25T20:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11523,7 +11523,7 @@
    "dateTime": "2026-12-25T20:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7691",
    "local": "Mandala, Barra da Tijuca",
    "midias": [
@@ -11532,13 +11532,14 @@
    "n_midias": 12,
    "rede": "instagram",
    "uuid": "4578635535255029784",
-   "id": 480385805
+   "id": 480385805,
+   "url": "https://www.instagram.com/p/DhY6bVsj9HI/"
   },
   {
    "dateTime": "2026-12-25T20:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU7691",
    "local": "Mandala, Barra da Tijuca",
    "midias": [
@@ -11553,7 +11554,7 @@
    "dateTime": "2026-12-25T20:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": null,
    "midias": [
@@ -11562,7 +11563,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "uuid": "5670105459257066459",
-   "id": 480387484
+   "id": 480387484,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4060266017958787999"
   },
   {
    "dateTime": "2026-12-25T21:00",
