@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T13:47",
+ "gerado_em": "2026-12-25T14:52",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11362,14 +11362,14 @@
    "dateTime": "2026-12-25T14:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9945",
    "local": "Pontal das Américas, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1441695857506108143.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
+   "url": "https://www.instagram.com/p/DhYSG-YJcCY/",
    "rede": "instagram",
    "uuid": "8357139636144590788",
    "id": 480382897
@@ -11378,7 +11378,7 @@
    "dateTime": "2026-12-25T14:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU9945",
    "local": "Pontal das Américas, Recreio dos Bandeirantes",
    "midias": [
