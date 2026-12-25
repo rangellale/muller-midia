@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T11:47",
+ "gerado_em": "2026-12-25T12:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11283,7 +11283,7 @@
    "tipo": "POST",
    "rede": "instagram",
    "codigo": "MU306971",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "Orla da Barra da Tijuca",
    "midias": [
@@ -11291,14 +11291,15 @@
    ],
    "n_midias": 12,
    "id": 480381789,
-   "uuid": "1127719128398515578"
+   "uuid": "1127719128398515578",
+   "url": "https://www.instagram.com/p/DhYEEhwjgOJ/"
   },
   {
    "dateTime": "2026-12-25T12:05",
    "tipo": "POST",
    "rede": "tiktok",
    "codigo": "MU306971",
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "draft": false,
    "local": "Orla da Barra da Tijuca",
    "midias": [
