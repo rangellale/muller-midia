@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T08:47",
+ "gerado_em": "2026-12-25T09:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11218,14 +11218,14 @@
    "dateTime": "2026-12-25T09:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU307029",
    "local": "Lanai Pontal Oceânico, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-8001255490953850238.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "https://www.instagram.com/p/DhXu7sHmO6f/",
    "rede": "instagram",
    "uuid": "570661776910533597",
    "id": 480380839
