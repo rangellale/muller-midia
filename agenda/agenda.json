@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T17:47",
+ "gerado_em": "2026-12-25T18:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11394,7 +11394,7 @@
    "dateTime": "2026-12-25T15:05",
    "tipo": "POST",
    "draft": false,
-   "status": "AWAITING_CONFIRMATION",
+   "status": "PUBLISHED",
    "codigo": "MU9477",
    "local": "Santa Mônica Jardins, Barra da Tijuca",
    "midias": [
@@ -11403,7 +11403,8 @@
    "n_midias": 1,
    "rede": "tiktok",
    "uuid": "4797146349974867225",
-   "id": 481483650
+   "id": 481483650,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723305112449404181"
   },
   {
    "dateTime": "2026-12-25T15:40",
@@ -11451,13 +11452,14 @@
    "n_midias": 1,
    "rede": "tiktok",
    "uuid": "-5002683901284759152",
-   "id": 481483722
+   "id": 481483722,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723335180726913030"
   },
   {
    "dateTime": "2026-12-25T18:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU6560",
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [
@@ -11466,13 +11468,14 @@
    "n_midias": 12,
    "rede": "instagram",
    "uuid": "8733731673759960149",
-   "id": 481482223
+   "id": 481482223,
+   "url": "https://www.instagram.com/p/DhYs2dSDK2X/"
   },
   {
    "dateTime": "2026-12-25T18:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": null,
    "midias": [
@@ -11481,7 +11484,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "uuid": "1247471705989664158",
-   "id": 480387446
+   "id": 480387446,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4060198101481459266"
   },
   {
    "dateTime": "2026-12-25T19:00",
