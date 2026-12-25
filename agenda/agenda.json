@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T18:47",
+ "gerado_em": "2026-12-25T19:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11452,8 +11452,7 @@
    "n_midias": 1,
    "rede": "tiktok",
    "uuid": "-5002683901284759152",
-   "id": 481483722,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723335180726913030"
+   "id": 481483722
   },
   {
    "dateTime": "2026-12-25T18:00",
@@ -11491,7 +11490,7 @@
    "dateTime": "2026-12-25T19:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9600",
    "local": "Maramar, Recreio dos Bandeirantes",
    "midias": [
@@ -11500,13 +11499,14 @@
    "n_midias": 12,
    "rede": "instagram",
    "uuid": "-6507034058428888717",
-   "id": 480385215
+   "id": 480385215,
+   "url": "https://www.instagram.com/p/DhYztweln7q/"
   },
   {
    "dateTime": "2026-12-25T19:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU9600",
    "local": "Maramar, Recreio dos Bandeirantes",
    "midias": [
