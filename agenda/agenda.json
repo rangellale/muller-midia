@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T09:47",
+ "gerado_em": "2026-12-25T10:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11234,14 +11234,14 @@
    "dateTime": "2026-12-25T10:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8817",
    "local": "Villaggio Felicitá, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4827337594963141964.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "https://www.instagram.com/p/DhX1_tEjihp/",
    "rede": "instagram",
    "uuid": "-2321088606344232684",
    "id": 480381357
@@ -11250,7 +11250,7 @@
    "dateTime": "2026-12-25T10:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU8817",
    "local": "Villaggio Felicitá, Barra da Tijuca",
    "midias": [
