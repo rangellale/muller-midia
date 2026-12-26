@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T17:47",
+ "gerado_em": "2026-12-26T18:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -12003,7 +12003,7 @@
    "tipo": "POST",
    "rede": "instagram",
    "codigo": "MU8921",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "Sagrada Família, Recreio dos Bandeirantes",
    "midias": [
@@ -12011,14 +12011,15 @@
    ],
    "n_midias": 11,
    "id": 480393731,
-   "uuid": "6130552541360113072"
+   "uuid": "6130552541360113072",
+   "url": "https://www.instagram.com/p/DhbRcqdpWJR/"
   },
   {
    "dateTime": "2026-12-26T18:15",
    "tipo": "STORY",
    "rede": "instagram",
    "codigo": null,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": null,
    "midias": [
@@ -12026,7 +12027,8 @@
    ],
    "n_midias": 1,
    "id": 480395898,
-   "uuid": "-112949155764551271"
+   "uuid": "-112949155764551271",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4060922661444005717"
   },
   {
    "dateTime": "2026-12-26T19:00",
