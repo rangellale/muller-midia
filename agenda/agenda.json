@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T10:47",
+ "gerado_em": "2026-12-26T11:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11780,7 +11780,7 @@
    "tipo": "POST",
    "rede": "tiktok",
    "codigo": "MU306994",
-   "status": "AWAITING_CONFIRMATION",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "Royal Blue, Barra da Tijuca",
    "midias": [
@@ -11788,14 +11788,15 @@
    ],
    "n_midias": 1,
    "id": 486575263,
-   "uuid": "7130513088857262558"
+   "uuid": "7130513088857262558",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723598157581503764"
   },
   {
    "dateTime": "2026-12-26T11:00",
    "tipo": "POST",
    "rede": "instagram",
    "codigo": "MU9799",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "Village Marapendi, Barra da Tijuca",
    "midias": [
@@ -11803,7 +11804,8 @@
    ],
    "n_midias": 12,
    "id": 480390902,
-   "uuid": "7261612254090249237"
+   "uuid": "7261612254090249237",
+   "url": "https://www.instagram.com/p/DhahtNbEcaR/"
   },
   {
    "dateTime": "2026-12-26T12:00",
