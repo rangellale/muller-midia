@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T12:47",
+ "gerado_em": "2026-12-26T13:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11843,7 +11843,7 @@
    "tipo": "POST",
    "rede": "instagram",
    "codigo": "MU9680",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "Tangarás Recreio",
    "midias": [
@@ -11851,14 +11851,15 @@
    ],
    "n_midias": 9,
    "id": 480391703,
-   "uuid": "3511218937173198849"
+   "uuid": "3511218937173198849",
+   "url": "https://www.instagram.com/p/DhavWcFJSNy/"
   },
   {
    "dateTime": "2026-12-26T13:05",
    "tipo": "POST",
    "rede": "tiktok",
    "codigo": "MU9680",
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "draft": false,
    "local": "Tangarás Recreio",
    "midias": [
@@ -11873,7 +11874,7 @@
    "tipo": "STORY",
    "rede": "instagram",
    "codigo": null,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": null,
    "midias": [
@@ -11881,7 +11882,8 @@
    ],
    "n_midias": 1,
    "id": 480395832,
-   "uuid": "-1548351723673532514"
+   "uuid": "-1548351723673532514",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4060779618612137740"
   },
   {
    "dateTime": "2026-12-26T14:00",
