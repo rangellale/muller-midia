@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T11:47",
+ "gerado_em": "2026-12-26T12:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11812,7 +11812,7 @@
    "tipo": "POST",
    "rede": "instagram",
    "codigo": "MU40890",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "Atlântico Golf",
    "midias": [
@@ -11820,14 +11820,15 @@
    ],
    "n_midias": 12,
    "id": 480391183,
-   "uuid": "5370284129201309965"
+   "uuid": "5370284129201309965",
+   "url": "https://www.instagram.com/p/Dhao7RHjT3d/"
   },
   {
    "dateTime": "2026-12-26T12:05",
    "tipo": "POST",
    "rede": "tiktok",
    "codigo": "MU40890",
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "draft": false,
    "local": "Atlântico Golf",
    "midias": [
