@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T16:47",
+ "gerado_em": "2026-12-26T17:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11940,7 +11940,7 @@
    "tipo": "POST",
    "rede": "tiktok",
    "codigo": "MU50771",
-   "status": "AWAITING_CONFIRMATION",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "Península, Barra da Tijuca",
    "midias": [
@@ -11948,7 +11948,8 @@
    ],
    "n_midias": 1,
    "id": 486575283,
-   "uuid": "8345530487555509621"
+   "uuid": "8345530487555509621",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723676201943895303"
   },
   {
    "dateTime": "2026-12-26T16:00",
@@ -11971,7 +11972,7 @@
    "tipo": "POST",
    "rede": "instagram",
    "codigo": "MU40887",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "On the Ocean, Recreio dos Bandeirantes",
    "midias": [
@@ -11979,14 +11980,15 @@
    ],
    "n_midias": 13,
    "id": 480393328,
-   "uuid": "-8015731541673950437"
+   "uuid": "-8015731541673950437",
+   "url": "https://www.instagram.com/p/DhbK1yCjzub/"
   },
   {
    "dateTime": "2026-12-26T17:05",
    "tipo": "POST",
    "rede": "tiktok",
    "codigo": "MU40887",
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "draft": false,
    "local": "On the Ocean, Recreio dos Bandeirantes",
    "midias": [
