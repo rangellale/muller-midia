@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T13:47",
+ "gerado_em": "2026-12-26T14:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11890,7 +11890,7 @@
    "tipo": "POST",
    "rede": "instagram",
    "codigo": "MU7505",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "Crystal Lake, Barra da Tijuca",
    "midias": [
@@ -11898,14 +11898,15 @@
    ],
    "n_midias": 12,
    "id": 480392139,
-   "uuid": "1627881447616496405"
+   "uuid": "1627881447616496405",
+   "url": "https://www.instagram.com/p/Dha2up7JTv2/"
   },
   {
    "dateTime": "2026-12-26T14:05",
    "tipo": "POST",
    "rede": "tiktok",
    "codigo": "MU7505",
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "draft": false,
    "local": "Crystal Lake, Barra da Tijuca",
    "midias": [
@@ -11913,7 +11914,8 @@
    ],
    "n_midias": 1,
    "id": 480392240,
-   "uuid": "8541091543344563432"
+   "uuid": "8541091543344563432",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723661284650076168"
   },
   {
    "dateTime": "2026-12-26T15:00",
