@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T20:47",
+ "gerado_em": "2026-12-26T07:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11458,1735 +11458,1711 @@
   {
    "dateTime": "2026-12-25T18:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
+   "rede": "instagram",
    "codigo": "MU6560",
+   "status": "PUBLISHED",
+   "draft": false,
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2727738354678509557.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram",
-   "uuid": "8733731673759960149",
    "id": 481482223,
+   "uuid": "8733731673759960149",
    "url": "https://www.instagram.com/p/DhYs2dSDK2X/"
   },
   {
    "dateTime": "2026-12-25T18:15",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PUBLISHED",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-10521216889116495698.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram",
-   "uuid": "1247471705989664158",
    "id": 480387446,
+   "uuid": "1247471705989664158",
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4060198101481459266"
   },
   {
    "dateTime": "2026-12-25T19:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
+   "rede": "instagram",
    "codigo": "MU9600",
+   "status": "PUBLISHED",
+   "draft": false,
    "local": "Maramar, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17639521965288316837.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram",
-   "uuid": "-6507034058428888717",
    "id": 480385215,
+   "uuid": "-6507034058428888717",
    "url": "https://www.instagram.com/p/DhYztweln7q/"
   },
   {
    "dateTime": "2026-12-25T19:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "AWAITING_CONFIRMATION",
+   "rede": "tiktok",
    "codigo": "MU9600",
+   "status": "PUBLISHED",
+   "draft": false,
    "local": "Maramar, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2865718606754972567.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "-1076005260970342128",
    "id": 480385330,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723365981502310421"
+   "uuid": "-1076005260970342128",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723366112896879873"
   },
   {
    "dateTime": "2026-12-25T20:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PUBLISHED",
+   "rede": "instagram",
    "codigo": "MU7691",
+   "status": "PUBLISHED",
+   "draft": false,
    "local": "Mandala, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5232900467306739968.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram",
-   "uuid": "4578635535255029784",
    "id": 480385805,
+   "uuid": "4578635535255029784",
    "url": "https://www.instagram.com/p/DhY6bVsj9HI/"
   },
   {
    "dateTime": "2026-12-25T20:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "AWAITING_CONFIRMATION",
+   "rede": "tiktok",
    "codigo": "MU7691",
+   "status": "PUBLISHED",
+   "draft": false,
    "local": "Mandala, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14781576236115086312.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
+   "id": 480385901,
    "uuid": "-2565380514706273353",
-   "id": 480385901
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723381705482210612"
   },
   {
    "dateTime": "2026-12-25T20:30",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PUBLISHED",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PUBLISHED",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13190769157561720158.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram",
-   "uuid": "5670105459257066459",
    "id": 480387484,
+   "uuid": "5670105459257066459",
    "url": "https://www.instagram.com/stories/mullerimoveis.rj/4060266017958787999"
   },
   {
    "dateTime": "2026-12-25T21:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU7636",
+   "status": "PUBLISHED",
+   "draft": false,
    "local": "Crystal Lake, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14478909399668382573.jpeg"
    ],
    "n_midias": 13,
-   "rede": "instagram",
+   "id": 480386245,
    "uuid": "-7599879857544936268",
-   "id": 480386245
+   "url": "https://www.instagram.com/p/DhZBT7pDTIb/"
   },
   {
    "dateTime": "2026-12-25T21:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU7636",
+   "status": "PUBLISHED",
+   "draft": false,
    "local": "Crystal Lake, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12019540293871786840.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
+   "id": 480386364,
    "uuid": "3158939281551147869",
-   "id": 480386364
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723397081142004998"
   },
   {
    "dateTime": "2026-12-25T22:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU7166",
+   "status": "PUBLISHED",
+   "draft": false,
    "local": "Verdes e Mar, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17047745601489511480.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram",
+   "id": 481481755,
    "uuid": "4641125126581668822",
-   "id": 481481755
+   "url": "https://www.instagram.com/p/DhZIQneH1GZ/"
   },
   {
    "dateTime": "2026-12-25T22:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9832",
+   "status": "PUBLISHED",
+   "draft": false,
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12984609114643421000.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
+   "id": 481483815,
    "uuid": "-146791420186508486",
-   "id": 481483815
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723412480650677511"
   },
   {
    "dateTime": "2026-12-25T22:30",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PUBLISHED",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17630374760640776637.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram",
+   "id": 480387519,
    "uuid": "523283562076521091",
-   "id": 480387519
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4060326526959475558"
   },
   {
    "dateTime": "2026-12-25T23:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9832",
+   "status": "PUBLISHED",
+   "draft": false,
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-367396150834979798.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram",
+   "id": 481481387,
    "uuid": "-310269271591926279",
-   "id": 481481387
+   "url": "https://www.instagram.com/p/DhZPB7uldci/"
   },
   {
    "dateTime": "2026-12-26T07:30",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PUBLISHED",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12587245152996037053.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram",
+   "id": 480395721,
    "uuid": "530500313769984416",
-   "id": 480395721
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4060598223210172962"
   },
   {
    "dateTime": "2026-12-26T08:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU7781",
+   "status": "PENDING",
+   "draft": false,
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-8566524569787491598.jpeg"
    ],
    "n_midias": 11,
-   "rede": "instagram",
-   "uuid": "1886186789902042684",
-   "id": 480387977
+   "id": 480387977,
+   "uuid": "1886186789902042684"
   },
   {
    "dateTime": "2026-12-26T08:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU7781",
+   "status": "PENDING",
+   "draft": false,
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5763480202839226756.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "-82840172846494204",
-   "id": 480388105
+   "id": 480388105,
+   "uuid": "-82840172846494204"
   },
   {
    "dateTime": "2026-12-26T08:30",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PENDING",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1571209093102788592.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram",
-   "uuid": "5549023003661058762",
-   "id": 480395781
+   "id": 480395781,
+   "uuid": "5549023003661058762"
   },
   {
    "dateTime": "2026-12-26T09:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU306937",
+   "status": "PENDING",
+   "draft": false,
    "local": "Residences Grand Hyatt, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-150421187884005224.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram",
-   "uuid": "-7419842874944371305",
-   "id": 480388496
+   "id": 480388496,
+   "uuid": "-7419842874944371305"
   },
   {
    "dateTime": "2026-12-26T09:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU306937",
+   "status": "PENDING",
+   "draft": false,
    "local": "Residences Grand Hyatt, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-16919644557692682743.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "-7059575822947956199",
-   "id": 480388565
+   "id": 480388565,
+   "uuid": "-7059575822947956199"
   },
   {
    "dateTime": "2026-12-26T10:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU306994",
+   "status": "PENDING",
+   "draft": false,
    "local": "Royal Blue, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-18270133198522352253.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram",
-   "uuid": "-8094221232849206832",
-   "id": 480390538
+   "id": 480390538,
+   "uuid": "-8094221232849206832"
   },
   {
    "dateTime": "2026-12-26T10:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU306994",
+   "status": "PENDING",
+   "draft": false,
    "local": "Royal Blue, Barra da Tijuca",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-919220858509362511.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-11172096191185570834.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "7130513088857262558",
-   "id": 480390658
+   "id": 486575263,
+   "uuid": "7130513088857262558"
   },
   {
    "dateTime": "2026-12-26T11:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9799",
+   "status": "PENDING",
+   "draft": false,
    "local": "Village Marapendi, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2028499594113124299.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram",
-   "uuid": "7261612254090249237",
-   "id": 480390902
+   "id": 480390902,
+   "uuid": "7261612254090249237"
   },
   {
    "dateTime": "2026-12-26T12:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU40890",
+   "status": "PENDING",
+   "draft": false,
    "local": "Atlântico Golf",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4007347973454378018.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram",
-   "uuid": "5370284129201309965",
-   "id": 480391183
+   "id": 480391183,
+   "uuid": "5370284129201309965"
   },
   {
    "dateTime": "2026-12-26T12:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU40890",
+   "status": "PENDING",
+   "draft": false,
    "local": "Atlântico Golf",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13210293403560483087.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "8711810835823346587",
-   "id": 480391285
+   "id": 480391285,
+   "uuid": "8711810835823346587"
   },
   {
    "dateTime": "2026-12-26T13:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9680",
+   "status": "PENDING",
+   "draft": false,
    "local": "Tangarás Recreio",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9151819879926360496.jpeg"
    ],
    "n_midias": 9,
-   "rede": "instagram",
-   "uuid": "3511218937173198849",
-   "id": 480391703
+   "id": 480391703,
+   "uuid": "3511218937173198849"
   },
   {
    "dateTime": "2026-12-26T13:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9680",
+   "status": "PENDING",
+   "draft": false,
    "local": "Tangarás Recreio",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-10032988680221244605.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "6374628823210675142",
-   "id": 480391807
+   "id": 480391807,
+   "uuid": "6374628823210675142"
   },
   {
    "dateTime": "2026-12-26T13:30",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PENDING",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-7625452657340914604.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram",
-   "uuid": "-1548351723673532514",
-   "id": 480395832
+   "id": 480395832,
+   "uuid": "-1548351723673532514"
   },
   {
    "dateTime": "2026-12-26T14:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU7505",
+   "status": "PENDING",
+   "draft": false,
    "local": "Crystal Lake, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11606425429572772189.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram",
-   "uuid": "1627881447616496405",
-   "id": 480392139
+   "id": 480392139,
+   "uuid": "1627881447616496405"
   },
   {
    "dateTime": "2026-12-26T14:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU7505",
+   "status": "PENDING",
+   "draft": false,
    "local": "Crystal Lake, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3168957191309440164.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "8541091543344563432",
-   "id": 480392240
+   "id": 480392240,
+   "uuid": "8541091543344563432"
   },
   {
    "dateTime": "2026-12-26T15:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU50771",
+   "status": "PENDING",
+   "draft": false,
    "local": "Península, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-18126451192767174883.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram",
-   "uuid": "6798735390630496927",
-   "id": 480392521
+   "id": 480392521,
+   "uuid": "6798735390630496927"
   },
   {
    "dateTime": "2026-12-26T15:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU50771",
+   "status": "PENDING",
+   "draft": false,
    "local": "Península, Barra da Tijuca",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-1978846546577075900.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-7459510667733468147.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "8345530487555509621",
-   "id": 480392610
+   "id": 486575283,
+   "uuid": "8345530487555509621"
   },
   {
    "dateTime": "2026-12-26T16:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9902",
+   "status": "PENDING",
+   "draft": false,
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13341013839970933449.jpeg"
    ],
    "n_midias": 10,
-   "rede": "instagram",
-   "uuid": "4677132454472533529",
-   "id": 480393014
+   "id": 480393014,
+   "uuid": "4677132454472533529"
   },
   {
    "dateTime": "2026-12-26T17:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU40887",
+   "status": "PENDING",
+   "draft": false,
    "local": "On the Ocean, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4003058351170612153.jpeg"
    ],
    "n_midias": 13,
-   "rede": "instagram",
-   "uuid": "-8015731541673950437",
-   "id": 480393328
+   "id": 480393328,
+   "uuid": "-8015731541673950437"
   },
   {
    "dateTime": "2026-12-26T17:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU40887",
+   "status": "PENDING",
+   "draft": false,
    "local": "On the Ocean, Recreio dos Bandeirantes",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-17183876167289901744.mp4"
+    "https://static.metricool.com/planner/202612/7250391-file-13076656054855895258.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "7681882827561913100",
-   "id": 480393442
+   "id": 486575336,
+   "uuid": "7681882827561913100"
   },
   {
    "dateTime": "2026-12-26T18:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU8921",
+   "status": "PENDING",
+   "draft": false,
    "local": "Sagrada Família, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5535923080711718234.jpeg"
    ],
    "n_midias": 11,
-   "rede": "instagram",
-   "uuid": "6130552541360113072",
-   "id": 480393731
+   "id": 480393731,
+   "uuid": "6130552541360113072"
   },
   {
    "dateTime": "2026-12-26T18:15",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PENDING",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13937542616510506680.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram",
-   "uuid": "-112949155764551271",
-   "id": 480395898
+   "id": 480395898,
+   "uuid": "-112949155764551271"
   },
   {
    "dateTime": "2026-12-26T19:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU40886",
+   "status": "PENDING",
+   "draft": false,
    "local": "Majestic",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-540325512029343684.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram",
-   "uuid": "-406954854999242249",
-   "id": 480394298
+   "id": 480394298,
+   "uuid": "-406954854999242249"
   },
   {
    "dateTime": "2026-12-26T19:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU40886",
+   "status": "PENDING",
+   "draft": false,
    "local": "Majestic",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17628169436974024238.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "-4560499419920971074",
-   "id": 480394374
+   "id": 480394374,
+   "uuid": "-4560499419920971074"
   },
   {
    "dateTime": "2026-12-26T20:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9901",
+   "status": "PENDING",
+   "draft": false,
    "local": "Enjoy, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-15478824918287686426.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram",
-   "uuid": "-9092689125321061287",
-   "id": 480394645
+   "id": 480394645,
+   "uuid": "-9092689125321061287"
   },
   {
    "dateTime": "2026-12-26T20:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9901",
+   "status": "PENDING",
+   "draft": false,
    "local": "Enjoy, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5825240239188349436.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "6632750845818128533",
-   "id": 480394716
+   "id": 480394716,
+   "uuid": "6632750845818128533"
   },
   {
    "dateTime": "2026-12-26T20:30",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PENDING",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14532458801274396455.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram",
-   "uuid": "8361241703030280184",
-   "id": 480395957
+   "id": 480395957,
+   "uuid": "8361241703030280184"
   },
   {
    "dateTime": "2026-12-26T21:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9223",
+   "status": "PENDING",
+   "draft": false,
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-8808468712149640080.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram",
-   "uuid": "5257532956076558811",
-   "id": 480395038
+   "id": 480395038,
+   "uuid": "5257532956076558811"
   },
   {
    "dateTime": "2026-12-26T21:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9223",
+   "status": "PENDING",
+   "draft": false,
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-6605710228655802669.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "8379866391081273551",
-   "id": 480395191
+   "id": 480395191,
+   "uuid": "8379866391081273551"
   },
   {
    "dateTime": "2026-12-26T22:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU81193",
+   "status": "PENDING",
+   "draft": false,
    "local": "Villa Blanca II, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-295127564025956902.jpeg"
    ],
    "n_midias": 3,
-   "rede": "instagram",
-   "uuid": "-7437355323001975200",
-   "id": 480395374
+   "id": 480395374,
+   "uuid": "-7437355323001975200"
   },
   {
    "dateTime": "2026-12-26T22:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU81193",
+   "status": "PENDING",
+   "draft": false,
    "local": "Villa Blanca II, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5954358759732932073.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "-3775196295948186023",
-   "id": 480395474
+   "id": 480395474,
+   "uuid": "-3775196295948186023"
   },
   {
    "dateTime": "2026-12-26T22:30",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PENDING",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11304841373426091420.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram",
-   "uuid": "2251765255751814680",
-   "id": 480396033
+   "id": 480396033,
+   "uuid": "2251765255751814680"
   },
   {
    "dateTime": "2026-12-27T07:30",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PENDING",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-6955294433433033052.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram",
-   "uuid": "728627439926003909",
-   "id": 482660097
+   "id": 482660097,
+   "uuid": "728627439926003909"
   },
   {
    "dateTime": "2026-12-27T08:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9911",
+   "status": "PENDING",
+   "draft": false,
    "local": "Quality III, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11246002160768603936.jpeg"
    ],
    "n_midias": 11,
-   "rede": "instagram",
-   "uuid": "8739960672636846408",
-   "id": 482545871
+   "id": 482545871,
+   "uuid": "8739960672636846408"
   },
   {
    "dateTime": "2026-12-27T08:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9911",
+   "status": "PENDING",
+   "draft": false,
    "local": "Quality III, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9744431252060940540.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "-6174379020238434619",
-   "id": 482564572
+   "id": 482564572,
+   "uuid": "-6174379020238434619"
   },
   {
    "dateTime": "2026-12-27T08:30",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PENDING",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-8092808120370569185.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram",
-   "uuid": "9148446660686466907",
-   "id": 482660151
+   "id": 482660151,
+   "uuid": "9148446660686466907"
   },
   {
    "dateTime": "2026-12-27T09:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9848",
+   "status": "PENDING",
+   "draft": false,
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2267449772423952423.jpeg"
    ],
    "n_midias": 13,
-   "rede": "instagram",
-   "uuid": "-417562676537768156",
-   "id": 482546457
+   "id": 482546457,
+   "uuid": "-417562676537768156"
   },
   {
    "dateTime": "2026-12-27T09:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9848",
+   "status": "PENDING",
+   "draft": false,
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-10852074708203480605.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "3868577452673417657",
-   "id": 482564802
+   "id": 482564802,
+   "uuid": "3868577452673417657"
   },
   {
    "dateTime": "2026-12-27T10:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU8075",
+   "status": "PENDING",
+   "draft": false,
    "local": "Quintas do Pontal, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9815523309503143425.jpeg"
    ],
    "n_midias": 11,
-   "rede": "instagram",
-   "uuid": "9156539082379906743",
-   "id": 482571891
+   "id": 482571891,
+   "uuid": "9156539082379906743"
   },
   {
    "dateTime": "2026-12-27T11:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9523",
+   "status": "PENDING",
+   "draft": false,
    "local": "Porto dos Cabritos, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3989077942944436389.jpeg"
    ],
    "n_midias": 11,
-   "rede": "instagram",
-   "uuid": "-4401623861196864610",
-   "id": 482572184
+   "id": 482572184,
+   "uuid": "-4401623861196864610"
   },
   {
    "dateTime": "2026-12-27T11:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9523",
+   "status": "PENDING",
+   "draft": false,
    "local": "Porto dos Cabritos, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-16908858886672984307.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "-6517891897808240105",
-   "id": 482574689
+   "id": 482574689,
+   "uuid": "-6517891897808240105"
   },
   {
    "dateTime": "2026-12-27T12:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU7231",
+   "status": "PENDING",
+   "draft": false,
    "local": "Jardim do Itanhangá, Itanhangá",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9256261207040477800.jpeg"
    ],
    "n_midias": 15,
-   "rede": "instagram",
-   "uuid": "-3404457684795047813",
-   "id": 482572582
+   "id": 482572582,
+   "uuid": "-3404457684795047813"
   },
   {
    "dateTime": "2026-12-27T12:10",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU7231",
+   "status": "PENDING",
+   "draft": false,
    "local": "Jardim do Itanhangá, Itanhangá",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-16855540227242215708.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "1894535515197687856",
-   "id": 482575068
+   "id": 482575068,
+   "uuid": "1894535515197687856"
   },
   {
    "dateTime": "2026-12-27T13:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU8812",
+   "status": "PENDING",
+   "draft": false,
    "local": "Blue Houses, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12869091939706950033.jpeg"
    ],
    "n_midias": 11,
-   "rede": "instagram",
-   "uuid": "-6423267817392618716",
-   "id": 482548032
+   "id": 482548032,
+   "uuid": "-6423267817392618716"
   },
   {
    "dateTime": "2026-12-27T13:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU8812",
+   "status": "PENDING",
+   "draft": false,
    "local": "Blue Houses, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1653371332564579154.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "-6390687925609804331",
-   "id": 482565256
+   "id": 482565256,
+   "uuid": "-6390687925609804331"
   },
   {
    "dateTime": "2026-12-27T13:30",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PENDING",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-8657196043422348637.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram",
-   "uuid": "-5265424690103303732",
-   "id": 482677561
+   "id": 482677561,
+   "uuid": "-5265424690103303732"
   },
   {
    "dateTime": "2026-12-27T14:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU7857",
+   "status": "PENDING",
+   "draft": false,
    "local": "Mansões, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-6128521186334983788.jpeg"
    ],
    "n_midias": 13,
-   "rede": "instagram",
-   "uuid": "-1932870718732155697",
-   "id": 482548867
+   "id": 482548867,
+   "uuid": "-1932870718732155697"
   },
   {
    "dateTime": "2026-12-27T14:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU7857",
+   "status": "PENDING",
+   "draft": false,
    "local": "Mansões, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4073289897381374832.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "6652225840880699258",
-   "id": 482565503
+   "id": 482565503,
+   "uuid": "6652225840880699258"
   },
   {
    "dateTime": "2026-12-27T15:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU7961",
+   "status": "PENDING",
+   "draft": false,
    "local": "Santa Monica Residências, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9800583736711396236.jpeg"
    ],
    "n_midias": 12,
-   "rede": "instagram",
-   "uuid": "-2315625117857857142",
-   "id": 482573223
+   "id": 482573223,
+   "uuid": "-2315625117857857142"
   },
   {
    "dateTime": "2026-12-27T16:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9513",
+   "status": "PENDING",
+   "draft": false,
    "local": "Del Lago, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14634045533902468192.jpeg"
    ],
    "n_midias": 13,
-   "rede": "instagram",
-   "uuid": "8309071559270744723",
-   "id": 482573576
+   "id": 482573576,
+   "uuid": "8309071559270744723"
   },
   {
    "dateTime": "2026-12-27T16:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9513",
+   "status": "PENDING",
+   "draft": false,
    "local": "Del Lago, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12765759481657729329.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "7483666060048682144",
-   "id": 482574806
+   "id": 482574806,
+   "uuid": "7483666060048682144"
   },
   {
    "dateTime": "2026-12-27T17:00",
    "tipo": "POST",
-   "draft": true,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU7131",
+   "status": "PENDING",
+   "draft": true,
    "local": "Joá, Rio de Janeiro",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14345834612502163430.jpeg"
    ],
    "n_midias": 13,
-   "rede": "instagram",
-   "uuid": "-8395644186739064304",
-   "id": 483184880
+   "id": 483184880,
+   "uuid": "-8395644186739064304"
   },
   {
    "dateTime": "2026-12-27T17:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9967",
+   "status": "PENDING",
+   "draft": false,
    "local": "Blue Houses, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-18039589010413176248.jpeg"
    ],
    "n_midias": 13,
-   "rede": "instagram",
-   "uuid": "-4225847318829511634",
-   "id": 483194957
+   "id": 483194957,
+   "uuid": "-4225847318829511634"
   },
   {
    "dateTime": "2026-12-27T17:05",
    "tipo": "POST",
-   "draft": true,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU7131",
+   "status": "PENDING",
+   "draft": true,
    "local": "Joá, Rio de Janeiro",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3915660498076829147.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "-9113537540076058516",
-   "id": 483184908
+   "id": 483184908,
+   "uuid": "-9113537540076058516"
   },
   {
    "dateTime": "2026-12-27T17:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9967",
+   "status": "PENDING",
+   "draft": false,
    "local": "Blue Houses, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3004634272719271876.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "-1222090836469264956",
-   "id": 483195062
+   "id": 483195062,
+   "uuid": "-1222090836469264956"
   },
   {
    "dateTime": "2026-12-27T18:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9714",
+   "status": "PENDING",
+   "draft": false,
    "local": "Bothanica Nature, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1715924949109443009.jpeg"
    ],
    "n_midias": 11,
-   "rede": "instagram",
-   "uuid": "-3758335670128979973",
-   "id": 482551175
+   "id": 482551175,
+   "uuid": "-3758335670128979973"
   },
   {
    "dateTime": "2026-12-27T18:15",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PENDING",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-15393905578104673497.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram",
-   "uuid": "6357150198684271574",
-   "id": 482677636
+   "id": 482677636,
+   "uuid": "6357150198684271574"
   },
   {
    "dateTime": "2026-12-27T19:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9371",
+   "status": "PENDING",
+   "draft": false,
    "local": "Alphaville, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2191411206745325128.jpeg"
    ],
    "n_midias": 13,
-   "rede": "instagram",
-   "uuid": "-4387708494477637792",
-   "id": 482551900
+   "id": 482551900,
+   "uuid": "-4387708494477637792"
   },
   {
    "dateTime": "2026-12-27T19:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9371",
+   "status": "PENDING",
+   "draft": false,
    "local": "Alphaville, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4068701164098539417.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "923156850350377999",
-   "id": 482566348
+   "id": 482566348,
+   "uuid": "923156850350377999"
   },
   {
    "dateTime": "2026-12-27T20:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU8219",
+   "status": "PENDING",
+   "draft": false,
    "local": "Park Palace, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-15020605221923640324.jpeg"
    ],
    "n_midias": 10,
-   "rede": "instagram",
-   "uuid": "-342975275995410766",
-   "id": 482573836
+   "id": 482573836,
+   "uuid": "-342975275995410766"
   },
   {
    "dateTime": "2026-12-27T20:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU8219",
+   "status": "PENDING",
+   "draft": false,
    "local": "Park Palace, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-10697047965546445601.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "4960186636127192817",
-   "id": 482574908
+   "id": 482574908,
+   "uuid": "4960186636127192817"
   },
   {
    "dateTime": "2026-12-27T20:30",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PENDING",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12066500092179502581.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram",
-   "uuid": "-6531895727134913032",
-   "id": 482677707
+   "id": 482677707,
+   "uuid": "-6531895727134913032"
   },
   {
    "dateTime": "2026-12-27T21:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9907",
+   "status": "PENDING",
+   "draft": false,
    "local": "Maramar, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3525013146664168011.jpeg"
    ],
    "n_midias": 13,
-   "rede": "instagram",
-   "uuid": "-8015388894122653547",
-   "id": 482574472
+   "id": 482574472,
+   "uuid": "-8015388894122653547"
   },
   {
    "dateTime": "2026-12-27T21:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9907",
+   "status": "PENDING",
+   "draft": false,
    "local": "Maramar, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4396368235721948244.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "-569826925575911575",
-   "id": 482575269
+   "id": 482575269,
+   "uuid": "-569826925575911575"
   },
   {
    "dateTime": "2026-12-27T22:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU7394",
+   "status": "PENDING",
+   "draft": false,
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3534490059929695459.jpeg"
    ],
    "n_midias": 13,
-   "rede": "instagram",
-   "uuid": "5821975813097146414",
-   "id": 483402950
+   "id": 483402950,
+   "uuid": "5821975813097146414"
   },
   {
    "dateTime": "2026-12-27T22:10",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU7394",
+   "status": "PENDING",
+   "draft": false,
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-6672134803870638558.mp4"
    ],
    "n_midias": 1,
-   "rede": "tiktok",
-   "uuid": "-2389403871519814280",
-   "id": 483403200
+   "id": 483403200,
+   "uuid": "-2389403871519814280"
   },
   {
    "dateTime": "2026-12-27T22:30",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PENDING",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-16846481289979677424.mp4"
    ],
    "n_midias": 1,
-   "rede": "instagram",
-   "uuid": "-5353477131564266874",
-   "id": 483403273
+   "id": 483403273,
+   "uuid": "-5353477131564266874"
   },
   {
    "dateTime": "2026-12-28T07:30",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU7749",
-   "local": null,
+   "status": "PENDING",
+   "draft": false,
+   "local": "Santa Monica Jardins, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-18267304248199553207.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "547709245426058018",
-   "id": 482986095
+   "id": 482986095,
+   "uuid": "547709245426058018"
   },
   {
    "dateTime": "2026-12-28T08:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9537",
+   "status": "PENDING",
+   "draft": false,
    "local": "Crystal Lake, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1327850140857584057.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "-3370980837203491858",
-   "id": 482784521
+   "id": 482784521,
+   "uuid": "-3370980837203491858"
   },
   {
    "dateTime": "2026-12-28T08:30",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU8038",
-   "local": null,
+   "status": "PENDING",
+   "draft": false,
+   "local": "Alphaville, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-15368924196517542376.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "1068228793456936902",
-   "id": 482986134
+   "id": 482986134,
+   "uuid": "1068228793456936902"
   },
   {
    "dateTime": "2026-12-28T09:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU51023",
+   "status": "PENDING",
+   "draft": false,
    "local": "Gleba A, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-18437451750615461700.jpeg"
    ],
    "n_midias": 13,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "-1322310871298061110",
-   "id": 482785072
+   "id": 482785072,
+   "uuid": "-1322310871298061110"
   },
   {
    "dateTime": "2026-12-28T10:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU7874",
+   "status": "PENDING",
+   "draft": false,
    "local": "Jardins de Maria, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13431947386199321537.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "687184909957876888",
-   "id": 482785620
+   "id": 482785620,
+   "uuid": "687184909957876888"
   },
   {
    "dateTime": "2026-12-28T10:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU7874",
+   "status": "PENDING",
+   "draft": false,
    "local": "Jardins de Maria, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-10839719824203056320.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "tiktok",
-   "uuid": "6073414340516990516",
-   "id": 482790992
+   "id": 482790992,
+   "uuid": "6073414340516990516"
   },
   {
    "dateTime": "2026-12-28T11:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU8551",
+   "status": "PENDING",
+   "draft": false,
    "local": "Art Life, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5065571989296891693.jpeg"
    ],
    "n_midias": 13,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "-699285882985037442",
-   "id": 482786178
+   "id": 482786178,
+   "uuid": "-699285882985037442"
   },
   {
    "dateTime": "2026-12-28T12:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9479",
+   "status": "PENDING",
+   "draft": false,
    "local": "Quintas do Rio, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-1216745380757582710.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "2348187080139293563",
-   "id": 482786671
+   "id": 482786671,
+   "uuid": "2348187080139293563"
   },
   {
    "dateTime": "2026-12-28T12:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9479",
+   "status": "PENDING",
+   "draft": false,
    "local": "Quintas do Rio, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9878581542992207396.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "tiktok",
-   "uuid": "7497849667536243656",
-   "id": 482791123
+   "id": 482791123,
+   "uuid": "7497849667536243656"
   },
   {
    "dateTime": "2026-12-28T13:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU6216",
+   "status": "PENDING",
+   "draft": false,
    "local": "São Conrado, Rio de Janeiro",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-15125913644484893153.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "6496450245650368984",
-   "id": 482787206
+   "id": 482787206,
+   "uuid": "6496450245650368984"
   },
   {
    "dateTime": "2026-12-28T13:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU6216",
+   "status": "PENDING",
+   "draft": false,
    "local": "São Conrado, Rio de Janeiro",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13785947252882968317.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "tiktok",
-   "uuid": "-4361325693812519007",
-   "id": 482791457
+   "id": 482791457,
+   "uuid": "-4361325693812519007"
   },
   {
    "dateTime": "2026-12-28T13:30",
    "tipo": "STORY",
-   "draft": false,
+   "rede": "instagram",
+   "codigo": null,
    "status": "PENDING",
-   "codigo": "MU9938",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14025825596212600202.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "-7114949237584409913",
-   "id": 483403315
+   "id": 483403315,
+   "uuid": "-7114949237584409913"
   },
   {
    "dateTime": "2026-12-28T14:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU6957",
+   "status": "PENDING",
+   "draft": false,
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12306093631215216447.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "-6294703614758403746",
-   "id": 482787806
+   "id": 482787806,
+   "uuid": "-6294703614758403746"
   },
   {
    "dateTime": "2026-12-28T14:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU6957",
+   "status": "PENDING",
+   "draft": false,
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-10888763927351528646.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "tiktok",
-   "uuid": "5599011857595584501",
-   "id": 482791588
+   "id": 482791588,
+   "uuid": "5599011857595584501"
   },
   {
    "dateTime": "2026-12-28T15:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9604",
+   "status": "PENDING",
+   "draft": false,
    "local": "Malibu, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-16806188955173898240.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "-2702899670655874409",
-   "id": 482788309
+   "id": 482788309,
+   "uuid": "-2702899670655874409"
   },
   {
    "dateTime": "2026-12-28T15:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9604",
+   "status": "PENDING",
+   "draft": false,
    "local": "Malibu, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11690579760793423182.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "tiktok",
-   "uuid": "6012662313970322903",
-   "id": 482791703
+   "id": 482791703,
+   "uuid": "6012662313970322903"
   },
   {
    "dateTime": "2026-12-28T16:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU8076",
+   "status": "PENDING",
+   "draft": false,
    "local": "Jardins Barra Bonita, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-6426358170574729307.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "-8397066593959394202",
-   "id": 482788813
+   "id": 482788813,
+   "uuid": "-8397066593959394202"
   },
   {
    "dateTime": "2026-12-28T16:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU8076",
+   "status": "PENDING",
+   "draft": false,
    "local": "Jardins Barra Bonita, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4891186198438064269.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "tiktok",
-   "uuid": "-6750644401941821419",
-   "id": 482791980
+   "id": 482791980,
+   "uuid": "-6750644401941821419"
   },
   {
    "dateTime": "2026-12-28T17:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9828",
+   "status": "PENDING",
+   "draft": false,
    "local": "Green Place, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-7058628637400988154.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "7050824648400717857",
-   "id": 482789235
+   "id": 482789235,
+   "uuid": "7050824648400717857"
   },
   {
    "dateTime": "2026-12-28T17:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9828",
+   "status": "PENDING",
+   "draft": false,
    "local": "Green Place, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3855540836977411731.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "tiktok",
-   "uuid": "-4036653733194676986",
-   "id": 482792102
+   "id": 482792102,
+   "uuid": "-4036653733194676986"
   },
   {
    "dateTime": "2026-12-28T18:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9810",
+   "status": "PENDING",
+   "draft": false,
    "local": "Alphaville, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4529834952024716079.jpeg"
    ],
    "n_midias": 13,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "2542492298124870726",
-   "id": 482789765
+   "id": 482789765,
+   "uuid": "2542492298124870726"
   },
   {
    "dateTime": "2026-12-28T18:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9810",
+   "status": "PENDING",
+   "draft": false,
    "local": "Alphaville, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14494344514815162436.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "tiktok",
-   "uuid": "6821845721340855230",
-   "id": 482792256
+   "id": 482792256,
+   "uuid": "6821845721340855230"
   },
   {
    "dateTime": "2026-12-28T18:15",
    "tipo": "STORY",
-   "draft": false,
+   "rede": "instagram",
+   "codigo": null,
    "status": "PENDING",
-   "codigo": "MU9990",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4526481462770259150.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "9034054529408321162",
-   "id": 483403351
+   "id": 483403351,
+   "uuid": "9034054529408321162"
   },
   {
    "dateTime": "2026-12-28T19:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU7740",
+   "status": "PENDING",
+   "draft": false,
    "local": "Barra de Guaratiba, Rio de Janeiro",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-3890605482808345758.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "-5393390844302113151",
-   "id": 482790230
+   "id": 482790230,
+   "uuid": "-5393390844302113151"
   },
   {
    "dateTime": "2026-12-28T19:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU7740",
+   "status": "PENDING",
+   "draft": false,
    "local": "Barra de Guaratiba, Rio de Janeiro",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17041723607479121511.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "tiktok",
-   "uuid": "-5590611173441518875",
-   "id": 482792414
+   "id": 482792414,
+   "uuid": "-5590611173441518875"
   },
   {
    "dateTime": "2026-12-28T20:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9666",
+   "status": "PENDING",
+   "draft": false,
    "local": "Tangarás Recreio",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-10731268003558853004.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "509682730842540611",
-   "id": 482790673
+   "id": 482790673,
+   "uuid": "509682730842540611"
   },
   {
    "dateTime": "2026-12-28T20:05",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": "MU9666",
+   "status": "PENDING",
+   "draft": false,
    "local": "Tangarás Recreio",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13471380758951814671.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "tiktok",
-   "uuid": "4101232295069828336",
-   "id": 482792566
+   "id": 482792566,
+   "uuid": "4101232295069828336"
   },
   {
    "dateTime": "2026-12-28T20:30",
    "tipo": "STORY",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PENDING",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5400466722701656419.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "3533529936513026373",
-   "id": 482986183
+   "id": 482986183,
+   "uuid": "3533529936513026373"
   },
   {
    "dateTime": "2026-12-28T21:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": null,
+   "status": "PENDING",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14621900847528087922.jpeg"
    ],
    "n_midias": 7,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "8196269292398395850",
-   "id": 477341374
+   "id": 477341374,
+   "uuid": "8196269292398395850"
   },
   {
    "dateTime": "2026-12-28T21:10",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "tiktok",
    "codigo": null,
+   "status": "PENDING",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14101104403133209785.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "tiktok",
-   "uuid": "-4868942173840391145",
-   "id": 477341457
+   "id": 477341457,
+   "uuid": "-4868942173840391145"
   },
   {
    "dateTime": "2026-12-28T22:00",
    "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
+   "rede": "instagram",
    "codigo": "MU9083",
+   "status": "PENDING",
+   "draft": false,
    "local": "Parque das Palmeiras, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9607783431393130355.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "3988079768394156443",
-   "id": 483403139
+   "id": 483403139,
+   "uuid": "3988079768394156443"
   },
   {
    "dateTime": "2026-12-28T22:30",
    "tipo": "STORY",
-   "draft": false,
+   "rede": "instagram",
+   "codigo": null,
    "status": "PENDING",
-   "codigo": "MU7987",
+   "draft": false,
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17807187340216127689.mp4"
    ],
    "n_midias": 1,
-   "url": null,
-   "rede": "instagram",
-   "uuid": "8260484091804536686",
-   "id": 483403396
+   "id": 483403396,
+   "uuid": "8260484091804536686"
   },
   {
    "dateTime": "2026-12-29T13:00",
