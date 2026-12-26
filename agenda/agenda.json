@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T18:47",
+ "gerado_em": "2026-12-26T19:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -12035,7 +12035,7 @@
    "tipo": "POST",
    "rede": "instagram",
    "codigo": "MU40886",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "Majestic",
    "midias": [
@@ -12043,14 +12043,15 @@
    ],
    "n_midias": 12,
    "id": 480394298,
-   "uuid": "-406954854999242249"
+   "uuid": "-406954854999242249",
+   "url": "https://www.instagram.com/p/DhbYTp9HnKn/"
   },
   {
    "dateTime": "2026-12-26T19:05",
    "tipo": "POST",
    "rede": "tiktok",
    "codigo": "MU40886",
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "draft": false,
    "local": "Majestic",
    "midias": [
