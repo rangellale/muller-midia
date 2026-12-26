@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T07:47",
+ "gerado_em": "2026-12-26T08:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11684,7 +11684,7 @@
    "tipo": "POST",
    "rede": "instagram",
    "codigo": "MU7781",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [
@@ -11692,14 +11692,15 @@
    ],
    "n_midias": 11,
    "id": 480387977,
-   "uuid": "1886186789902042684"
+   "uuid": "1886186789902042684",
+   "url": "https://www.instagram.com/p/DhaM2Uin4NT/"
   },
   {
    "dateTime": "2026-12-26T08:05",
    "tipo": "POST",
    "rede": "tiktok",
    "codigo": "MU7781",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [
@@ -11707,14 +11708,15 @@
    ],
    "n_midias": 1,
    "id": 480388105,
-   "uuid": "-82840172846494204"
+   "uuid": "-82840172846494204",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723567256382246152"
   },
   {
    "dateTime": "2026-12-26T08:30",
    "tipo": "STORY",
    "rede": "instagram",
    "codigo": null,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": null,
    "midias": [
@@ -11722,7 +11724,8 @@
    ],
    "n_midias": 1,
    "id": 480395781,
-   "uuid": "5549023003661058762"
+   "uuid": "5549023003661058762",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4060628547558322597"
   },
   {
    "dateTime": "2026-12-26T09:00",
