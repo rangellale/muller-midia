@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T09:47",
+ "gerado_em": "2026-12-26T10:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11764,7 +11764,7 @@
    "tipo": "POST",
    "rede": "instagram",
    "codigo": "MU306994",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "Royal Blue, Barra da Tijuca",
    "midias": [
@@ -11772,14 +11772,15 @@
    ],
    "n_midias": 12,
    "id": 480390538,
-   "uuid": "-8094221232849206832"
+   "uuid": "-8094221232849206832",
+   "url": "https://www.instagram.com/p/DhaamYOlZU_/"
   },
   {
    "dateTime": "2026-12-26T10:05",
    "tipo": "POST",
    "rede": "tiktok",
    "codigo": "MU306994",
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "draft": false,
    "local": "Royal Blue, Barra da Tijuca",
    "midias": [
