@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T08:47",
+ "gerado_em": "2026-12-26T09:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -11732,7 +11732,7 @@
    "tipo": "POST",
    "rede": "instagram",
    "codigo": "MU306937",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "Residences Grand Hyatt, Barra da Tijuca",
    "midias": [
@@ -11740,14 +11740,15 @@
    ],
    "n_midias": 12,
    "id": 480388496,
-   "uuid": "-7419842874944371305"
+   "uuid": "-7419842874944371305",
+   "url": "https://www.instagram.com/p/DhaT6LHGJMc/"
   },
   {
    "dateTime": "2026-12-26T09:05",
    "tipo": "POST",
    "rede": "tiktok",
    "codigo": "MU306937",
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "draft": false,
    "local": "Residences Grand Hyatt, Barra da Tijuca",
    "midias": [
@@ -11755,7 +11756,8 @@
    ],
    "n_midias": 1,
    "id": 480388565,
-   "uuid": "-7059575822947956199"
+   "uuid": "-7059575822947956199",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723582681384078644"
   },
   {
    "dateTime": "2026-12-26T10:00",
