@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T14:47",
+ "gerado_em": "2026-12-27T15:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -12434,14 +12434,14 @@
    "dateTime": "2026-12-27T14:05",
    "tipo": "POST",
    "draft": false,
-   "status": "AWAITING_CONFIRMATION",
+   "status": "PUBLISHED",
    "codigo": "MU7857",
    "local": "Mansões, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4073289897381374832.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7724032685810683154",
    "rede": "tiktok",
    "id": 482565503,
    "uuid": "6652225840880699258"
@@ -12450,14 +12450,14 @@
    "dateTime": "2026-12-27T15:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7961",
    "local": "Santa Monica Residências, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9800583736711396236.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "https://www.instagram.com/p/DhdiSzpnjxI/",
    "rede": "instagram",
    "id": 482573223,
    "uuid": "-2315625117857857142"
