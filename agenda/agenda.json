@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T12:47",
+ "gerado_em": "2026-12-27T13:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -12370,7 +12370,7 @@
    "dateTime": "2026-12-27T13:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8812",
    "local": "Blue Houses, Barra da Tijuca",
    "midias": [
@@ -12379,13 +12379,14 @@
    "n_midias": 11,
    "rede": "instagram",
    "id": 482548032,
-   "uuid": "-6423267817392618716"
+   "uuid": "-6423267817392618716",
+   "url": "https://www.instagram.com/p/DhdUep0HuQ8/"
   },
   {
    "dateTime": "2026-12-27T13:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8812",
    "local": "Blue Houses, Barra da Tijuca",
    "midias": [
@@ -12394,13 +12395,14 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 482565256,
-   "uuid": "-6390687925609804331"
+   "uuid": "-6390687925609804331",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7724016412012104981"
   },
   {
    "dateTime": "2026-12-27T13:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -12409,7 +12411,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 482677561,
-   "uuid": "-5265424690103303732"
+   "uuid": "-5265424690103303732",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4061504132042924515"
   },
   {
    "dateTime": "2026-12-27T14:00",
@@ -12716,7 +12719,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU8513",
+   "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-16846481289979677424.mp4"
@@ -12731,7 +12734,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU7749",
+   "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-18267304248199553207.mp4"
@@ -12761,7 +12764,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU8038",
+   "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-15368924196517542376.mp4"
@@ -12896,7 +12899,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU9938",
+   "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14025825596212600202.mp4"
@@ -13061,7 +13064,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU9990",
+   "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4526481462770259150.mp4"
@@ -13196,7 +13199,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU7987",
+   "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17807187340216127689.mp4"
