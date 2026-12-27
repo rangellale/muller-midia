@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T07:47",
+ "gerado_em": "2026-12-27T08:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -12210,7 +12210,7 @@
    "dateTime": "2026-12-27T08:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9911",
    "local": "Quality III, Recreio dos Bandeirantes",
    "midias": [
@@ -12219,13 +12219,14 @@
    "n_midias": 11,
    "rede": "instagram",
    "id": 482545871,
-   "uuid": "8739960672636846408"
+   "uuid": "8739960672636846408",
+   "url": "https://www.instagram.com/p/DhcyAN_nvbs/"
   },
   {
    "dateTime": "2026-12-27T08:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9911",
    "local": "Quality III, Recreio dos Bandeirantes",
    "midias": [
@@ -12234,13 +12235,14 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 482564572,
-   "uuid": "-6174379020238434619"
+   "uuid": "-6174379020238434619",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723938540354161940"
   },
   {
    "dateTime": "2026-12-27T08:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": null,
    "local": null,
    "midias": [
@@ -12249,7 +12251,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 482660151,
-   "uuid": "9148446660686466907"
+   "uuid": "9148446660686466907",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4061353914982895753"
   },
   {
    "dateTime": "2026-12-27T09:00",
