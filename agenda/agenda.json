@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T10:47",
+ "gerado_em": "2026-12-27T12:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -12306,7 +12306,7 @@
    "dateTime": "2026-12-27T11:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9523",
    "local": "Porto dos Cabritos, Barra da Tijuca",
    "midias": [
@@ -12315,13 +12315,14 @@
    "n_midias": 11,
    "rede": "instagram",
    "id": 482572184,
-   "uuid": "-4401623861196864610"
+   "uuid": "-4401623861196864610",
+   "url": "https://www.instagram.com/p/DhdGhfMnvMB/"
   },
   {
    "dateTime": "2026-12-27T11:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9523",
    "local": "Porto dos Cabritos, Barra da Tijuca",
    "midias": [
@@ -12330,13 +12331,14 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 482574689,
-   "uuid": "-6517891897808240105"
+   "uuid": "-6517891897808240105",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7723984774737431829"
   },
   {
    "dateTime": "2026-12-27T12:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7231",
    "local": "Jardim do Itanhangá, Itanhangá",
    "midias": [
@@ -12345,13 +12347,14 @@
    "n_midias": 15,
    "rede": "instagram",
    "id": 482572582,
-   "uuid": "-3404457684795047813"
+   "uuid": "-3404457684795047813",
+   "url": "https://www.instagram.com/p/DhdNpmpHmzz/"
   },
   {
    "dateTime": "2026-12-27T12:10",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7231",
    "local": "Jardim do Itanhangá, Itanhangá",
    "midias": [
@@ -12360,7 +12363,8 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 482575068,
-   "uuid": "1894535515197687856"
+   "uuid": "1894535515197687856",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7724001449008450817"
   },
   {
    "dateTime": "2026-12-27T13:00",
