@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T14:47",
+ "gerado_em": "2026-12-28T16:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -12962,14 +12962,14 @@
    "dateTime": "2026-12-28T14:05",
    "tipo": "POST",
    "draft": false,
-   "status": "AWAITING_CONFIRMATION",
+   "status": "PUBLISHED",
    "codigo": "MU6957",
    "local": "Vivendas do Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-10888763927351528646.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7724404435392597269",
    "rede": "tiktok",
    "id": 482791588,
    "uuid": "5599011857595584501"
@@ -12978,14 +12978,14 @@
    "dateTime": "2026-12-28T15:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9604",
    "local": "Malibu, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-16806188955173898240.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "https://www.instagram.com/p/DhgHEicmLMC/",
    "rede": "instagram",
    "id": 482788309,
    "uuid": "-2702899670655874409"
@@ -12994,7 +12994,7 @@
    "dateTime": "2026-12-28T15:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU9604",
    "local": "Malibu, Barra da Tijuca",
    "midias": [
@@ -13010,14 +13010,14 @@
    "dateTime": "2026-12-28T16:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8076",
    "local": "Jardins Barra Bonita, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-6426358170574729307.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "https://www.instagram.com/p/DhgN5WMGKgX/",
    "rede": "instagram",
    "id": 482788813,
    "uuid": "-8397066593959394202"
@@ -13026,7 +13026,7 @@
    "dateTime": "2026-12-28T16:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU8076",
    "local": "Jardins Barra Bonita, Recreio dos Bandeirantes",
    "midias": [
@@ -13187,7 +13187,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11726400033998640889.mp4"
@@ -13203,7 +13203,7 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14621900847528087922.jpeg"
@@ -13219,7 +13219,7 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14101104403133209785.mp4"
@@ -13411,7 +13411,7 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9186570013830860668.jpeg"
@@ -13427,7 +13427,7 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-200813111659330797.mp4"
@@ -13443,7 +13443,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9389504838157734569.mp4"
@@ -13619,7 +13619,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4654763251349227886.mp4"
@@ -13699,7 +13699,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14087672311874827986.mp4"
@@ -13779,7 +13779,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-224540958066660640.mp4"
@@ -13843,7 +13843,7 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-7812384076875231226.jpeg"
@@ -13955,7 +13955,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9601982347399458592.mp4"
@@ -14131,7 +14131,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-7475806033810176840.mp4"
@@ -14211,7 +14211,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-10588287580824014128.mp4"
@@ -14291,7 +14291,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-6317906001134283362.mp4"
@@ -14307,12 +14307,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9814947722958495417.mp4"
    ],
    "n_midias": 1,
+   "url": null,
    "rede": "instagram",
    "id": 490164658,
    "uuid": "7849999622897352747"
@@ -14328,6 +14329,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-4314380085065729243.jpeg"
    ],
    "n_midias": 12,
+   "url": null,
    "rede": "instagram",
    "id": 490113370,
    "uuid": "-1132914460314091384"
@@ -14337,12 +14339,13 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-7286781846425523907.mp4"
    ],
    "n_midias": 1,
+   "url": null,
    "rede": "instagram",
    "id": 490164876,
    "uuid": "9175581691602357293"
@@ -14358,6 +14361,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-13482729290611928248.jpeg"
    ],
    "n_midias": 9,
+   "url": null,
    "rede": "instagram",
    "id": 490113830,
    "uuid": "-7903943609656326042"
@@ -14373,6 +14377,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-1942463345948500637.jpeg"
    ],
    "n_midias": 13,
+   "url": null,
    "rede": "instagram",
    "id": 471507962,
    "uuid": "-8402930810487026498"
@@ -14388,6 +14393,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-7096615444453226538.mp4"
    ],
    "n_midias": 1,
+   "url": null,
    "rede": "tiktok",
    "id": 488125188,
    "uuid": "2097779324401042792"
@@ -14403,6 +14409,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-6667124350651554932.jpeg"
    ],
    "n_midias": 12,
+   "url": null,
    "rede": "instagram",
    "id": 490114324,
    "uuid": "-8940324130328132702"
@@ -14418,6 +14425,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-10888422380939824109.mp4"
    ],
    "n_midias": 1,
+   "url": null,
    "rede": "tiktok",
    "id": 490148575,
    "uuid": "-3268473313268973433"
@@ -14475,7 +14483,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11334483209030382101.mp4"
@@ -14651,7 +14659,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17932660330913671044.mp4"
@@ -14731,7 +14739,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-589431083567700190.mp4"
@@ -14811,7 +14819,7 @@
    "tipo": "STORY",
    "draft": false,
    "status": "PENDING",
-   "codigo": null,
+   "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11551698000874845365.mp4"
