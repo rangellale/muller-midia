@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T19:47",
+ "gerado_em": "2026-12-29T07:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -13283,7 +13283,7 @@
    "dateTime": "2026-12-28T20:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9666",
    "local": "Tangarás Recreio",
    "midias": [
@@ -13300,7 +13300,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-14038954140515715417.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dhgo9okngTx/",
    "rede": "instagram",
    "id": 482790673,
    "uuid": "509682730842540611"
@@ -13309,14 +13309,14 @@
    "dateTime": "2026-12-28T20:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9666",
    "local": "Tangarás Recreio",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13471380758951814671.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7724495217113435444",
    "rede": "tiktok",
    "id": 482792566,
    "uuid": "4101232295069828336"
@@ -13325,14 +13325,14 @@
    "dateTime": "2026-12-28T20:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-11726400033998640889.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4062440756714247412",
    "rede": "instagram",
    "id": 489980012,
    "uuid": "3533529936513026373"
@@ -13341,7 +13341,7 @@
    "dateTime": "2026-12-28T21:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": null,
    "midias": [
@@ -13354,7 +13354,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-14325013326788392310.jpeg"
    ],
    "n_midias": 7,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dhgv7pqHly2/",
    "rede": "instagram",
    "id": 477341374,
    "uuid": "8196269292398395850"
@@ -13363,14 +13363,14 @@
    "dateTime": "2026-12-28T21:10",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14101104403133209785.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7724511661591137543",
    "rede": "tiktok",
    "id": 477341457,
    "uuid": "-4868942173840391145"
@@ -13379,7 +13379,7 @@
    "dateTime": "2026-12-28T22:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9083",
    "local": "Parque das Palmeiras, Recreio dos Bandeirantes",
    "midias": [
@@ -13395,7 +13395,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-13015961839935952521.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dhg2g9pHny3/",
    "rede": "instagram",
    "id": 483403139,
    "uuid": "3988079768394156443"
@@ -13404,14 +13404,14 @@
    "dateTime": "2026-12-28T22:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7987",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12858329051471619679.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4062500723840535168",
    "rede": "instagram",
    "id": 489980151,
    "uuid": "8260484091804536686"
@@ -13420,14 +13420,14 @@
    "dateTime": "2026-12-29T07:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9327",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12711167603036946640.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4062772831661814889",
    "rede": "instagram",
    "id": 486698437,
    "uuid": "-2516678831208706174"
@@ -13648,7 +13648,7 @@
    "n_midias": 5,
    "url": null,
    "rede": "instagram",
-   "id": 487012036,
+   "id": 491131704,
    "uuid": "5286718475831821863"
   },
   {
@@ -13664,7 +13664,7 @@
    "n_midias": 1,
    "url": null,
    "rede": "tiktok",
-   "id": 487074831,
+   "id": 491131759,
    "uuid": "-1131583199825476179"
   },
   {
