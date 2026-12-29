@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T17:47",
+ "gerado_em": "2026-12-29T18:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -13848,14 +13848,14 @@
    "dateTime": "2026-12-29T17:05",
    "tipo": "POST",
    "draft": false,
-   "status": "AWAITING_CONFIRMATION",
+   "status": "PUBLISHED",
    "codigo": "MU9856",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-14510019471390729105.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7724819919837089025",
    "rede": "tiktok",
    "id": 486688756,
    "uuid": "2282934328381818085"
@@ -13864,7 +13864,7 @@
    "dateTime": "2026-12-29T18:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9870",
    "local": "Pedra de Itaúna, Barra da Tijuca",
    "midias": [
@@ -13878,7 +13878,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-324760601869285101.jpeg"
    ],
    "n_midias": 8,
-   "url": null,
+   "url": "https://www.instagram.com/p/DhjAOBqGHCr/",
    "rede": "instagram",
    "id": 488124939,
    "uuid": "8469409349898094881"
@@ -13887,7 +13887,7 @@
    "dateTime": "2026-12-29T18:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU9870",
    "local": "Pedra de Itaúna, Barra da Tijuca",
    "midias": [
@@ -13903,14 +13903,14 @@
    "dateTime": "2026-12-29T18:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4654763251349227886.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4063097509426788874",
    "rede": "instagram",
    "id": 486698528,
    "uuid": "2210082818692629855"
@@ -14449,6 +14449,22 @@
    "rede": "tiktok",
    "id": 488116030,
    "uuid": "-340663013463863335"
+  },
+  {
+   "dateTime": "2026-12-30T15:40",
+   "tipo": "REEL",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9682",
+   "local": "Villa Blanca, Recreio dos Bandeirantes",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-1754594351501076228.mp4"
+   ],
+   "n_midias": 1,
+   "url": null,
+   "rede": "instagram",
+   "id": 492968629,
+   "uuid": "5062012558402998096"
   },
   {
    "dateTime": "2026-12-30T16:00",
