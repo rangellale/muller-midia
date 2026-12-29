@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T07:47",
+ "gerado_em": "2026-12-29T09:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -13436,7 +13436,7 @@
    "dateTime": "2026-12-29T08:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7448",
    "local": "Condomínio no Recreio dos Bandeirantes",
    "midias": [
@@ -13455,7 +13455,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-11318013011508466450.jpeg"
    ],
    "n_midias": 13,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dhh7s3Rnriq/",
    "rede": "instagram",
    "id": 486683886,
    "uuid": "3006317236998980962"
@@ -13464,14 +13464,14 @@
    "dateTime": "2026-12-29T08:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9698",
    "local": null,
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-6621918107390746401.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4062803523797136908",
    "rede": "instagram",
    "id": 486698469,
    "uuid": "8895626382988496336"
@@ -13480,7 +13480,7 @@
    "dateTime": "2026-12-29T09:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU6987",
    "local": "Quintas do Pontal, Recreio dos Bandeirantes",
    "midias": [
@@ -13497,7 +13497,7 @@
     "https://static.metricool.com/planner/202612/7250391-file-1704698807880961391.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
+   "url": "https://www.instagram.com/p/DhiCQvanqGR/",
    "rede": "instagram",
    "id": 486684183,
    "uuid": "-2713477458560465024"
