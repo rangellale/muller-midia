@@ -1,0 +1,38 @@
+{
+ "titulo": "Quatro jeitos de ser mansão",
+ "sub": "Barra da Tijuca. Qual tem a sua cara?",
+ "casas": [
+  {
+   "cod": "MU8894",
+   "foto": "/home/user/muller-midia/feed/2026-11-07/MU8894/02_02_foto.jpg",
+   "etiqueta": "COM ELEVADOR",
+   "linha1": "Casa duplex no Malibu · 6 suítes",
+   "local": "Malibu, Barra da Tijuca",
+   "por": "R$ 35.000.000"
+  },
+  {
+   "cod": "MU6665",
+   "foto": "/home/user/muller-midia/feed/2026-11-12/MU6665/04_MU6665_piscina_insta.jpg",
+   "etiqueta": "1.000 M² DE TERRENO",
+   "linha1": "Casa duplex · 4 suítes",
+   "local": "Wimbledon Park, Barra da Tijuca",
+   "por": "R$ 35.000.000"
+  },
+  {
+   "cod": "MU8700",
+   "foto": "/home/user/muller-midia/feed/2026-11-11/MU8700/02_MU8700_piscina03_insta.jpg",
+   "etiqueta": "PISCINA E SAUNA",
+   "linha1": "Casa duplex · 5 suítes",
+   "local": "Alphaville, Barra da Tijuca",
+   "por": "R$ 34.900.000"
+  },
+  {
+   "cod": "MU9480",
+   "foto": "/home/user/muller-midia/segunda_2026-11-30/MU9480/03_fachada-01.jpg",
+   "etiqueta": "PISCINA COM HIDROMASSAGEM",
+   "linha1": "Casa triplex · 5 suítes",
+   "local": "Mansões, Barra da Tijuca",
+   "por": "R$ 27.000.000"
+  }
+ ]
+}
