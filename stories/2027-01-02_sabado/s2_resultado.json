@@ -1,0 +1,16 @@
+{
+ "variantes": {
+  "casa": 1,
+  "1330": 2,
+  "1815": 3
+ },
+ "estilos": {
+  "0830": "tarja",
+  "1330": "editorial",
+  "1815": "etiqueta"
+ },
+ "musicas": {
+  "1330": "mixkit_933",
+  "1815": "mixkit_776"
+ }
+}
