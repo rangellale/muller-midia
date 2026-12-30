@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T13:47",
+ "gerado_em": "2026-12-30T14:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -14225,14 +14225,14 @@
    "dateTime": "2026-12-30T14:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9274",
    "local": "Lagoa Mar Norte, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-8736521230601002371.jpeg"
    ],
    "n_midias": 10,
-   "url": null,
+   "url": "https://www.instagram.com/p/DhlKi3Znl8z/",
    "rede": "instagram",
    "id": 488112765,
    "uuid": "1944724630811395429"
@@ -14241,14 +14241,14 @@
    "dateTime": "2026-12-30T14:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU9274",
    "local": "Lagoa Mar Norte, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2549956693369608207.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7725146813522987028",
    "rede": "tiktok",
    "id": 488115952,
    "uuid": "8132276345972084601"
@@ -15578,6 +15578,52 @@
    "rede": "tiktok",
    "id": 494113169,
    "uuid": "6627138878458972151"
+  },
+  {
+   "dateTime": "2027-01-02T10:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9062",
+   "local": "Del Lago, Barra da Tijuca",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-6164298556519697341.jpeg"
+   ],
+   "n_midias": 13,
+   "url": null,
+   "rede": "instagram",
+   "id": 471505354,
+   "uuid": "1002504988697447934"
+  },
+  {
+   "dateTime": "2027-01-02T10:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9062",
+   "local": "Del Lago, Barra da Tijuca",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-3883083009436753455.jpeg"
+   ],
+   "n_midias": 10,
+   "url": null,
+   "rede": "tiktok",
+   "id": 471505537,
+   "uuid": "8687151653052566174"
+  },
+  {
+   "dateTime": "2027-01-02T10:30",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "",
+   "midias": [],
+   "n_midias": 0,
+   "url": null,
+   "rede": "gmb",
+   "id": 490872132,
+   "uuid": "6150874640317303445"
   }
  ]
 }
