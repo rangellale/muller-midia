@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T15:47",
+ "gerado_em": "2026-12-30T16:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -14241,14 +14241,14 @@
    "dateTime": "2026-12-30T14:05",
    "tipo": "POST",
    "draft": false,
-   "status": "AWAITING_CONFIRMATION",
+   "status": "PUBLISHED",
    "codigo": "MU9274",
    "local": "Lagoa Mar Norte, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2549956693369608207.mp4"
    ],
    "n_midias": 1,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7725146813522987028",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7725146931462311176",
    "rede": "tiktok",
    "id": 488115952,
    "uuid": "8132276345972084601"
@@ -14257,14 +14257,14 @@
    "dateTime": "2026-12-30T15:05",
    "tipo": "POST",
    "draft": false,
-   "status": "AWAITING_CONFIRMATION",
+   "status": "PUBLISHED",
    "codigo": "MU8371",
    "local": "Riviera Del Sol, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12977136977428291508.mp4"
    ],
    "n_midias": 1,
-   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7725161228892538901",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7725161537312214290",
    "rede": "tiktok",
    "id": 488116030,
    "uuid": "-340663013463863335"
@@ -15580,6 +15580,22 @@
    "uuid": "6627138878458972151"
   },
   {
+   "dateTime": "2027-01-02T06:30",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU51011",
+   "local": "Gleba B, Recreio dos Bandeirantes",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-11681498267131864827.jpeg"
+   ],
+   "n_midias": 13,
+   "url": "",
+   "rede": "instagram",
+   "id": 494815422,
+   "uuid": "5806365005969706838"
+  },
+  {
    "dateTime": "2027-01-02T07:30",
    "tipo": "STORY",
    "draft": false,
@@ -15594,6 +15610,38 @@
    "rede": "instagram",
    "id": 494638649,
    "uuid": "3842085559777379866"
+  },
+  {
+   "dateTime": "2027-01-02T08:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU9974",
+   "local": "Riviera Del Sol, Recreio dos Bandeirantes",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-13333273661755675905.jpeg"
+   ],
+   "n_midias": 10,
+   "url": "",
+   "rede": "instagram",
+   "id": 494816076,
+   "uuid": "7384976356075325215"
+  },
+  {
+   "dateTime": "2027-01-02T09:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU40858",
+   "local": "Vistta Laguna, Barra da Tijuca",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-5939420828622124000.jpeg"
+   ],
+   "n_midias": 12,
+   "url": "",
+   "rede": "instagram",
+   "id": 494816656,
+   "uuid": "5314645293672123549"
   },
   {
    "dateTime": "2027-01-02T10:00",
@@ -15640,6 +15688,118 @@
    "rede": "gmb",
    "id": 490872132,
    "uuid": "6150874640317303445"
+  },
+  {
+   "dateTime": "2027-01-02T11:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU306763",
+   "local": "Residences Grand Hyatt, Barra da Tijuca",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-7591084830015393966.jpeg"
+   ],
+   "n_midias": 10,
+   "url": "",
+   "rede": "instagram",
+   "id": 494817150,
+   "uuid": "3049204341354090124"
+  },
+  {
+   "dateTime": "2027-01-02T11:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU306763",
+   "local": "Residences Grand Hyatt, Barra da Tijuca",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-17616465370694808323.mp4"
+   ],
+   "n_midias": 1,
+   "url": "",
+   "rede": "tiktok",
+   "id": 494817290,
+   "uuid": "-44945053266589001"
+  },
+  {
+   "dateTime": "2027-01-02T12:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU50976",
+   "local": "Residencial Life, Recreio dos Bandeirantes",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-8986544586338414191.jpeg"
+   ],
+   "n_midias": 11,
+   "url": "",
+   "rede": "instagram",
+   "id": 494817769,
+   "uuid": "4165040141549979825"
+  },
+  {
+   "dateTime": "2027-01-02T13:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU307013",
+   "local": "Villa del Sol, Recreio dos Bandeirantes",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-15271009011647809077.jpeg"
+   ],
+   "n_midias": 12,
+   "url": "",
+   "rede": "instagram",
+   "id": 494818269,
+   "uuid": "1441975076129359499"
+  },
+  {
+   "dateTime": "2027-01-02T13:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU307013",
+   "local": "Villa del Sol, Recreio dos Bandeirantes",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-1128058964427737530.mp4"
+   ],
+   "n_midias": 1,
+   "url": "",
+   "rede": "tiktok",
+   "id": 494818399,
+   "uuid": "-4709533555013694754"
+  },
+  {
+   "dateTime": "2027-01-02T14:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU50981",
+   "local": "Maui, Recreio dos Bandeirantes",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-2190429838303344373.jpeg"
+   ],
+   "n_midias": 11,
+   "url": "",
+   "rede": "instagram",
+   "id": 494818911,
+   "uuid": "8287234531445197066"
+  },
+  {
+   "dateTime": "2027-01-02T14:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU50981",
+   "local": "Maui, Recreio dos Bandeirantes",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-9062578861731541856.mp4"
+   ],
+   "n_midias": 1,
+   "url": "",
+   "rede": "tiktok",
+   "id": 494819042,
+   "uuid": "9002934738291279621"
   },
   {
    "dateTime": "2027-01-02T15:00",
@@ -15706,6 +15866,38 @@
    "uuid": "7459335686772900975"
   },
   {
+   "dateTime": "2027-01-02T19:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU40698",
+   "local": "Barra Mares, Barra da Tijuca",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-16144580593154483187.jpeg"
+   ],
+   "n_midias": 13,
+   "url": "",
+   "rede": "instagram",
+   "id": 494819552,
+   "uuid": "-7043158793127703640"
+  },
+  {
+   "dateTime": "2027-01-02T19:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU40698",
+   "local": "Barra Mares, Barra da Tijuca",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-7547574236345215174.mp4"
+   ],
+   "n_midias": 1,
+   "url": "",
+   "rede": "tiktok",
+   "id": 494819681,
+   "uuid": "1493026157220810598"
+  },
+  {
    "dateTime": "2027-01-02T20:00",
    "tipo": "POST",
    "draft": false,
@@ -15738,6 +15930,38 @@
    "uuid": "-1403900926867781735"
   },
   {
+   "dateTime": "2027-01-02T21:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU51007",
+   "local": "Reference Life Resort, Recreio dos Bandeirantes",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-12810529983616557199.jpeg"
+   ],
+   "n_midias": 12,
+   "url": "",
+   "rede": "instagram",
+   "id": 494820240,
+   "uuid": "5996056983563945293"
+  },
+  {
+   "dateTime": "2027-01-02T21:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU51007",
+   "local": "Reference Life Resort, Recreio dos Bandeirantes",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-7567982700258320207.mp4"
+   ],
+   "n_midias": 1,
+   "url": "",
+   "rede": "tiktok",
+   "id": 494820374,
+   "uuid": "-1001156585180608500"
+  },
+  {
    "dateTime": "2027-01-02T22:00",
    "tipo": "POST",
    "draft": false,
@@ -15768,6 +15992,38 @@
    "rede": "tiktok",
    "id": 494655631,
    "uuid": "6575126567098794479"
+  },
+  {
+   "dateTime": "2027-01-02T23:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU900169",
+   "local": "Maramar, Recreio dos Bandeirantes",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-1486720305897807295.jpeg"
+   ],
+   "n_midias": 13,
+   "url": "",
+   "rede": "instagram",
+   "id": 494820875,
+   "uuid": "-6832602784123696464"
+  },
+  {
+   "dateTime": "2027-01-02T23:05",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "MU900169",
+   "local": "Maramar, Recreio dos Bandeirantes",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-13836616801760720266.mp4"
+   ],
+   "n_midias": 1,
+   "url": "",
+   "rede": "tiktok",
+   "id": 494821000,
+   "uuid": "955674548700397949"
   }
  ]
 }
