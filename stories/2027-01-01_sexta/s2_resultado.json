@@ -1,0 +1,16 @@
+{
+ "variantes": {
+  "casa": 3,
+  "1330": 1,
+  "1815": 2
+ },
+ "estilos": {
+  "0830": "cinema",
+  "1330": "borda",
+  "1815": "numero"
+ },
+ "musicas": {
+  "1330": "mixkit_893",
+  "1815": "mixkit_1181"
+ }
+}

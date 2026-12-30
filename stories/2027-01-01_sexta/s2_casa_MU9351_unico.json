@@ -1,0 +1,68 @@
+{
+ "cod": "MU9351",
+ "local": "Quintas do Rio, Barra da Tijuca",
+ "partes": [
+  {
+   "foto": "trabalho/MU9351/vic/MU9351_IMG-0869_ft_story.jpg",
+   "kicker": "Capa",
+   "titulo": "900 m² de esquina.",
+   "sub": "Casa triplex no Quintas do Rio, Barra."
+  },
+  {
+   "foto": "trabalho/MU9351/vic/MU9351_IMG-0862_ft_story.jpg",
+   "kicker": "O ambiente",
+   "titulo": "801 m² de casa.",
+   "sub": "6 suítes e 6 vagas."
+  },
+  {
+   "foto": "trabalho/MU9351/vic/MU9351_IMG-0872_ft_story.jpg",
+   "kicker": "O detalhe",
+   "titulo": "Gourmet e sauna.",
+   "sub": "Piscina com hidro e academia."
+  },
+  {
+   "foto": "trabalho/MU9351/vic/MU9351_IMG-0888_ft_story.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 12.000.000",
+   "sub": "Quintas do Rio, Barra da Tijuca.",
+   "destaque": "6 suítes · 801 m² · 6 vagas"
+  },
+  {
+   "foto": "trabalho/MU9351/vic/MU9351_IMG-0869_ft_story.jpg",
+   "kicker": "A visita",
+   "titulo": "Bora visitar?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508"
+  }
+ ],
+ "cenas": [
+  {
+   "foto": "trabalho/MU9351/vic/MU9351_IMG-0869_ft_story.jpg",
+   "parte": 0
+  },
+  {
+   "foto": "trabalho/MU9351/vic/MU9351_IMG-0862_ft_story.jpg",
+   "parte": 1
+  },
+  {
+   "foto": "trabalho/MU9351/vic/MU9351_IMG-0866_ft_story.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU9351/vic/MU9351_IMG-0872_ft_story.jpg",
+   "parte": 2
+  },
+  {
+   "foto": "trabalho/MU9351/vic/MU9351_IMG-0867_ft_story.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU9351/vic/MU9351_IMG-0888_ft_story.jpg",
+   "parte": 3
+  },
+  {
+   "foto": "trabalho/MU9351/vic/MU9351_IMG-0869_ft_story.jpg",
+   "parte": 4
+  }
+ ]
+}
