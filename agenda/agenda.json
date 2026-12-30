@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T07:47",
+ "gerado_em": "2026-12-30T08:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -14051,14 +14051,14 @@
    "dateTime": "2026-12-30T08:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8694",
    "local": "Ministro Lafayette de Andrada, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-7473783755806401800.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dhkge4pG2TX/",
    "rede": "instagram",
    "id": 488111308,
    "uuid": "-7821506747713172937"
@@ -14067,14 +14067,14 @@
    "dateTime": "2026-12-30T08:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8649",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-12460700137046877959.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4063527955640056963",
    "rede": "instagram",
    "id": 488115383,
    "uuid": "-2487178601512154273"
