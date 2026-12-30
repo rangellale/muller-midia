@@ -1,0 +1,43 @@
+{
+ "checagem_web": {
+  "data": "2026-11-29",
+  "itens": [
+   {
+    "tema": "grafia 'Interlagos de Itaúna', Barra da Tijuca, condomínio de casas",
+    "fonte": "quintoandar.com.br/condominio/interlagos-de-itauna-barra-da-tijuca-rio-de-janeiro-d47s4eyjqd; imovelweb/vivareal (anúncios)",
+    "resultado": "confirmado como condomínio de casas na Barra da Tijuca; fonte é portal de anúncio, nao oficial"
+   },
+   {
+    "tema": "Rio Mar, Barra da Tijuca, condomínio de casas",
+    "fonte": "quintoandar.com.br condominio Rio Mar; trovit",
+    "resultado": "confirmado (portais)"
+   },
+   {
+    "tema": "Blue Houses",
+    "fonte": "busca 29/11 nao achou; 26/11 loft.com.br e site da Muller",
+    "resultado": "existe no site da Muller e em anúncios; sem fonte oficial do condomínio"
+   },
+   {
+    "tema": "lado das Américas / depois do Barra Shopping",
+    "fonte": "nenhuma fonte web achada",
+    "resultado": "NAO confirmado; mantido como fala atribuída ao Muller (conhecimento_muller.md linhas 183 e 193)"
+   },
+   {
+    "tema": "mais vendem / parecido com Recreio",
+    "fonte": "Muller (conhecimento_muller.md 175, 193)",
+    "resultado": "opinião dele, sem dado de mercado, dita como 'na visão do Muller'"
+   },
+   {
+    "tema": "história, loteamento, construtora, portaria, quadra, ano",
+    "fonte": "busca sem fonte oficial",
+    "resultado": "NAO usados"
+   },
+   {
+    "tema": "endereco do condomínio",
+    "fonte": "portais divergem (ruas diferentes)",
+    "resultado": "NAO usado (regra 2.8)"
+   }
+  ],
+  "contradicao_internet_x_muller": "nenhuma achada; apenas ausencia de fonte para 'lado das Américas'"
+ }
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "slot": "2026-11-30T07:30:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU7599",
+  "midia": "segunda_2026-11-30/stories/v2_0730_MU7599_bomdia.mp4",
+  "musica": "mixkit_130",
+  "checagens": "C2S ATIVO 29/11 22h (reconferir 30/11 manha) R$ 4.350.000 = pedido; layout b (Bom dia 29/11 foi d); 7 fotos Vic 9:16 ensolaradas, S2 piscina (agua verde) EXCLUIDA, sem sauna/arvore de Natal; sem m2 (ficha 550/680 contradiz descricao); acentos, ultimo quadro e meio conferidos; selo MU e @; sem endereco"
+ },
+ {
+  "slot": "2026-11-30T07:45:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU7599",
+  "midia": "segunda_2026-11-30/stories/v2_0745_MU7599_passeio.mp4",
+  "musica": "mixkit_466",
+  "checagens": "C2S ATIVO 29/11 22h (reconferir 30/11 manha); 5 fotos Vic (gourmet, jantar, sala, suite, cozinha) em ordem diferente do Bom dia; fecho WhatsApp; sem m2 na ficha local; ultimo quadro e meio conferidos; 4.4: feed 16/11 (14 dias) ok"
+ },
+ {
+  "slot": "2026-11-30T08:00:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU9706+MU7171",
+  "midia": "segunda_2026-11-30/stories/v2_0800_MU9706_MU7171_comparativo.mp4",
+  "musica": "mixkit_623",
+  "checagens": "C2S ATIVO 29/11 22h (reconferir 30/11 manha); ambas R$ 5.500.000; 2 fotos Vic de cada (piscina + sala) ensolaradas, troca na metade; pergunta final sem WhatsApp; selo MU por casa; MU9706 sala mostra Papai Noel pequeno ao fundo; MU9706 feed 17/11 (13 dias, Story x feed >= 7 ok)"
+ },
+ {
+  "slot": "2026-11-30T09:30:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU7228",
+  "midia": "segunda_2026-11-30/stories/v2_0930_MU7228_valor.mp4",
+  "musica": "mixkit_1000",
+  "checagens": "C2S ATIVO 29/11 22h (reconferir 30/11 manha) R$ 9.600.000 = pedido; layout d --sem-registro; 6 fotos Vic fim de tarde; S1 conferida contra original 01 do site (mesma piscina/hidro/luminaria); gancho e frase so da ficha; titulo BARRA; selo MU e @"
+ },
+ {
+  "slot": "2026-11-30T13:30:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU7750+MU9946",
+  "midia": "segunda_2026-11-30/stories/v2_1330_MU7750_MU9946_comparativo.mp4",
+  "musica": "mixkit_288",
+  "checagens": "C2S ATIVO 29/11 22h (reconferir 30/11 manha); ambas R$ 3.000.000 (titulo COM R$ 3 MILHOES valido); 2 fotos Vic de cada ensolaradas; MU9946 casa vazia (sem descricao de decoracao); pergunta final sem WhatsApp; selo MU por casa; MU9946 feed 19/11 (11 dias ok)"
+ },
+ {
+  "slot": "2026-11-30T16:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU9257",
+  "midia": "segunda_2026-11-30/stories/v2_1615_MU9257_passeio.mp4",
+  "musica": "mixkit_719",
+  "checagens": "C2S ATIVO 29/11 22h (reconferir 30/11 manha) R$ 12.000.000 = pedido; 5 fotos Vic ensolaradas (piscina, sala, gourmet, jantar, suite); S1 DESCARTADA (carro + asfalto completado, metade do quadro; placa ilegivel/em branco); suites 5 na ficha local (descricao: 1 terreo + 4 no 1o pav; ficha do site diz 4) a confirmar; MU9257 dicas 18/11 (12 dias ok)"
+ },
+ {
+  "slot": "2026-11-30T17:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU8077",
+  "midia": "segunda_2026-11-30/stories/v2_1715_MU8077_valor.mp4",
+  "musica": "mixkit_840",
+  "checagens": "C2S ATIVO 29/11 22h (reconferir 30/11 manha) R$ 1.900.000 = pedido; layout d --sem-registro; 6 fotos Vic fim de tarde (casa habitada); gancho/frase da ficha (5 suites, piscina, area gourmet); selo MU e @; MU8077 dicas 21/11 (9 dias ok)"
+ },
+ {
+  "slot": "2026-11-30T22:30:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU9639",
+  "midia": "segunda_2026-11-30/stories/v2_2230_MU9639_boanoite.mp4",
+  "musica": "mixkit_480",
+  "checagens": "C2S ATIVO 29/11 22h (reconferir 30/11 manha) R$ 5.100.000 = pedido; layout c (Bom dia 30/11 b, Boa noite 29/11 a); 8 fotos Vic fim de tarde; S2 conferida contra original do site (mesma piscina/deck); gancho \"4 suites e uma piscina com prainha: por onde comecar? / Amanha cedo, a resposta.\" -> Bom dia de terca deve responder (ficha: suites com closet, hidromassagem, area gourmet com churrasqueira, edicula)"
+ }
+]

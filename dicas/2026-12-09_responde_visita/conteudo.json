@@ -1,0 +1,33 @@
+{
+ "kicker": "O Muller responde",
+ "pergunta_capa": "Eu já sei o que quero. Por que a visita muda tudo?",
+ "sub": "Três respostas de quem acompanha a escolha de casa no Recreio e na Barra.",
+ "capa_muller": "/home/user/muller-midia/dicas/2026-12-09_responde_visita/capa_story.jpg",
+ "selo": [
+  "/home/user/Automa-o-Muller/config/referencias/muller/take_sep_0530.png",
+  130,
+  430,
+  760,
+  1060
+ ],
+ "itens": [
+  {
+   "pergunta": "Como escolho o condomínio?",
+   "resposta": "Três eixos pesam na escolha: a localização dentro do bairro, a infraestrutura e o lazer, e o tamanho e o estilo da casa. Comece decidindo qual deles não abre mão.",
+   "foto": "/home/user/Automa-o-Muller/trabalho/_d0912/MU7171/MU7171_IMG_5481_insta.jpg"
+  },
+  {
+   "pergunta": "E se eu disser que só quero condomínio com lazer completo?",
+   "resposta": "Muita gente chega com essa frase e acaba comprando em condomínio sem infraestrutura. Por isso vale visitar os dois tipos antes de decidir.",
+   "foto": "/home/user/Automa-o-Muller/trabalho/_d0912/MU7171/MU7171_IMG_5488_insta.jpg"
+  },
+  {
+   "pergunta": "Mudei de ideia no meio da busca. Tem problema?",
+   "resposta": "Não. É normal. O orçamento muda, os filhos mudam a decisão. Tente para cima e para baixo: visite uma casa acima e uma abaixo do que você planejou.",
+   "foto": "/home/user/Automa-o-Muller/trabalho/_d0912/MU7171/MU7171_IMG_5505_insta.jpg"
+  }
+ ],
+ "fecho_muller": "/home/user/Automa-o-Muller/config/referencias/muller/take_port_4475_limpo.png",
+ "fecho_titulo": "Quer ajuda para visitar do jeito certo? Manda esse post pra quem está procurando casa.",
+ "fecho_logo_pos": "direita"
+}

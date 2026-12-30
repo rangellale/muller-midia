@@ -1,0 +1,75 @@
+{
+ "gerado_em": "2026-11-30T15:30-03:00",
+ "stories": [
+  {
+   "slot": "2026-12-01T22:30:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "codigo": "MU9529",
+   "midia": "terca_2026-12-01/stories/2230_boanoite_MU9529.mp4",
+   "musica": "mixkit_184",
+   "layout": "a (boa noite segunda foi c)",
+   "fotos": "Vic 27/11 S1 capa, S2, S4, S5, S6 (S3 descartada: sala repetida de S2)",
+   "gancho": "Quantas suítes|a sua família pede?",
+   "checagens": {
+    "c2s": "ativo R$ 1.800.000 em fila/c2s_ativos.json (30/11 17:36 UTC), reconferir no dia",
+    "repeticao": "checa_repeticao 14 dias: so plano_2026-12-01; nao foi Story em 28/11 (stories_2026-11-28 nao lista MU9529); ultimo uso: feed 16/10",
+    "texto": "442 m2, 4 suites, R$ 1,8 mi, Green Place: ficha scan_site; sem descricao de decoracao"
+   }
+  },
+  {
+   "slot": "2026-12-01T09:15:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "codigo": "-",
+   "midia": "terca_2026-12-01/stories/0915_educativo_compra.mp4",
+   "musica": "mixkit_452",
+   "estilo": "centro",
+   "tema": "Você diz uma coisa. E acaba comprando outra.",
+   "fundos": "MU9494 (Santa Lucia) fotos 9:16 aprovadas Vic",
+   "checagens": {
+    "c2s_fundo": "MU9494 ativo",
+    "repeticao_fundo": "LIVRE 14 dias",
+    "web": "nada a conferir (sem nome, lei ou numero), ver checagem_web.json"
+   }
+  },
+  {
+   "slot": "2026-12-01T14:15:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "codigo": "-",
+   "midia": "terca_2026-12-01/stories/1415_educativo_venda.mp4",
+   "musica": "mixkit_124",
+   "estilo": "painel",
+   "tema": "Seu apartamento pode ser o primeiro passo para a casa.",
+   "fundos": "MU9959 (Del Lago) fotos 9:16 aprovadas Vic",
+   "checagens": {
+    "c2s_fundo": "MU9959 ativo",
+    "repeticao_fundo": "LIVRE 14 dias",
+    "web": "nada a conferir"
+   }
+  },
+  {
+   "slot": "2026-12-01T16:45:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "codigo": "MU9977",
+   "midia": "terca_2026-12-01/stories/1645_aviso_reel_MU9977.mp4",
+   "musica": "mixkit_160",
+   "modelo": "aviso_feed_B 'Tour completo / no Reel.'",
+   "foto": "IMG_3138 Story 9:16 Vic 17/11 (nao ha linha REELS 9:16 de MU9977 na planilha)",
+   "checagens": {
+    "c2s": "ativo R$ 5.490.000 (30/11 17:36 UTC); reconferir no dia"
+   }
+  }
+ ],
+ "capas": {
+  "reel_MU9977_16h30": {
+   "modelo1": "terca_2026-12-01/capas/MU9977_reel_capa_m1.jpg",
+   "modelo2": "terca_2026-12-01/capas/MU9977_reel_capa_m2.jpg",
+   "frame": "primeiro 0,1 s do video 4 motivos (sem legenda queimada, sem caixa de titulo), olhos abertos; logo queimado do rodape coberto pelo degrade (m1) e removido por inpaint (m2)",
+   "titulo": "Recreio dos Bandeirantes",
+   "obs": "Buffer so aceita capa por quadro (thumbnailOffset 2000 ms atual): Ale troca a mao; offset 0-100 ms seria o quadro limpo mas sem texto"
+  }
+ }
+}

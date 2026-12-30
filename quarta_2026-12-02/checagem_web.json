@@ -1,0 +1,41 @@
+{
+ "data": "2026-12-01",
+ "itens": [
+  {
+   "dica": "compra",
+   "afirmacao": "Novo Leblon: casas e apartamentos, marina, balsa, fazendinha",
+   "fonte": "anuncios loft.com.br/home/iuoaxc, wimoveis (casa triplex Novo Leblon), vivareal",
+   "resultado": "confirmado (marina, fazendinha, balsa); 'jet ski' so na fala do Muller, atribuido a ele"
+  },
+  {
+   "dica": "compra",
+   "afirmacao": "Nova Ipanema: clube com parque aquatico, onibus, casas e apartamentos",
+   "fonte": "nestoria.com.br/nova-ipanema, imovelweb, wimoveis",
+   "resultado": "confirmado clube, parque aquatico, onibus, casas e apartamentos; restaurante e balsa so na fala do Muller; shopping a pe: NAO confirmado na web (busca nao trouxe 'New York City Center'), fica atribuido ao Muller e sem nome do shopping"
+  },
+  {
+   "dica": "compra",
+   "afirmacao": "Pedra de Itauna: casas e predios no mesmo condominio, balsa",
+   "fonte": "quintoandar.com.br e anuncios (zapimoveis/imovelweb)",
+   "resultado": "confirmado casas e apartamentos e balsa; nomes de predios internos (Itauna Gold etc.) NAO usados na arte; onibus so na fala do Muller"
+  },
+  {
+   "dica": "venda",
+   "afirmacao": "decoracao no preco e mercado responde outro valor; preco certo e melhor casa da faixa",
+   "fonte": "docs/conhecimento_muller.md linhas 148 e 176 (fala do Muller)",
+   "resultado": "nao se aplica internet (opiniao dele, atribuida); sem numero, lei, nome de rua"
+  },
+  {
+   "dica": "edu 09h15",
+   "afirmacao": "sitio x condominio, quem tem filhos volta para Recreio e Barra",
+   "fonte": "conhecimento_muller.md (audio 16/11, 'tendencia observada, nao dado')",
+   "resultado": "nada a conferir (sem nome de lugar, lei ou numero); dito como o que ele observa"
+  },
+  {
+   "dica": "edu 14h15",
+   "afirmacao": "retrofit por falta de terreno; casa para reformar anunciada como reformada encalha",
+   "fonte": "conhecimento_muller.md linhas 41, 92, 181 (opiniao do Muller)",
+   "resultado": "nada a conferir (sem numeros publicados)"
+  }
+ ]
+}

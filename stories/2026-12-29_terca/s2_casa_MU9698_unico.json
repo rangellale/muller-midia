@@ -1,0 +1,72 @@
+{
+ "cod": "MU9698",
+ "local": "Riviera Del Sol, Recreio dos Bandeirantes",
+ "partes": [
+  {
+   "foto": "trabalho/MU9698/vic_2026-12-25/MU9698_IMG_7974_ft_story.jpg",
+   "kicker": "Riviera Del Sol",
+   "titulo": "6 suítes.",
+   "sub": "Casa triplex no Recreio."
+  },
+  {
+   "foto": "trabalho/MU9698/vic_2026-12-25/MU9698_IMG_8019_ft_story.jpg",
+   "kicker": "O ambiente",
+   "titulo": "Sala ampla e integrada.",
+   "sub": "520 m² de área útil."
+  },
+  {
+   "foto": "trabalho/MU9698/vic_2026-12-25/MU9698_IMG_7974_ft_story.jpg",
+   "kicker": "O detalhe",
+   "titulo": "Piscina com prainha.",
+   "sub": "E sauna com mergulho no lazer."
+  },
+  {
+   "foto": "trabalho/MU9698/vic_2026-12-25/MU9698_IMG_1603_ft_story.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 5.800.000",
+   "sub": "Riviera Del Sol, Recreio.",
+   "destaque": "6 suítes · 400 m² de terreno · 4 vagas"
+  },
+  {
+   "foto": "trabalho/MU9698/vic_2026-12-25/MU9698_IMG_7974_ft_story.jpg",
+   "kicker": "A visita",
+   "titulo": "Quer ver de perto?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508"
+  }
+ ],
+ "cenas": [
+  {
+   "foto": "trabalho/MU9698/vic_2026-12-25/MU9698_IMG_7974_ft_story.jpg",
+   "parte": 0
+  },
+  {
+   "foto": "trabalho/MU9698/vic_2026-12-25/MU9698_IMG_8069_ft_story.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU9698/vic_2026-12-25/MU9698_IMG_8019_ft_story.jpg",
+   "parte": 1
+  },
+  {
+   "foto": "trabalho/MU9698/vic_2026-12-25/MU9698_IMG_8009_ft_story.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU9698/vic_2026-12-25/MU9698_IMG_1557_ft_story.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU9698/vic_2026-12-25/MU9698_IMG_7974_ft_story.jpg",
+   "parte": 2
+  },
+  {
+   "foto": "trabalho/MU9698/vic_2026-12-25/MU9698_IMG_1603_ft_story.jpg",
+   "parte": 3
+  },
+  {
+   "foto": "trabalho/MU9698/vic_2026-12-25/MU9698_IMG_8069_ft_story.jpg",
+   "parte": 4
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "cod": "MU9455",
+ "local": "Rio Mar · Barra da Tijuca",
+ "partes": [
+  {
+   "foto": "trabalho/MU9455/aprovadas/01_MU9455_3826_story.jpg",
+   "kicker": "Capa",
+   "titulo": "400 m² de casa.",
+   "sub": "Triplex no Rio Mar, Barra da Tijuca."
+  },
+  {
+   "foto": "trabalho/MU9455/aprovadas/03_MU9455_3833_story.jpg",
+   "kicker": "O ambiente",
+   "titulo": "4 quartos.",
+   "sub": "Sendo 3 suítes. E 2 vagas."
+  },
+  {
+   "foto": "trabalho/MU9455/aprovadas/04_MU9455_3841_story.jpg",
+   "kicker": "O detalhe",
+   "titulo": "300 m² de terreno.",
+   "sub": "Com piscina, deck de madeira e jardim."
+  },
+  {
+   "foto": "trabalho/MU9455/aprovadas/02_MU9455_3828_story.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 3.500.000",
+   "sub": "Rio Mar, Barra da Tijuca.",
+   "destaque": "3 suítes · 400 m² · 2 vagas"
+  },
+  {
+   "foto": "trabalho/MU9455/aprovadas/05_MU9455_3845_story.jpg",
+   "kicker": "A visita",
+   "titulo": "Bora visitar?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508"
+  }
+ ],
+ "cenas": [
+  {
+   "foto": "trabalho/MU9455/aprovadas/01_MU9455_3826_story.jpg",
+   "parte": 0
+  },
+  {
+   "foto": "trabalho/MU9455/aprovadas/03_MU9455_3833_story.jpg",
+   "parte": 1
+  },
+  {
+   "foto": "trabalho/MU9455/aprovadas/04_MU9455_3841_story.jpg",
+   "parte": 2
+  },
+  {
+   "foto": "trabalho/MU9455/aprovadas/02_MU9455_3828_story.jpg",
+   "parte": 3
+  },
+  {
+   "foto": "trabalho/MU9455/aprovadas/05_MU9455_3845_story.jpg",
+   "parte": 4
+  },
+  {
+   "foto": "trabalho/MU9455/aprovadas/01_MU9455_3826_story.jpg",
+   "parte": null,
+   "zoom": 1.08
+  }
+ ],
+ "variante": 2
+}

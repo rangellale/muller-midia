@@ -1,0 +1,66 @@
+[
+ {
+  "slot": "2026-12-03T07:30:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU8219",
+  "midia": "quinta_2026-12-03/stories/0730_MU8219_bomdia.mp4",
+  "musica": "mixkit_133",
+  "layout": "a (Bom dia ter d, qua c)",
+  "estrutura": "afirmacao",
+  "gancho": "Três andares|e elevador.",
+  "frase": "Aqui, escada é opção.|O elevador vai do subsolo|ao terceiro andar.",
+  "encadeamento": "sem Boa noite de quarta (nao existia): fato real da descricao do site (elevador do subsolo aos tres andares); registrado em fila/bomdia_frases.json",
+  "checagens": "C2S ATIVO R$ 15.000.000 (= site); checa_repeticao 7d: feed 25 e 26/11 (>=7 dias, ok); 6 fotos Vic s2 9:16 ensolaradas (piscina, sala-08, quintal, sala-09, varanda, suite), audita_vic: todas editadas (dif 20,8 a 35,8); sem endereco/lote; selo MU e @ (marca_story --sem-logo); 8 s; pico -1,6 dBFS; quadros 1/3/5/8 conferidos"
+ },
+ {
+  "slot": "2026-12-03T07:45:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU8219",
+  "midia": "quinta_2026-12-03/stories/0745_MU8219_passeio.mp4",
+  "musica": "mixkit_740",
+  "checagens": "C2S ATIVO R$ 15.000.000; passeio tela cheia 14 s, 6 fotos s2 (mesmas do Bom dia, ordem diferente); fecho com preco, 6 suites, 900 m2 e WhatsApp 21 99361-7508; selo MU fixo, @; ultimo quadro conferido; pico -3,1 dBFS"
+ },
+ {
+  "slot": "2026-12-03T08:00:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU8902+MU7432",
+  "midia": "quinta_2026-12-03/stories/0800_MU8902_MU7432_comparativo.mp4",
+  "musica": "mixkit_33",
+  "checagens": "C2S ATIVO R$ 4.600.000 (MU8902) e 4.650.000 (MU7432), iguais ao site; Crystal Lake, diferenca R$ 50 mil; duelo 13 s com 2 fotos por casa (fachada/piscina externa ate 6 s, depois sala, fusao); MU8902 usa fotos Vic de 25/11 (sem s2), MU7432 s2; audita_vic: todas editadas; luz: ceu azul nas externas, interiores neutros/quentes; pergunta final 'Qual voce visitaria primeiro?' sem WhatsApp; selo MU por casa; ultimo quadro conferido; pico -1,7 dBFS. RISCO: MU8902 e MU8551 foram ao feed em 27/11 (6 dias, abaixo do minimo de 7 dias feed x Story, numero inferido)"
+ },
+ {
+  "slot": "2026-12-03T10:15:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU8551",
+  "midia": "quinta_2026-12-03/stories/1015_MU8551_passeio.mp4",
+  "musica": "mixkit_199",
+  "checagens": "C2S ATIVO R$ 4.000.000; passeio 14 s, 6 fotos s2 9:16 nitidas em tela cheia (fachada/piscina fim de tarde, varanda, sala, jantar, cozinha, suite); audita (comparado com originais locais): todas editadas, 2 sem par (fachada-piscina e varanda: galeria do site nao tem a area da piscina, nao verificavel); teto/luminarias conferidos a olho; fecho com preco, 4 suites, 290 m2 e WhatsApp; selo MU, @; pico -1,7 dBFS. RISCO: feed 27/11 (6 dias)"
+ },
+ {
+  "slot": "2026-12-03T12:30:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU7516",
+  "midia": null,
+  "musica": null,
+  "checagens": "DESCARTADO: casa vazia, sala/cozinha/suite sem mobilia, sem piscina nem lazer fotografado (so jardim e terraco de pedra); nao parece alto padrao para Story de valor R$ 4.200.000 (10.2b). C2S ATIVO R$ 4.200.000. Slot 12h30 fica para Story sem casa (educativo/dica)"
+ },
+ {
+  "slot": "2026-12-03T22:30:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU9848",
+  "midia": "quinta_2026-12-03/stories/2230_MU9848_boanoite.mp4",
+  "musica": "mixkit_704",
+  "layout": "b (diferente do Bom dia a)",
+  "estrutura": "pergunta",
+  "gancho": "Amanhã é sexta.|Piscina ou churrasqueira?",
+  "frase": "Dorme pensando:|essa casa tem as duas.",
+  "encadeamento": "deixa gancho para o Bom dia de sexta 04/12 (responder: as duas / tema de fim de semana); registrado em fila/bomdia_frases.json",
+  "checagens": "C2S ATIVO R$ 1.900.000 (= site); checa_repeticao 7d: feed 26/11 (7 dias, ok); 6 fotos 9:16 (5 s2 + fachada Vic 14/11) fim de tarde; cozinha-20 descartada (imas de geladeira e objetos pessoais); varanda com cobertura de vidro e original do site (conferido antes/depois), ceu nao invade teto; audita_vic: todas editadas; fatos da ficha (3 suites, piscina com solario, churrasqueira em pedra, jardim); selo MU, @; 8 s; pico -1,8 dBFS"
+ }
+]

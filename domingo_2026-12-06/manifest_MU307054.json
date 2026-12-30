@@ -1,0 +1,46 @@
+{
+ "slot": "2026-12-06T15:00:00-03:00",
+ "codigo": "MU307054",
+ "preco": 3600000,
+ "condominio": "Oceana Water Front",
+ "bairro": "",
+ "texto": "Apartamento à venda no Oceana Water Front\n\nAbra as portas de correr: a cozinha se junta à sala, a sala segue até a varanda e, lá no fim, o mar. É nessa ordem que o dia acontece aqui.\n\nApartamento frontal mar no condomínio Oceana Water Front, com 3 quartos, sendo 1 suíte, 2 vagas e 140 m² de área útil. O projeto de interiores é assinado, com marcenaria planejada, e a sala se distribui em estar, TV e jantar. Na nossa leitura, é apartamento para quem quer morar de frente para o mar e gosta de receber.\n\n✨ Destaques:\n✔️ Frontal mar, com vista para o oceano\n✔️ 3 quartos climatizados, sendo 1 suíte\n✔️ Sala com estar, TV e jantar, ligada à varanda\n✔️ Portas deslizantes que integram a cozinha à área social\n✔️ Projeto de interiores assinado e marcenaria sob medida\n✔️ Condomínio com piscina, sauna com spa e academia\n✔️ 2 vagas na garagem\n\n💰 R$ 3.600.000\n📍 Oceana Water Front\n🔑 Cód. MU307054\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #oceanawaterfront #apartamentofrentemar #apartamentoavenda #vistamar",
+ "midias": [
+  "domingo_2026-12-06/MU307054/01_sala-vista-mar-01.jpg",
+  "domingo_2026-12-06/MU307054/02_sala-02.jpg",
+  "domingo_2026-12-06/MU307054/03_jantar-04.jpg",
+  "domingo_2026-12-06/MU307054/04_jantar-05.jpg",
+  "domingo_2026-12-06/MU307054/05_cozinha-06.jpg",
+  "domingo_2026-12-06/MU307054/06_hall-07.jpg",
+  "domingo_2026-12-06/MU307054/07_hall-08.jpg",
+  "domingo_2026-12-06/MU307054/08_suite-09.jpg",
+  "domingo_2026-12-06/MU307054/09_suite-10.jpg",
+  "domingo_2026-12-06/MU307054/10_banheiro-11.jpg"
+ ],
+ "altText": [
+  "Sala de estar com painel de TV, sofás claros e janelas de vidro com vista para o mar no Oceana Water Front",
+  "Sala de estar com sofá em L, tapete azul-claro, estante iluminada e vista para o mar no Oceana Water Front",
+  "Sala de jantar com mesa branca comprida, cadeiras claras e lustre de cristal, com a sala e o mar ao fundo, no Oceana Water Front",
+  "Sala de jantar com portas deslizantes abertas para a cozinha no Oceana Water Front",
+  "Cozinha com bancadas claras, cuba, cooktop e piso de porcelanato no Oceana Water Front",
+  "Hall com estante de nichos iluminados, forro e painéis de madeira no Oceana Water Front",
+  "Estante com nichos iluminados e painel ripado de madeira na área social do apartamento no Oceana Water Front",
+  "Quarto com cama de casal, TV, luminárias pendentes e janela ampla no Oceana Water Front",
+  "Quarto com bancada de trabalho, estante de madeira e janela ampla no Oceana Water Front",
+  "Banheiro com bancada clara, cuba de apoio, espelho com moldura dourada e box de vidro no Oceana Water Front"
+ ],
+ "familia": "A",
+ "estilo_abertura": "A",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/apartamento-a-venda-no-oceana-water-front-recreio-dos-bandeirantes-mu307054/",
+ "c2s_ok_em": "2026-12-03",
+ "checagens": {
+  "c2s": "ATIVO em 03/12. R$ 3.600.000 (reconferir no dia 06/12)",
+  "repeticao": "checa_repeticao --dias 14 em 03/12: LIVRE. Pedido explicito da corretora Talita via Mila (mila_pedidos_tratados, 02/12)",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S (coletor em 03/12; uma tentativa com 403 momentaneo antes). BAIRRO DIVERGENTE NA PAGINA: titulo e descricao dizem Recreio (dos Bandeirantes), o campo de localizacao e o endereco da ficha dizem Barra da Tijuca; por isso legenda, rodape, hashtags e alt text usam SO o condominio, sem bairro. Metragem sem contradicao (140 m2 de area util; a ficha repete 140 no campo terreno, que nao foi usado).",
+  "capa_site": "vista a olho em 03/12 (sala com vista mar), sem selo de vendido",
+  "pedido": "Talita via Mila: 1a foto = sala com vista mar (sala-vista-mar-01, cumprido); descricao aprovada pela proprietaria: o texto so usa o que ela diz (frontal mar, vista para o oceano, projeto de interiores assinado, marcenaria planejada, sala em estar, TV e jantar ligada a varanda, portas deslizantes integrando a cozinha, 3 quartos climatizados sendo 1 suite, 2 vagas, lazer do condominio); sem numero do apartamento, bloco, avenida nem o nome da arquiteta",
+  "aviso_vic": "11 fotos, fim de tarde suave; arvore de Natal na sala (estava na original)",
+  "auditoria": "10 fotos escolhidas das 11 entregues em 03/12, todas 4:5 (1122x1402) redimensionadas inteiras para 1080x1350, uma luz so (fim de tarde suave, ceu pastel, sem laranja forte), sem faixa desfocada, sem pessoa nem reflexo de pessoa. audita_vic contra o site: 11 de 11 'editada' (diferenca 12,7 a 34,0). 1a foto conferida ampliada contra a foto 01 do site: mesmos moveis e mesma vista; cerca de um terco do quadro em cima e teto completado pelo plugin; o ceu passou do laranja do site para pastel. Fora: sala-03 (arvore de Natal grande em primeiro plano). Arvore de Natal aparece pequena na 1a, na sala-02 e ao fundo da jantar-04; almofadas e manta de Natal no sofa e arranjo natalino na mesa de jantar (jantar-04 e jantar-05). Porta-retratos borrados pela Vic na hall-07 e na suite-10 (regra dela). Os arquivos suite-09 e suite-10 nao identificam qual quarto e a suite: alt text diz 'quarto'. Sem foto: varanda, lavabo, lazer do condominio."
+ }
+}

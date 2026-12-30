@@ -1,0 +1,38 @@
+{
+ "titulo": "QUATRO JEITOS DE MORAR",
+ "sub": "4 casas à venda no Jardins de Maria, Recreio",
+ "casas": [
+  {
+   "cod": "MU8781",
+   "foto": "/tmp/claude-0/s/755525882622/scratchpad/b/MU8781/MU8781_IMG_1657_ft_insta.jpg",
+   "etiqueta": "TRIPLEX COM PISCINA",
+   "linha1": "Triplex com 280 m² de área útil",
+   "local": "Jardins de Maria, Recreio dos Bandeirantes",
+   "por": "R$ 2.750.000"
+  },
+  {
+   "cod": "MU9346",
+   "foto": "/tmp/claude-0/s/755525882622/scratchpad/b/MU9346/MU9346_fachada_153839_ft_insta.jpg",
+   "etiqueta": "DUPLEX COM PISCINA",
+   "linha1": "Duplex com 270 m² de área útil",
+   "local": "Jardins de Maria, Recreio dos Bandeirantes",
+   "por": "R$ 2.600.000"
+  },
+  {
+   "cod": "MU8779",
+   "foto": "/tmp/claude-0/s/755525882622/scratchpad/b/MU8779/MU8779_IMG_1525_ft_insta.jpg",
+   "etiqueta": "COM SÓTÃO",
+   "linha1": "Triplex com 280 m² de área útil",
+   "local": "Jardins de Maria, Recreio dos Bandeirantes",
+   "por": "R$ 2.750.000"
+  },
+  {
+   "cod": "MU8288",
+   "foto": "/tmp/claude-0/s/755525882622/scratchpad/w/MU8288_vic/MU8288_fachada-01_insta.jpg",
+   "etiqueta": "3 SUÍTES",
+   "linha1": "Triplex com 260 m² de área útil",
+   "local": "Jardins de Maria, Recreio dos Bandeirantes",
+   "por": "R$ 2.400.000"
+  }
+ ]
+}

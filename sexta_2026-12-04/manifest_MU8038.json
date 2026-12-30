@@ -1,0 +1,45 @@
+{
+ "slot": "2026-12-04T21:00:00-03:00",
+ "codigo": "MU8038",
+ "preco": 14000000,
+ "condominio": "Alphaville",
+ "bairro": "Barra da Tijuca",
+ "texto": "Casa à venda no Alphaville, Barra da Tijuca\n\n600 m² de terreno para uma casa de 5 suítes. Sobra espaço do lado de fora, e a piscina já garantiu o seu lugar ao sol.\n\nCasa duplex no condomínio Alphaville, na Barra da Tijuca, com 5 suítes, 2 vagas e 450 m² de área útil em terreno de 600 m². A sala multiambientes se abre para a área externa, um desenho que funciona para quem gosta de ter a família reunida sem todo mundo no mesmo sofá.\n\n✨ Destaques:\n✔️ 5 suítes\n✔️ Piscina\n✔️ Sala multiambientes\n✔️ Terreno de 600 m²\n✔️ 2 vagas na garagem\n\n💰 R$ 14.000.000\n📍 Alphaville, Barra da Tijuca\n🔑 Cód. MU8038\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e agende uma visita reservada.\n\n#mullerimoveisrj #alphaville #alphavillebarra #barradatijuca #casaavenda",
+ "midias": [
+  "sexta_2026-12-04/MU8038/00_capa.jpg",
+  "sexta_2026-12-04/MU8038/01_fundos-5034.jpg",
+  "sexta_2026-12-04/MU8038/02_fundos-5043.jpg",
+  "sexta_2026-12-04/MU8038/03_piscina-5036.jpg",
+  "sexta_2026-12-04/MU8038/04_jardim-5039.jpg",
+  "sexta_2026-12-04/MU8038/05_sala-cozinha-5051.jpg",
+  "sexta_2026-12-04/MU8038/06_sala-5045.jpg",
+  "sexta_2026-12-04/MU8038/07_sala-5048.jpg",
+  "sexta_2026-12-04/MU8038/08_suite-5069.jpg",
+  "sexta_2026-12-04/MU8038/09_suite-5072.jpg",
+  "sexta_2026-12-04/MU8038/10_quarto-5082.jpg"
+ ],
+ "altText": [
+  "Capa com os fundos da casa duplex, o gramado e a piscina no Alphaville, Barra da Tijuca, com texto de bairro, valor, suítes e código do imóvel",
+  "Fundos da casa duplex com gramado, pufes azuis e piscina no Alphaville, Barra da Tijuca",
+  "Piscina com cerca de proteção e a casa duplex ao fundo no Alphaville, Barra da Tijuca",
+  "Piscina comprida com deck e jardim lateral no Alphaville, Barra da Tijuca",
+  "Gramado amplo com a piscina e a lateral da casa no Alphaville, Barra da Tijuca",
+  "Sala de estar integrada à cozinha, com portas de vidro para a piscina, no Alphaville, Barra da Tijuca",
+  "Sala de estar com estante de madeira, TV e mesas de centro no Alphaville, Barra da Tijuca",
+  "Sala de estar vista do canto de leitura, com poltronas de madeira, no Alphaville, Barra da Tijuca",
+  "Suíte com cama de casal, poltrona azul e cortinas claras no Alphaville, Barra da Tijuca",
+  "Suíte com bancada, TV e prateleiras no Alphaville, Barra da Tijuca",
+  "Quarto com cama de casal, closet e saída para a varanda no Alphaville, Barra da Tijuca"
+ ],
+ "familia": "B",
+ "estilo_abertura": "E",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/triplex-no-alphaville-a-venda-na-barra-da-tijuca/",
+ "c2s_ok_em": "2026-12-02",
+ "checagens": {
+  "c2s": "ATIVO em 02/12. R$ 14.000.000 (reconferir no dia 04/12)",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, sem contradicoes na ficha (coletor.baixar + extrai_ficha em 02/12)",
+  "capa_site": "vista a olho em 02/12, sem selo de vendido",
+  "auditoria": "10 fotos escolhidas das 13 novas de 02/12 + capa escrita (arte_texto.py, molde capa_instagram, sobre a fundos-5034) como 1a midia e a mesma foto limpa como 2a. Todas 4:5 (1122x1402), ceu azul ensolarado, sem faixa desfocada, nenhuma com carro. Fora: jardim-5041 (mangueira solta em primeiro plano), piscina-5037 (quase so ceu, bola na piscina), suite-5073 (3o angulo da mesma suite), e as 2 antigas de 24/11 (duplicatas de fundos-5043 e sala-5045). ATENCAO: a piscina aparece com cerca de protecao removivel em todas as externas, e a capa mostra um brinquedo infantil sob a varanda. Porta-retratos da suite-5072 estao borrados pela Vic. Sem foto: jantar, gourmet, churrasqueira, sauna, home office, garagem (constam na ficha; churrasqueira, sauna, home office e gourmet ficaram fora do texto). Diferenca de pixel contra a foto do site (audita_vic) NAO medida."
+ }
+}

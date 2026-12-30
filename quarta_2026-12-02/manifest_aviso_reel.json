@@ -1,0 +1,19 @@
+[
+ {
+  "slot": "2026-12-02T16:45:00-03:00",
+  "rede": "instagram",
+  "tipo": "story",
+  "codigo": "MU9363",
+  "midia": "quarta_2026-12-02/stories/1645_aviso_reel_MU9363.mp4",
+  "musica": "mixkit_118",
+  "modelo": "aviso_feed_B 'Reel / novo.' + aviso_video + marca_story",
+  "fundo": "quadro t=9s do Reel (piscina com cascata, vista aerea), recorte 843x1500 ampliado para 9:16 para excluir o logo queimado",
+  "reel_video": "https://static.metricool.com/planner/202611/7250391-file-10821535904483292388.mp4",
+  "texto": "Village Marapendi, Barra | Triplex 700 m2 5 suites R$ 9.900.000",
+  "checagens": {
+   "c2s": "ATIVO R$ 9.900.000 (c2s_check 01/12; reconferir 02/12)",
+   "ficha": "700 m2, 5 suites (ficha.json 13/11)",
+   "termos_proibidos": "sem endereco, sem reducao"
+  }
+ }
+]

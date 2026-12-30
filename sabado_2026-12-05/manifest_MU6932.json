@@ -1,0 +1,48 @@
+{
+ "slot": "2026-12-05T21:00:00-03:00",
+ "codigo": "MU6932",
+ "preco": 4600000,
+ "condominio": "Riviera Del Sol",
+ "bairro": "Recreio dos Bandeirantes",
+ "texto": "Casa à venda no Riviera Del Sol, Recreio dos Bandeirantes\n\nQuem disse que casa de três andares dá trabalho nunca viu uma em que cada andar sabe a sua função. Um recebe, um descansa e o outro resolve os bastidores.\n\nCasa triplex no Riviera Del Sol, no Recreio dos Bandeirantes, com 4 suítes, 2 vagas e 340 m² de área construída em terreno de 280 m². O projeto é contemporâneo e separa bem o social, o íntimo e o apoio. Na prática, a visita fica na piscina e a rotina dos quartos segue em paz.\n\n✨ Destaques:\n✔️ 4 suítes\n✔️ Piscina com hidro\n✔️ Projeto contemporâneo em três pavimentos\n✔️ Setores social, íntimo e de apoio bem separados\n✔️ 2 vagas na garagem\n\n💰 R$ 4.600.000\n📍 Riviera Del Sol, Recreio dos Bandeirantes\n🔑 Cód. MU6932\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e peça a ficha completa.\n\n#mullerimoveisrj #rivieradelsol #recreiodosbandeirantes #casaavenda #casacompiscina",
+ "midias": [
+  "sabado_2026-12-05/MU6932/01_piscina-cascata.jpg",
+  "sabado_2026-12-05/MU6932/02_piscina-casa.jpg",
+  "sabado_2026-12-05/MU6932/03_lazer-jardim-vertical.jpg",
+  "sabado_2026-12-05/MU6932/04_varanda-piscina.jpg",
+  "sabado_2026-12-05/MU6932/05_varanda-estar.jpg",
+  "sabado_2026-12-05/MU6932/06_sala-integrada.jpg",
+  "sabado_2026-12-05/MU6932/07_sala-tv.jpg",
+  "sabado_2026-12-05/MU6932/08_jantar.jpg",
+  "sabado_2026-12-05/MU6932/09_cozinha.jpg",
+  "sabado_2026-12-05/MU6932/10_suite-varanda.jpg",
+  "sabado_2026-12-05/MU6932/11_suite.jpg",
+  "sabado_2026-12-05/MU6932/12_terraco-hidro.jpg"
+ ],
+ "altText": [
+  "Piscina com cascata em parede de pedra escura e a casa com revestimento de madeira ao lado no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Piscina, deck com espreguiçadeiras e os fundos da casa triplex com jardim vertical no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Espreguiçadeiras no deck, varanda com mesa e jardim vertical ao fundo no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Varanda coberta com mesa redonda, aberta para a piscina e a cascata no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Varanda com mesa de madeira, estar com sofá e jardim vertical no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Sala de estar integrada ao jantar, com sofá claro e escada com guarda-corpo de vidro no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Sala de TV com pé-direito alto, poltronas laranja e escada branca no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Sala de jantar com mesa para oito lugares, quadros e pendentes no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Cozinha planejada com armários em madeira, bancada escura e mesa de apoio no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Suíte com cama de casal, quadros na cabeceira e porta para a varanda no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Suíte com cama de casal, cabeceira de madeira e cortinas claras no Riviera Del Sol, Recreio dos Bandeirantes",
+  "Terraço no último pavimento com mesa e hidromassagem no Riviera Del Sol, Recreio dos Bandeirantes"
+ ],
+ "familia": "A",
+ "estilo_abertura": "B",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/casa-a-venda-com-3-suites-recreio-dos-bandeirantes/",
+ "c2s_ok_em": "2026-12-02",
+ "checagens": {
+  "c2s": "ATIVO em 02/12. R$ 4.600.000 (reconferir no dia 05/12)",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, sem contradicoes na ficha (coletor.baixar + extrai_ficha em 02/12)",
+  "capa_site": "vista a olho em 02/12, sem selo de vendido",
+  "repeticao": "checa_repeticao --dias 7 = saida 3 (JA USADO: stories_2026-11-25). A casa foi Story em 25/11; no dia 05/12 terao passado 10 dias (regra feed x Story: minimo 7).",
+  "auditoria": "12 fotos escolhidas das 15 entregues em 02/12, todas 4:5 (1122x1402), ceu azul ensolarado, sem faixa desfocada. Fora so por repeticao: cozinha-i (repete a cozinha-i2), sala-f (repete a sala-f2), piscina-a (repete a piscina-a2, com tanque raso vazio em primeiro plano). Aceitas com ressalva: sala-e e sala-f2 (carrinho de bar com garrafas ao pe da escada; porta-retrato pequeno no rack da TV, sem rosto legivel no tamanho do post). Cascata, jardim vertical, area gourmet e varanda aparecem nas fotos mas NAO constam na ficha do site: ficaram fora do texto e dos destaques (so no altText, que descreve a foto). 'Vista panoramica' consta na ficha mas nao tem foto: fora do texto. A ficha traz 340 m² como 'area util' no quadro e 'area construida' na descricao: a legenda usa 'area construida'. Diferenca de pixel contra a foto do site (audita_vic) NAO medida."
+ }
+}

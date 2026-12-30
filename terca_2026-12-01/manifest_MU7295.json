@@ -1,0 +1,55 @@
+[
+ {
+  "slot": "2026-12-01T21:00:00-03:00",
+  "rede": "instagram",
+  "tipo": "feed",
+  "codigo": "MU7295",
+  "familia": "C",
+  "texto": "Casa a venda no Maramar, Recreio dos Bandeirantes\n\nTerreno de 1.000 m², casa de esquina e piscina no jardim: aqui o espaço sobra.\n\nCasa duplex no condomínio Maramar, Recreio dos Bandeirantes, com 5 suítes, 4 vagas, 630 m² de área útil e terreno de 1.000 m². Piscina em meio ao gramado e varandas com vista para o verde.\n\n✨ Destaques:\n✔️ Casa duplex com 5 suítes\n✔️ Terreno de 1.000 m² e 630 m² de área útil\n✔️ Piscina com jardim gramado\n✔️ Varandas com vista para o verde\n✔️ 4 vagas de garagem\n\n💰 R$ 5.000.000\n📍 Maramar, Recreio dos Bandeirantes\n🔑 Cód. MU7295\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #maramar #recreiodosbandeirantes #casaduplex #casaavenda",
+  "midias": [
+   "terca_2026-12-01/MU7295/01_capa_tarja.jpg",
+   "terca_2026-12-01/MU7295/02_9688_clean.jpg",
+   "terca_2026-12-01/MU7295/03_9690_piscina.jpg",
+   "terca_2026-12-01/MU7295/04_9691_jardim.jpg",
+   "terca_2026-12-01/MU7295/05_9693_fundos.jpg",
+   "terca_2026-12-01/MU7295/06_9695_sala.jpg",
+   "terca_2026-12-01/MU7295/07_9697_jantar.jpg",
+   "terca_2026-12-01/MU7295/08_9698_cozinha.jpg",
+   "terca_2026-12-01/MU7295/09_9700_suite1.jpg",
+   "terca_2026-12-01/MU7295/10_9701_gourmet.jpg",
+   "terca_2026-12-01/MU7295/11_9706_suite2.jpg",
+   "terca_2026-12-01/MU7295/12_9722_varanda.jpg"
+  ],
+  "altText": [
+   "Casa duplex com varanda e piscina em meio ao jardim no condomínio Maramar, Recreio dos Bandeirantes, com tarja dourada e código",
+   "Casa duplex com varanda e piscina em meio ao jardim no condomínio Maramar, Recreio dos Bandeirantes",
+   "Piscina com borda de cerâmica, gramado e palmeiras no condomínio Maramar, Recreio dos Bandeirantes",
+   "Jardim gramado com mesa e cadeiras brancas ao lado da casa no Maramar, Recreio dos Bandeirantes",
+   "Fundos da casa duplex com jardim e área de convivência no Maramar, Recreio dos Bandeirantes",
+   "Sala ampla com sofá, poltronas e janelas para o jardim na casa do Maramar, Recreio dos Bandeirantes",
+   "Sala de jantar com mesa redonda, aparador de madeira e lustre na casa do Maramar, Recreio dos Bandeirantes",
+   "Cozinha com bancada, geladeiras e mesa branca na casa do Maramar, Recreio dos Bandeirantes",
+   "Suíte ampla com sofá-cama e estante embutida na casa do Maramar, Recreio dos Bandeirantes",
+   "Varanda coberta com mesa de madeira e vista para o jardim na casa do Maramar, Recreio dos Bandeirantes",
+   "Suíte com cama de casal, armários e banheiro ao fundo na casa do Maramar, Recreio dos Bandeirantes",
+   "Varanda do andar de cima com vista para a piscina e o verde no Maramar, Recreio dos Bandeirantes"
+  ],
+  "tiktok": {
+   "title": "Casa duplex 5 suítes com piscina no Maramar, Recreio. R$ 5.000.000. MU7295",
+   "texto": "Casa a venda no Maramar, Recreio dos Bandeirantes\nTerreno de 1.000 m², casa de esquina e piscina no jardim.\n\nCasa duplex com 5 suítes, 4 vagas, 630 m² de área útil e terreno de 1.000 m².\n\n💰 R$ 5.000.000\n📍 Maramar, Recreio dos Bandeirantes\n🔑 Cód. MU7295\n\n📲 Chame pelo WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #maramar #recreiodosbandeirantes #casaavenda",
+   "midias": [
+    "terca_2026-12-01/MU7295/01_capa_tarja.jpg",
+    "terca_2026-12-01/MU7295/02_9688_clean.jpg",
+    "terca_2026-12-01/MU7295/03_9690_piscina.jpg",
+    "terca_2026-12-01/MU7295/04_9691_jardim.jpg",
+    "terca_2026-12-01/MU7295/05_9693_fundos.jpg",
+    "terca_2026-12-01/MU7295/06_9695_sala.jpg",
+    "terca_2026-12-01/MU7295/07_9697_jantar.jpg",
+    "terca_2026-12-01/MU7295/08_9698_cozinha.jpg",
+    "terca_2026-12-01/MU7295/09_9700_suite1.jpg",
+    "terca_2026-12-01/MU7295/10_9701_gourmet.jpg"
+   ]
+  },
+  "checagens": "C2S ATIVO R$ 5.000.000 (30/11); site 200, preço igual; checa_repeticao 14 dias LIVRE. audita_vic: 11 das 12 editadas visíveis (dif 22 a 38). varanda-9705 FICOU FORA: sem par ORB com a galeria do site (14 inliers), nao verifiquei que e igual ao original. Familia C: tarja base, titulo PISCINA (visivel na capa), linha1 CASA DUPLEX NO MARAMAR, sem preco; 2a imagem = 9688 limpa; 11 fotos distintas + tarja. Texto: 'casa de esquina' esta na descricao do site. Nota: o coletor baixou parte da galeria como HTML (rate limit); refeito."
+ }
+]

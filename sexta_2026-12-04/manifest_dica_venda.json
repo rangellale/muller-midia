@@ -1,0 +1,49 @@
+{
+ "slot": "2026-12-04T19:00:00-03:00",
+ "rede": "instagram",
+ "tipo": "dica",
+ "publico": "venda",
+ "familia": "E",
+ "formato": "dicas_vender_capa_A1",
+ "codigo": null,
+ "tema": "Quem vai comprar a sua casa? 4 perfis de comprador na visão do Muller (venda, carrossel de dicas para quem vai vender, capa e fecho A1)",
+ "texto": "Vender casa em condomínio no Rio de Janeiro: quem vai comprar a sua casa?\n\nAntes de anunciar, vale pensar em quem está do outro lado. Não existe um comprador só. O Muller vê pelo menos quatro perfis, e a gente conta neste carrossel:\n📍 Só quer um condomínio: tem comprador que só olha casa em um condomínio específico. Por isso a gente anuncia com o nome do condomínio e do bairro por extenso.\n🔁 Já pensa na revenda: ele quer liquidez e pergunta se consegue vender a casa depois. Na visão do Muller, o preço certo para a faixa do condomínio é o que faz a casa vender.\n💬 Diz um valor, compra outro: o cliente fala um valor e fecha acima, ou abaixo. Por isso a gente mostra a sua casa também para quem pediu outra faixa.\n👨‍👩‍👧 Decide com os filhos: segundo o Muller, os filhos mudam a decisão da família. Na visita, a gente apresenta a casa pensando em quem vai morar nela.\n\nManda para quem está pensando em vender a casa.\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e peça a avaliação da sua casa.\n\n#mullerimoveisrj #venderimovel #casaavenda #casaemcondominio #riodejaneiro",
+ "midias": [
+  "sexta_2026-12-04/dica_venda/01.jpg",
+  "sexta_2026-12-04/dica_venda/02.jpg",
+  "sexta_2026-12-04/dica_venda/03.jpg",
+  "sexta_2026-12-04/dica_venda/04.jpg",
+  "sexta_2026-12-04/dica_venda/05.jpg",
+  "sexta_2026-12-04/dica_venda/06.jpg"
+ ],
+ "altText": [
+  "O Muller, de terno bege, apontando para o título à esquerda: quem vai comprar a sua casa? 4 perfis de comprador, na visão do Muller, sobre foto de piscina de casa de alto padrão",
+  "Fachada contemporânea de casa branca com porta de madeira e palmeira sob céu azul, no perfil 1: só quer um condomínio",
+  "Sala ampla com piano, sofás claros e escada de vidro, no perfil 2: já pensa na revenda",
+  "Sala de jantar com mesa branca para oito pessoas e painel de madeira, no perfil 3: diz um valor, compra outro",
+  "Área gourmet com bancada, banquetas e vista para o jardim, no perfil 4: decide com os filhos",
+  "O Muller, de polo cinza, ao volante de um carro, ao lado da chamada: sua casa fala com qual comprador? Peça a avaliação da sua casa"
+ ],
+ "tiktok": {
+  "title": "Quem vai comprar a sua casa? 4 perfis de comprador",
+  "texto": "Vai vender a casa? Na visão do Muller, não existe um comprador só: tem o que só quer um condomínio, o que já pensa na revenda, o que diz um valor e compra outro e o que decide com os filhos. Sua casa fala com qual deles? Manda para quem quer vender.\n\n📲 Chame pelo WhatsApp 21 99361-7508\n\n#mullerimoveisrj #venderimovel #casaavenda",
+  "midias": [
+   "sexta_2026-12-04/dica_venda/01.jpg",
+   "sexta_2026-12-04/dica_venda/02.jpg",
+   "sexta_2026-12-04/dica_venda/03.jpg",
+   "sexta_2026-12-04/dica_venda/04.jpg",
+   "sexta_2026-12-04/dica_venda/05.jpg",
+   "sexta_2026-12-04/dica_venda/06.jpg"
+  ]
+ },
+ "story": {
+  "slot": "2026-12-04T19:15:00-03:00",
+  "midia": "sexta_2026-12-04/stories/1915_dica_venda.mp4",
+  "musica": "mixkit_560",
+  "duracao": "16.2s 1080x1920, quadros 9:16 nativos (copia do gerador com modo Story em scratchpad sex04d/gera.py, DICA_STORY=1, zona segura), story_dica_video --seg 2.6 + marca_story --sem-logo"
+ },
+ "fotos_muller": "capa Facetune 22-40-13 (terno bege, aponta para a ESQUERDA, boca fechada; titulo a esquerda na altura do dedo, feed e Story; logo a esquerda no alto; ultimo uso capa 14/11, selo 30/11), selo 2026-11-09_06 (camisa preta, olhando a camera; ultimo uso capa 16/11), fecho 9291CE74 (carro, polo cinza, boca fechada, olhando a camera; logo a esquerda). RISCOS: selo 2026-11-09_06 tem sorriso com dentes (so no selinho); fecho 9291CE74 foi capa em 27/11 22h (7 dias no limite)",
+ "fundos": "MU9482 (piscina 02 na capa, fachada 01, sala 04, jantar 06, gourmet 08, piscina 03 no fecho; luz de dia; pasta muller-midia/MU9482), ATIVO C2S 02/12 (R$ 13.900.000, reconferir 04/12), checa_repeticao 14 dias livre em 02/12, nenhum condominio/bairro citado na arte ou legenda",
+ "midias_obs": "6 quadros (capa, 4 perfis, fecho); painel de texto = a propria foto desfocada e escurecida em bronze (sem bloco chapado)",
+ "fonte": "docs/conhecimento_muller.md linha 172 (perfis: quem quer so um condominio especifico, quem quer liquidez, cliente diz um valor e compra outro, 'tentar para cima e para baixo', filhos mudam a decisao), linha 148 (preco certo e melhor casa da faixa do condominio), linha 142 (comprador busca 'condominio + nome': escrever por extenso). Fala dele sobre o Recreio generalizada para 'comprador' [Inferencia]; 'a gente apresenta a casa pensando em quem vai morar' = pratica de atendimento [Inferencia]; nenhum numero nem nome de condominio"
+}

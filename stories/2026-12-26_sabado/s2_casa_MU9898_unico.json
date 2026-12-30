@@ -1,0 +1,68 @@
+{
+ "cod": "MU9898",
+ "local": "Recreio dos Bandeirantes",
+ "partes": [
+  {
+   "foto": "trabalho/MU9898/aprovadas/MU9898_piscina-8996_story.jpg",
+   "kicker": "Capa",
+   "titulo": "Piscina de raia.",
+   "sub": "Casa duplex no Santa Monica Classic."
+  },
+  {
+   "foto": "trabalho/MU9898/aprovadas/MU9898_sala-8980_story.jpg",
+   "kicker": "O ambiente",
+   "titulo": "314 m² de casa.",
+   "sub": "Em terreno de 503 m²."
+  },
+  {
+   "foto": "trabalho/MU9898/aprovadas/MU9898_gourmet-8991_story.jpg",
+   "kicker": "O detalhe",
+   "titulo": "Gourmet coberto.",
+   "sub": "E deck de madeira na piscina."
+  },
+  {
+   "foto": "trabalho/MU9898/aprovadas/MU9898_suite-8964_story.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 3.650.000",
+   "sub": "Santa Monica Classic, Recreio.",
+   "destaque": "3 suítes · 314 m² · 2 vagas"
+  },
+  {
+   "foto": "trabalho/MU9898/aprovadas/MU9898_cozinha-8979_story.jpg",
+   "kicker": "A visita",
+   "titulo": "Bora visitar?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508"
+  }
+ ],
+ "cenas": [
+  {
+   "foto": "trabalho/MU9898/aprovadas/MU9898_piscina-8996_story.jpg",
+   "parte": 0
+  },
+  {
+   "foto": "trabalho/MU9898/aprovadas/MU9898_sala-8980_story.jpg",
+   "parte": 1
+  },
+  {
+   "foto": "trabalho/MU9898/aprovadas/MU9898_gourmet-8991_story.jpg",
+   "parte": 2
+  },
+  {
+   "foto": "trabalho/MU9898/aprovadas/MU9898_jantar-8970_story.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU9898/aprovadas/MU9898_suite-8964_story.jpg",
+   "parte": 3
+  },
+  {
+   "foto": "trabalho/MU9898/aprovadas/MU9898_cozinha-8979_story.jpg",
+   "parte": 4
+  },
+  {
+   "foto": "trabalho/MU9898/aprovadas/MU9898_piscina-8996_story.jpg",
+   "parte": null
+  }
+ ]
+}

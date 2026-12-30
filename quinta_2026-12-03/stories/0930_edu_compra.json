@@ -1,0 +1,10 @@
+{
+ "kicker": "Para quem vai comprar",
+ "titulo": "O nome do condomínio pode te enganar.",
+ "itens": [
+  {"n": "1", "titulo": "Nome parecido, outro bairro", "texto": "A gente conhece condomínios de nome quase igual em bairros diferentes. Confira o bairro antes da visita."},
+  {"n": "2", "titulo": "“Houses” no nome, sem casa", "texto": "Acontece: tem condomínio com “Houses” no nome que é só de apartamentos e coberturas."},
+  {"n": "3", "titulo": "Um condomínio, dois nomes", "texto": "E tem o contrário: o mesmo lugar conhecido por dois nomes. Na dúvida, pergunte pra gente."}
+ ],
+ "cta": "Quer a lista certa de casas no condomínio que você procura?|WhatsApp 21 99361-7508"
+}

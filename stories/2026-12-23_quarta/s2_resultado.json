@@ -1,0 +1,16 @@
+{
+ "variantes": {
+  "casa": 3,
+  "1330": 1,
+  "1815": 2
+ },
+ "estilos": {
+  "0830": "numero",
+  "1330": "tarja",
+  "1815": "vidro"
+ },
+ "musicas": {
+  "1330": "mixkit_731",
+  "1815": "mixkit_515"
+ }
+}

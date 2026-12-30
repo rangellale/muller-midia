@@ -1,0 +1,47 @@
+{
+ "slot": "2026-12-06T09:00:00-03:00",
+ "codigo": "MU9898",
+ "preco": 3650000,
+ "condominio": "Santa Monica Classic",
+ "bairro": "Recreio dos Bandeirantes",
+ "texto": "Casa à venda no Santa Monica Classic, Recreio dos Bandeirantes\n\nEsta casa é para quem quer nadar de verdade sem sair de casa. A piscina é de raia, o deck é de madeira e a área gourmet coberta fica logo ali, de frente para a água.\n\nCasa duplex no condomínio Santa Monica Classic, no Recreio dos Bandeirantes, com 3 suítes, 2 vagas e 314 m² de área útil em terreno de 503 m². O hall com pé-direito duplo recebe quem chega. Na nossa visão, é planta para quem gosta de receber e passa boa parte do dia do lado de fora.\n\n✨ Destaques:\n✔️ 3 suítes\n✔️ Piscina de raia com deck de madeira\n✔️ Área gourmet coberta\n✔️ Hall com pé-direito duplo\n✔️ Terreno de 503 m²\n✔️ 2 vagas na garagem\n\n💰 R$ 3.650.000\n📍 Santa Monica Classic, Recreio dos Bandeirantes\n🔑 Cód. MU9898\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e peça a ficha completa.\n\n#mullerimoveisrj #santamonicaclassic #recreiodosbandeirantes #casaavenda #casaduplex",
+ "midias": [
+  "domingo_2026-12-06/MU9898/00_capa.jpg",
+  "domingo_2026-12-06/MU9898/01_jardim-03.jpg",
+  "domingo_2026-12-06/MU9898/02_piscina-01.jpg",
+  "domingo_2026-12-06/MU9898/03_varanda-02.jpg",
+  "domingo_2026-12-06/MU9898/04_sala-04.jpg",
+  "domingo_2026-12-06/MU9898/05_sala-06.jpg",
+  "domingo_2026-12-06/MU9898/06_estar-07.jpg",
+  "domingo_2026-12-06/MU9898/07_jantar-08.jpg",
+  "domingo_2026-12-06/MU9898/08_jantar-09.jpg",
+  "domingo_2026-12-06/MU9898/09_cozinha-10.jpg",
+  "domingo_2026-12-06/MU9898/10_cozinha-11.jpg"
+ ],
+ "altText": [
+  "Capa com a fachada e o jardim da casa duplex no Santa Monica Classic, Recreio dos Bandeirantes, com texto de bairro, valor, suítes e código do imóvel",
+  "Fachada da casa duplex com painel de madeira, jardim e caminho de deck no Santa Monica Classic, Recreio dos Bandeirantes",
+  "Piscina de raia com deck de madeira e área gourmet coberta ao fundo no Santa Monica Classic, Recreio dos Bandeirantes",
+  "Área gourmet coberta com mesa de madeira e cadeiras, de frente para a piscina, no Santa Monica Classic, Recreio dos Bandeirantes",
+  "Sala de estar com painel ripado de madeira, TV e sofá claro no Santa Monica Classic, Recreio dos Bandeirantes",
+  "Sala de estar ampla com sofá bege, tapete e piso claro no Santa Monica Classic, Recreio dos Bandeirantes",
+  "Hall com pé-direito duplo, escada branca com guarda-corpo de vidro e poltronas no Santa Monica Classic, Recreio dos Bandeirantes",
+  "Sala de jantar com mesa clara, cadeiras de madeira e palhinha e luminária de madeira no Santa Monica Classic, Recreio dos Bandeirantes",
+  "Sala de jantar integrada à cozinha com bancada e banquetas no Santa Monica Classic, Recreio dos Bandeirantes",
+  "Cozinha com armários azuis, bancada clara e forno de inox no Santa Monica Classic, Recreio dos Bandeirantes",
+  "Cozinha com bancada em península e armários azuis, aberta para a sala de jantar, no Santa Monica Classic, Recreio dos Bandeirantes"
+ ],
+ "familia": "B",
+ "estilo_abertura": "D",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/residencia-exclusiva-com-314m%c2%b2-e-acabamentos-impecaveis-mu9898/",
+ "c2s_ok_em": "2026-12-03",
+ "checagens": {
+  "c2s": "ATIVO em 03/12. R$ 3.650.000 (reconferir no dia 06/12)",
+  "repeticao": "checa_repeticao --dias 14 em 03/12: LIVRE",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, bairro Recreio dos Bandeirantes no titulo e na localizacao da ficha, sem contradicoes (coletor em 03/12; duas tentativas com 403 momentaneo antes)",
+  "capa_site": "vista a olho em 03/12, sem selo de vendido (a capa do site mostra a moto rosa no deck)",
+  "aviso_vic": "11 fotos, ceu ensolarado, foto real (a galeria do site e IA); capa sugerida piscina-01 dizendo que nao aparece moto; casa habitada, fora closet infantil, quarto com brinquedos, banheiros e fotos com bicicleta/moto; jantar-08 reenquadrada mais fechada pelo plugin",
+  "auditoria": "10 fotos escolhidas das 11 entregues em 02/12 + capa escrita (arte_texto.py, molde capa_instagram, sobre a jardim-03) como 1a midia e a mesma foto limpa como 2a. Todas 4:5 (1122x1402) redimensionadas inteiras para 1080x1350, ceu ensolarado, sem faixa desfocada. audita_vic contra o site: 11 de 11 'editada' (diferenca 13 a 29). CAPA: a piscina-01 sugerida pela Vic MOSTRA a moto rosa (pequena, dentro da area gourmet, com bicicleta), conferido ampliado; por isso a capa e a jardim-03 (fachada com jardim, sem moto, conferida ampliada). Ressalvas nas fotos internas do carrossel: piscina-01 (2a foto: moto rosa pequena e bicicleta na area gourmet), varanda-02 (scooter rosa na borda esquerda e patinete ao fundo), sala-06 (caixa de papelao de TV encostada na parede). Fora: sala-05 (caixa de papelao em destaque e repete a sala) e os 6 _insta antigos de 06/11 (santa-monica-classic-*, outra leva; a fachada-01 e a piscina-03 antigas mostram a moto). Sem foto: suites, closet, banheiros, escritorio (fora do texto). Comodidades da ficha vieram vazias; piscina de raia, deck, gourmet coberta e hall de pe-direito duplo vem da descricao da ficha."
+ }
+}

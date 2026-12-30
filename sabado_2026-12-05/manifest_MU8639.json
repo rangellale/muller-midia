@@ -1,0 +1,46 @@
+{
+ "slot": "2026-12-05T13:00:00-03:00",
+ "codigo": "MU8639",
+ "preco": 2000000,
+ "condominio": "Vivendas do Sol",
+ "bairro": "Recreio dos Bandeirantes",
+ "texto": "Casa à venda no Vivendas do Sol, Recreio dos Bandeirantes\n\nComece pelo quintal: jardim, piscina, churrasqueira coberta e árvores frutíferas. A casa vem logo atrás, e vem bem.\n\nCasa duplex no condomínio Vivendas do Sol, no Recreio dos Bandeirantes, com 3 quartos, sendo 1 suíte, 3 vagas e 173 m² de área útil em terreno de 340 m². Na nossa leitura, é casa para quem quer quintal de verdade e prefere decorar do seu jeito: ela está vazia, pronta para receber os seus móveis.\n\n✨ Destaques:\n✔️ 3 quartos, sendo 1 suíte\n✔️ Quintal jardinado com piscina\n✔️ Churrasqueira coberta\n✔️ Árvores frutíferas\n✔️ Sol da tarde\n✔️ Terreno de 340 m²\n✔️ 3 vagas na garagem\n\n💰 R$ 2.000.000\n📍 Vivendas do Sol, Recreio dos Bandeirantes\n🔑 Cód. MU8639\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #vivendasdosol #recreiodosbandeirantes #casaavenda #casaduplex",
+ "midias": [
+  "sabado_2026-12-05/MU8639/01_piscina-01.jpg",
+  "sabado_2026-12-05/MU8639/02_quintal-06.jpg",
+  "sabado_2026-12-05/MU8639/03_piscina-02.jpg",
+  "sabado_2026-12-05/MU8639/04_quintal-04.jpg",
+  "sabado_2026-12-05/MU8639/05_quintal-05.jpg",
+  "sabado_2026-12-05/MU8639/06_varanda-07.jpg",
+  "sabado_2026-12-05/MU8639/07_sala-08.jpg",
+  "sabado_2026-12-05/MU8639/08_cozinha-09.jpg",
+  "sabado_2026-12-05/MU8639/09_cozinha-10.jpg",
+  "sabado_2026-12-05/MU8639/10_quarto-11.jpg",
+  "sabado_2026-12-05/MU8639/11_quarto-12.jpg"
+ ],
+ "altText": [
+  "Piscina azul no quintal com piso de pedra e jardim em volta no Vivendas do Sol, Recreio dos Bandeirantes",
+  "Quintal gramado com caminho de pedra e a casa duplex ao fundo no Vivendas do Sol, Recreio dos Bandeirantes",
+  "Piscina, gramado e churrasqueira coberta no quintal no Vivendas do Sol, Recreio dos Bandeirantes",
+  "Quintal amplo com gramado, piscina e muro verde no Vivendas do Sol, Recreio dos Bandeirantes",
+  "Quintal com piscina e a casa entre as árvores no Vivendas do Sol, Recreio dos Bandeirantes",
+  "Varanda coberta do segundo pavimento com telhado de madeira aparente no Vivendas do Sol, Recreio dos Bandeirantes",
+  "Sala ampla em dois ambientes com janelas para o jardim no Vivendas do Sol, Recreio dos Bandeirantes",
+  "Cozinha com armários brancos e bancada de granito no Vivendas do Sol, Recreio dos Bandeirantes",
+  "Cozinha com armários brancos planejados e janela ao fundo no Vivendas do Sol, Recreio dos Bandeirantes",
+  "Quarto com piso de madeira clara e porta para a varanda no Vivendas do Sol, Recreio dos Bandeirantes",
+  "Suíte com armário embutido, banheiro e porta para a varanda no Vivendas do Sol, Recreio dos Bandeirantes"
+ ],
+ "familia": "A",
+ "estilo_abertura": "C",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/casa-duplex-no-recreio-dos-bandeirantes-mu8639/",
+ "c2s_ok_em": "2026-12-02",
+ "checagens": {
+  "c2s": "ATIVO em 02/12 21h. R$ 2.000.000 (reconferir no dia 05/12)",
+  "site": "pagina 200, checar_disponivel ok, preco do site igual ao C2S, coletor sem contradicoes (02/12 21h16)",
+  "capa_site": "vista a olho em 02/12, sem selo de vendido",
+  "repeticao": "checa_repeticao 14 dias: LIVRE; pedido explicito da corretora Talita via Mila",
+  "auditoria": "11 fotos escolhidas das 12 entregues em 02/12, todas 4:5 (1122x1402 reduzidas para 1080x1350 sem corte), ceu ensolarado, sem faixa desfocada. ATENCAO: casa VAZIA, sem moveis (aviso da Vic na coluna K); montada por ser pedido explicito, a legenda diz que esta vazia. Nao ha foto de fachada (so quintal), capa = piscina-01. Fora: piscina-03 (repete o quintal com a piscina pequena ao fundo). Aviso da Vic: plugin completou teto/piso nas horizontais; piscina pequena e quintal muito gramado. Alt text chama quarto-12 de suite por mostrar banheiro dentro do quarto [Inferencia]. Diferenca de pixel contra a foto do site NAO medida: segundo a Vic a galeria do site e IA."
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "slot": "2026-12-03T11:00:00-03:00",
+ "rede": "instagram",
+ "tipo": "dica",
+ "publico": "venda",
+ "familia": "E",
+ "formato": "o_muller_responde",
+ "codigo": null,
+ "tema": "O comprador vai perguntar: quanto custa manter a sua casa? (venda, O Muller responde, 3 perguntas)",
+ "texto": "Vender casa de condomínio no Rio: o comprador vai perguntar quanto custa manter\n\nA visita foi bem, o comprador gostou, e vem a pergunta que muito dono não espera: \"e quanto custa manter essa casa?\". O Muller responde neste carrossel:\n🧾 IPTU e condomínio: na visão dele, casa maior e mais velha custa mais para manter, e terreno grande pesa no IPTU.\n☀️ Placa solar: reduz a conta de luz, só a de luz, e a fatura de luz não zera.\n📝 Por onde começar: anote quanto a casa custa por mês e por ano (IPTU, condomínio e manutenção). Quem vende com os custos claros evita susto na visita.\n\nManda para quem está pensando em vender a casa.\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 e peça uma avaliação.\n\n#mullerimoveisrj #venderimovel #casaavenda #casaemcondominio #riodejaneiro",
+ "midias": [
+  "quinta_2026-12-03/dica_venda/01.jpg",
+  "quinta_2026-12-03/dica_venda/02.jpg",
+  "quinta_2026-12-03/dica_venda/03.jpg",
+  "quinta_2026-12-03/dica_venda/04.jpg",
+  "quinta_2026-12-03/dica_venda/05.jpg"
+ ],
+ "altText": [
+  "O Muller, de polo azul-marinho, ao volante de um carro, com a pergunta: o comprador vai perguntar quanto custa manter a sua casa?",
+  "Fachada contemporânea de casa de alto padrão com jardim e escada de pedra, na pergunta 1: o comprador vai falar de IPTU e condomínio?",
+  "Piscina e varanda de casa contemporânea sob céu azul, na pergunta 2: a placa solar resolve a conta?",
+  "Área gourmet ampla com teto de madeira e ventiladores, na pergunta 3: por onde eu começo?",
+  "O Muller, de terno escuro, ao telefone junto a uma janela, com a chamada: quer vender sem susto na visita? Peça a avaliação da sua casa"
+ ],
+ "tiktok": {
+  "title": "O comprador vai perguntar quanto custa manter a casa",
+  "texto": "Vai vender a casa? O comprador vai perguntar quanto custa manter. Na visão do Muller, casa maior e mais velha custa mais, e terreno grande pesa no IPTU. A placa solar reduz só a conta de luz. Anote os custos antes de anunciar. Manda para quem quer vender.\n\n📲 Chame pelo WhatsApp 21 99361-7508\n\n#mullerimoveisrj #venderimovel #casaavenda",
+  "midias": [
+   "quinta_2026-12-03/dica_venda/01.jpg",
+   "quinta_2026-12-03/dica_venda/02.jpg",
+   "quinta_2026-12-03/dica_venda/03.jpg",
+   "quinta_2026-12-03/dica_venda/04.jpg",
+   "quinta_2026-12-03/dica_venda/05.jpg"
+  ]
+ },
+ "story": {
+  "slot": "2026-12-03T11:15:00-03:00",
+  "midia": "quinta_2026-12-03/stories/1115_dica_venda.mp4",
+  "musica": "mixkit_466",
+  "duracao": "13.1s 1080x1920, DICA_STORY=1 + story_dica_video + marca_story --sem-logo"
+ },
+ "fotos_muller": "capa 2026-11-09_07 (carro, polo azul, boca fechada, logo a esquerda), selo 84B92CEB (varanda, ao telefone), fecho 900D7248 (terno, ao telefone, logo a direita); nenhuma usada de 26/11 a 02/12 no capa/fecho",
+ "fundos": "MU8630 (fachada, piscina, area gourmet; luz de dia), ATIVO C2S 01/12 (R$ 16.000.000, reconferir 03/12), checa_repeticao 14 dias livre, nenhum condominio/bairro citado na arte ou legenda",
+ "midias_obs": "5 quadros (capa, 3 perguntas, fecho)",
+ "fonte": "docs/conhecimento_muller.md linha 194 (custo de morar, placa solar reduz so a luz; valores NAO usados); web: ver checagem_web.json"
+}

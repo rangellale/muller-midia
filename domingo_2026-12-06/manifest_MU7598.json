@@ -1,0 +1,45 @@
+{
+ "slot": "2026-12-06T12:00:00-03:00",
+ "codigo": "MU7598",
+ "preco": 2875000,
+ "condominio": "Rio Mar",
+ "bairro": "Barra da Tijuca",
+ "texto": "Casa à venda no Rio Mar, Barra da Tijuca\n\nCafé na varanda gourmet, pé no deck, um mergulho na piscina e o resto da manhã no jardim. O roteiro do domingo cabe inteiro no quintal.\n\nCasa duplex no condomínio Rio Mar, na Barra da Tijuca, com 4 quartos, sendo 1 suíte, 2 vagas e 200 m² de área útil em terreno de 360 m². Os fundos reúnem jardim gramado, piscina e varanda gourmet coberta com deck. Na nossa leitura, é casa para a família que faz questão de quintal de verdade.\n\n✨ Destaques:\n✔️ 4 quartos, sendo 1 suíte\n✔️ Piscina\n✔️ Jardim gramado\n✔️ Varanda gourmet coberta com deck\n✔️ Churrasqueira\n✔️ Sala multiambientes\n✔️ Terreno de 360 m²\n✔️ 2 vagas na garagem\n\n💰 R$ 2.875.000\n📍 Rio Mar, Barra da Tijuca\n🔑 Cód. MU7598\n\n📲 Chame no direct ou WhatsApp 21 99361-7508 para agendar sua visita.\n\n#mullerimoveisrj #riomar #barradatijuca #casaavenda #casaduplex",
+ "midias": [
+  "domingo_2026-12-06/MU7598/01_piscina-01.jpg",
+  "domingo_2026-12-06/MU7598/02_piscina-02.jpg",
+  "domingo_2026-12-06/MU7598/03_fachada-03.jpg",
+  "domingo_2026-12-06/MU7598/04_gourmet-07.jpg",
+  "domingo_2026-12-06/MU7598/05_sala-04.jpg",
+  "domingo_2026-12-06/MU7598/06_sala-05.jpg",
+  "domingo_2026-12-06/MU7598/07_cozinha-08.jpg",
+  "domingo_2026-12-06/MU7598/08_suite-09.jpg",
+  "domingo_2026-12-06/MU7598/09_suite-10.jpg",
+  "domingo_2026-12-06/MU7598/10_banheiro-11.jpg"
+ ],
+ "altText": [
+  "Vista do alto para a piscina e o jardim da casa, com o telhado em primeiro plano, no Rio Mar, Barra da Tijuca",
+  "Piscina com gramado e a casa duplex ao fundo no Rio Mar, Barra da Tijuca",
+  "Fundos da casa duplex com piscina, jardim gramado e varanda gourmet no Rio Mar, Barra da Tijuca",
+  "Varanda gourmet coberta com mesa de madeira, poltronas brancas e deck no Rio Mar, Barra da Tijuca",
+  "Sala de estar com sofá branco, tapete estampado e piso de madeira no Rio Mar, Barra da Tijuca",
+  "Sala multiambientes com sofá branco, mesa de centro preta e escada ao fundo no Rio Mar, Barra da Tijuca",
+  "Cozinha com armários brancos, bancada de granito preto e mesa de vidro no Rio Mar, Barra da Tijuca",
+  "Suíte com cama de casal, parede azul e portas para a varanda no Rio Mar, Barra da Tijuca",
+  "Suíte com sofá branco, TV e estante no Rio Mar, Barra da Tijuca",
+  "Banheiro com bancada de granito e espelho grande no Rio Mar, Barra da Tijuca"
+ ],
+ "familia": "A",
+ "estilo_abertura": "A",
+ "repost": false,
+ "url_site": "https://mullerimoveisrj.com.br/imovel/duplex-com-amplo-jardim-no-rio-mar/",
+ "c2s_ok_em": "2026-12-03",
+ "checagens": {
+  "c2s": "ATIVO em 03/12. R$ 2.875.000 (reconferir no dia 06/12)",
+  "repeticao": "checa_repeticao --dias 14 em 03/12: LIVRE",
+  "site": "pagina 200, checar_disponivel ok na 2a tentativa (a 1a deu 403 momentaneo), preco do site igual ao C2S, bairro do site igual ao da ficha, sem contradicoes (coletor em 03/12)",
+  "capa_site": "vista a olho em 03/12, sem selo de vendido (a capa do site mostra as boias na piscina)",
+  "aviso_vic": "11 fotos, fim de tarde suave; capa sugerida piscina-01 dizendo que nao tem boias nem casinha; piscina-02 e fachada-03 mostram as boias; jantar-06 tem arvore de Natal ao fundo; todas as outras externas tem boias ou casinha; plugin completou teto/piso nas horizontais",
+  "auditoria": "10 fotos escolhidas das 11 entregues em 02/12, todas 4:5 (1122x1402) redimensionadas inteiras para 1080x1350, uma luz so (fim de tarde suave, sem laranja forte), sem faixa desfocada. audita_vic contra o site: 8 'editada' (diferenca 16 a 30) e 3 SEM PAR (piscina-01, piscina-02, suite-10: fotos que nao estao na galeria do site; nao deu para comparar com a original). CAPA PENDENTE: a piscina-01 (1a midia) NAO esta limpa: ampliada, mostra uma boia azul parcialmente visivel na piscina, atras do guarda-sol, e um brinquedo vermelho no gramado; alem disso o telhado ocupa quase metade da foto. Nao ha foto externa sem boia nesta entrega (piscina-02 e fachada-03 mostram as boias coloridas; gourmet-07 mostra a casinha de crianca ao fundo). Precisa de decisao: aceitar a piscina-01 ou pedir capa nova a Vic. Fora: jantar-06 (arvore de Natal ao fundo, mesmo criterio do lote de 04/12) e os 2 _insta antigos (a3 repete a sala; a_2 e de outra luz e mostra as boias). Sem foto no post: sala de jantar, quartos alem da suite, lavabo."
+ }
+}
