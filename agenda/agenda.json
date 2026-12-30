@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T17:47",
+ "gerado_em": "2026-12-30T19:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -14305,14 +14305,14 @@
    "dateTime": "2026-12-30T17:05",
    "tipo": "POST",
    "draft": false,
-   "status": "AWAITING_CONFIRMATION",
+   "status": "PUBLISHED",
    "codigo": "MU9497",
    "local": "Village Marapendi, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-984460698922246286.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7725191109261004039",
    "rede": "tiktok",
    "id": 493878060,
    "uuid": "2202787996909783605"
@@ -14321,14 +14321,14 @@
    "dateTime": "2026-12-30T18:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9643",
    "local": "Barra de Guaratiba",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-5754217185936225281.jpeg"
    ],
    "n_midias": 12,
-   "url": null,
+   "url": "https://www.instagram.com/p/DhllCj-mPL1/",
    "rede": "instagram",
    "id": 493876792,
    "uuid": "-2599988542982109725"
@@ -14337,7 +14337,7 @@
    "dateTime": "2026-12-30T18:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU9643",
    "local": "Barra de Guaratiba",
    "midias": [
@@ -14353,14 +14353,14 @@
    "dateTime": "2026-12-30T18:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-7475806033810176840.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4063821794039325631",
    "rede": "instagram",
    "id": 488115505,
    "uuid": "-7879994774843142931"
@@ -14369,14 +14369,14 @@
    "dateTime": "2026-12-30T19:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8982",
    "local": "Art Life, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-13280852455949496057.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
+   "url": "https://www.instagram.com/p/DhlrtFgGCRD/",
    "rede": "instagram",
    "id": 488114273,
    "uuid": "-2054241708114162093"
@@ -14385,14 +14385,14 @@
    "dateTime": "2026-12-30T19:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8982",
    "local": "Art Life, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-18056681926921617865.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7725221621421919508",
    "rede": "tiktok",
    "id": 488116528,
    "uuid": "-4878468507440560529"
