@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T16:47",
+ "gerado_em": "2026-12-30T17:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -14289,14 +14289,14 @@
    "dateTime": "2026-12-30T17:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9497",
    "local": "Village Marapendi, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-4151687415625867621.jpeg"
    ],
    "n_midias": 11,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dhld2ZAmIGf/",
    "rede": "instagram",
    "id": 493877906,
    "uuid": "-5265752302649324022"
@@ -14305,7 +14305,7 @@
    "dateTime": "2026-12-30T17:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU9497",
    "local": "Village Marapendi, Barra da Tijuca",
    "midias": [
