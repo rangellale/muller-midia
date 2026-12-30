@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T10:47",
+ "gerado_em": "2026-12-30T11:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -14129,14 +14129,14 @@
    "dateTime": "2026-12-30T11:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9455",
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-17467784918773710068.jpeg"
    ],
    "n_midias": 13,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dhk0_4Hnqa4/",
    "rede": "instagram",
    "id": 488111913,
    "uuid": "-2193275874558393190"
@@ -14145,14 +14145,14 @@
    "dateTime": "2026-12-30T11:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9455",
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-16065351641955241359.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7725098610983062804",
    "rede": "tiktok",
    "id": 488115796,
    "uuid": "343083430260785187"
