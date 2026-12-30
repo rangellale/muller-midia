@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T11:47",
+ "gerado_em": "2026-12-30T13:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -14161,14 +14161,14 @@
    "dateTime": "2026-12-30T12:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7754",
    "local": "Mansões, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-10418088328089747039.jpeg"
    ],
    "n_midias": 13,
-   "url": null,
+   "url": "https://www.instagram.com/p/Dhk8cfWnpLO/",
    "rede": "instagram",
    "id": 488112318,
    "uuid": "-4347695278046885120"
@@ -14177,14 +14177,14 @@
    "dateTime": "2026-12-30T12:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7754",
    "local": "Mansões, Barra da Tijuca",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-2723463161255003538.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7725115109063806229",
    "rede": "tiktok",
    "id": 488115851,
    "uuid": "-8566672981354003548"
@@ -14193,14 +14193,14 @@
    "dateTime": "2026-12-30T13:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9152",
    "local": "Terra Américas, Recreio dos Bandeirantes",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-16650952838063334738.jpeg"
    ],
    "n_midias": 13,
-   "url": null,
+   "url": "https://www.instagram.com/p/DhlDCTGHu7Z/",
    "rede": "instagram",
    "id": 488112556,
    "uuid": "6369006168329636764"
@@ -14209,14 +14209,14 @@
    "dateTime": "2026-12-30T13:30",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-9601982347399458592.mp4"
    ],
    "n_midias": 1,
-   "url": null,
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4063678591370828420",
    "rede": "instagram",
    "id": 488115431,
    "uuid": "-7614199539898956374"
