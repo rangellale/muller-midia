@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T18:47",
+ "gerado_em": "2026-12-31T19:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -14831,7 +14831,7 @@
    "dateTime": "2026-12-31T16:10",
    "tipo": "POST",
    "draft": false,
-   "status": "AWAITING_CONFIRMATION",
+   "status": "PUBLISHED",
    "codigo": "MU8058",
    "local": "Maramar, Recreio dos Bandeirantes",
    "midias": [
@@ -14841,6 +14841,7 @@
    "rede": "tiktok",
    "id": 490149659,
    "uuid": "-7566283116389184463",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7725547561997585716",
    "detalhe": "Published:7725547202642495509"
   },
   {
@@ -14943,7 +14944,7 @@
    "dateTime": "2026-12-31T19:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU9989",
    "local": "Maramar, Recreio dos Bandeirantes",
    "midias": [
@@ -14952,13 +14953,14 @@
    "n_midias": 9,
    "rede": "instagram",
    "id": 493123973,
-   "uuid": "999501931703912202"
+   "uuid": "999501931703912202",
+   "url": "https://www.instagram.com/p/DhoQUZdJKD9/"
   },
   {
    "dateTime": "2026-12-31T19:05",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU9989",
    "local": "Maramar, Recreio dos Bandeirantes",
    "midias": [
@@ -14973,7 +14975,7 @@
    "dateTime": "2026-12-31T19:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -14982,21 +14984,22 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 496233179,
-   "uuid": "-1740027780644781900"
+   "uuid": "-1740027780644781900",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4064577250052940625"
   },
   {
    "dateTime": "2026-12-31T20:00",
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
+   "codigo": "ANONOVO",
    "local": "Carrossel de Ano Novo",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-12975064340891318094.jpeg"
+    "https://static.metricool.com/planner/202612/7250391-file-5329233644358043584.jpeg"
    ],
    "n_midias": 7,
    "rede": "instagram",
-   "id": 496894500,
+   "id": 496906775,
    "uuid": "-3338709476336058233"
   },
   {
@@ -15094,14 +15097,14 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "",
+   "codigo": "CONTAGEM",
    "local": "Contagem de Ano Novo, 10 casas",
    "midias": [
     "https://static.metricool.com/planner/202612/7250391-file-10706584757899162955.jpeg"
    ],
    "n_midias": 12,
    "rede": "instagram",
-   "id": 496895323,
+   "id": 496906990,
    "uuid": "6293700831755259038"
   },
   {
@@ -16672,6 +16675,36 @@
    "rede": "tiktok",
    "id": 496429692,
    "uuid": "4970568330451110693"
+  },
+  {
+   "tipo": "POST",
+   "codigo": "MU8915",
+   "local": "Alphaville Barra, Barra da Tijuca",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-7817294384907078935.jpeg"
+   ],
+   "n_midias": 7,
+   "dateTime": "2027-01-04T09:00",
+   "status": "PENDING",
+   "draft": false,
+   "id": 496877771,
+   "uuid": "1183655102517691403",
+   "rede": "instagram"
+  },
+  {
+   "tipo": "POST",
+   "codigo": "MU8915",
+   "local": "Alphaville Barra, Barra da Tijuca",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-7548271639512161965.mp4"
+   ],
+   "n_midias": 1,
+   "dateTime": "2027-01-04T09:05",
+   "status": "PENDING",
+   "draft": true,
+   "id": 496877859,
+   "uuid": "1773306950786697319",
+   "rede": "tiktok"
   },
   {
    "dateTime": "2027-01-04T10:00",
