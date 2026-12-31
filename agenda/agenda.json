@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T15:48",
+ "gerado_em": "2026-12-31T18:47",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -14751,7 +14751,7 @@
    "dateTime": "2026-12-31T14:10",
    "tipo": "POST",
    "draft": false,
-   "status": "AWAITING_CONFIRMATION",
+   "status": "PUBLISHED",
    "codigo": "MU7744",
    "local": "Rio Mar, Barra da Tijuca",
    "midias": [
@@ -14760,7 +14760,8 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 493877395,
-   "uuid": "1489888721302341476"
+   "uuid": "1489888721302341476",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7725517808758459668"
   },
   {
    "dateTime": "2026-12-31T15:00",
@@ -14782,7 +14783,7 @@
    "dateTime": "2026-12-31T15:10",
    "tipo": "POST",
    "draft": false,
-   "status": "AWAITING_CONFIRMATION",
+   "status": "PUBLISHED",
    "codigo": "MU7180",
    "local": "Mansões, Barra da Tijuca",
    "midias": [
@@ -14791,7 +14792,8 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 490149344,
-   "uuid": "3346323309372722726"
+   "uuid": "3346323309372722726",
+   "url": "https://www.tiktok.com/@mullerimoveis.rj/video/7725532318722428166"
   },
   {
    "dateTime": "2026-12-31T15:45",
@@ -14813,7 +14815,7 @@
    "dateTime": "2026-12-31T16:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8058",
    "local": "Maramar, Recreio dos Bandeirantes",
    "midias": [
@@ -14822,13 +14824,14 @@
    "n_midias": 12,
    "rede": "instagram",
    "id": 490116747,
-   "uuid": "-7595349157151685872"
+   "uuid": "-7595349157151685872",
+   "url": "https://www.instagram.com/p/Dhn8Hm6jruy/"
   },
   {
    "dateTime": "2026-12-31T16:10",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU8058",
    "local": "Maramar, Recreio dos Bandeirantes",
    "midias": [
@@ -14837,13 +14840,14 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 490149659,
-   "uuid": "-7566283116389184463"
+   "uuid": "-7566283116389184463",
+   "detalhe": "Published:7725547202642495509"
   },
   {
    "dateTime": "2026-12-31T17:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU8484",
    "local": "Malibu, Barra da Tijuca",
    "midias": [
@@ -14852,13 +14856,14 @@
    "n_midias": 10,
    "rede": "instagram",
    "id": 490117336,
-   "uuid": "-791768616543502274"
+   "uuid": "-791768616543502274",
+   "url": "https://www.instagram.com/p/DhoCoI2AEPL/"
   },
   {
    "dateTime": "2026-12-31T17:00",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -14867,13 +14872,14 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 496233113,
-   "uuid": "6781271018436379961"
+   "uuid": "6781271018436379961",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4064510572379697960"
   },
   {
    "dateTime": "2026-12-31T17:10",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU8484",
    "local": "Malibu, Barra da Tijuca",
    "midias": [
@@ -14882,13 +14888,14 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 490149971,
-   "uuid": "8751166652733277134"
+   "uuid": "8751166652733277134",
+   "detalhe": "Published:7725562831185217554"
   },
   {
    "dateTime": "2026-12-31T18:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU6258",
    "local": "Parque das Palmeiras, Recreio dos Bandeirantes",
    "midias": [
@@ -14897,13 +14904,14 @@
    "n_midias": 12,
    "rede": "instagram",
    "id": 490117876,
-   "uuid": "7946270920035024902"
+   "uuid": "7946270920035024902",
+   "url": "https://www.instagram.com/p/DhoJuvaGIgU/"
   },
   {
    "dateTime": "2026-12-31T18:10",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU6258",
    "local": "Parque das Palmeiras, Recreio dos Bandeirantes",
    "midias": [
@@ -14912,13 +14920,14 @@
    "n_midias": 1,
    "rede": "tiktok",
    "id": 490150226,
-   "uuid": "-1184664404199126199"
+   "uuid": "-1184664404199126199",
+   "detalhe": "Published:7725578437175560212"
   },
   {
    "dateTime": "2026-12-31T18:15",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -14927,7 +14936,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 490164982,
-   "uuid": "-7818870893644266085"
+   "uuid": "-7818870893644266085",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4064546552698714313"
   },
   {
    "dateTime": "2026-12-31T19:00",
@@ -14979,30 +14989,15 @@
    "tipo": "POST",
    "draft": false,
    "status": "PENDING",
-   "codigo": "MU8915",
-   "local": "Alphaville Barra, Barra da Tijuca",
+   "codigo": "",
+   "local": "Carrossel de Ano Novo",
    "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-7817294384907078935.jpeg"
+    "https://static.metricool.com/planner/202612/7250391-file-12975064340891318094.jpeg"
    ],
    "n_midias": 7,
    "rede": "instagram",
-   "id": 490118884,
-   "uuid": "1183655102517691403"
-  },
-  {
-   "dateTime": "2026-12-31T20:10",
-   "tipo": "POST",
-   "draft": false,
-   "status": "PENDING",
-   "codigo": "MU8915",
-   "local": "Alphaville Barra, Barra da Tijuca",
-   "midias": [
-    "https://static.metricool.com/planner/202612/7250391-file-7548271639512161965.mp4"
-   ],
-   "n_midias": 1,
-   "rede": "tiktok",
-   "id": 490150738,
-   "uuid": "1773306950786697319"
+   "id": 496894500,
+   "uuid": "-3338709476336058233"
   },
   {
    "dateTime": "2026-12-31T20:30",
@@ -15093,6 +15088,21 @@
    "rede": "instagram",
    "id": 496524173,
    "uuid": "-3074942612143714953"
+  },
+  {
+   "dateTime": "2027-01-01T00:00",
+   "tipo": "POST",
+   "draft": false,
+   "status": "PENDING",
+   "codigo": "",
+   "local": "Contagem de Ano Novo, 10 casas",
+   "midias": [
+    "https://static.metricool.com/planner/202612/7250391-file-10706584757899162955.jpeg"
+   ],
+   "n_midias": 12,
+   "rede": "instagram",
+   "id": 496895323,
+   "uuid": "6293700831755259038"
   },
   {
    "dateTime": "2027-01-01T06:30",
