@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T14:47",
+ "gerado_em": "2026-12-31T15:48",
  "posts": [
   {
    "dateTime": "2026-12-09T06:30",
@@ -14766,7 +14766,7 @@
    "dateTime": "2026-12-31T15:00",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "MU7180",
    "local": "Mansões, Barra da Tijuca",
    "midias": [
@@ -14775,13 +14775,14 @@
    "n_midias": 12,
    "rede": "instagram",
    "id": 490116213,
-   "uuid": "-4153769252838947762"
+   "uuid": "-4153769252838947762",
+   "url": "https://www.instagram.com/p/Dhn1YteEXWG/"
   },
   {
    "dateTime": "2026-12-31T15:10",
    "tipo": "POST",
    "draft": false,
-   "status": "PENDING",
+   "status": "AWAITING_CONFIRMATION",
    "codigo": "MU7180",
    "local": "Mansões, Barra da Tijuca",
    "midias": [
@@ -14796,7 +14797,7 @@
    "dateTime": "2026-12-31T15:45",
    "tipo": "STORY",
    "draft": false,
-   "status": "PENDING",
+   "status": "PUBLISHED",
    "codigo": "",
    "local": "",
    "midias": [
@@ -14805,7 +14806,8 @@
    "n_midias": 1,
    "rede": "instagram",
    "id": 496233062,
-   "uuid": "7963094858976284445"
+   "uuid": "7963094858976284445",
+   "url": "https://www.instagram.com/stories/mullerimoveis.rj/4064471127987530691"
   },
   {
    "dateTime": "2026-12-31T16:00",
