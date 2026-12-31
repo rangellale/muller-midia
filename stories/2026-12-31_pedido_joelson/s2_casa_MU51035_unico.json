@@ -1,0 +1,68 @@
+{
+ "cod": "MU51035",
+ "local": "Barra Sunday",
+ "partes": [
+  {
+   "foto": "trabalho/stories_joelson/MU51035/b09.jpg",
+   "kicker": "Barra Sunday",
+   "titulo": "Piscina privativa no terraço.",
+   "sub": "Cobertura de 380 m²."
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51035/4.jpg",
+   "kicker": "O terraço",
+   "titulo": "Cascata e hidromassagem.",
+   "sub": "Vista aberta para o verde."
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51035/b07.jpg",
+   "kicker": "A sala",
+   "titulo": "Vários ambientes.",
+   "sub": "Estar, TV e jantar no vidro."
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51035/b17.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 1.900.000",
+   "sub": "Barra Sunday.",
+   "destaque": "3 quartos · 1 suíte · 2 vagas"
+  },
+  {
+   "kicker": "A visita",
+   "titulo": "Quer ver de perto?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508",
+   "foto": "trabalho/stories_joelson/MU51035/b09.jpg"
+  }
+ ],
+ "cenas": [
+  {
+   "foto": "trabalho/stories_joelson/MU51035/b09.jpg",
+   "parte": 0
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51035/4.jpg",
+   "parte": 1
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51035/b07.jpg",
+   "parte": 2
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51035/b08.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51035/b11.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51035/b17.jpg",
+   "parte": 3
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51035/b09.jpg",
+   "parte": 4
+  }
+ ]
+}

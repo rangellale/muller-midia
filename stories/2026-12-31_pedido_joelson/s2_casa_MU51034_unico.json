@@ -1,0 +1,68 @@
+{
+ "cod": "MU51034",
+ "local": "Blue Vision · Barra da Tijuca",
+ "partes": [
+  {
+   "foto": "trabalho/stories_joelson/MU51034/b14.jpg",
+   "kicker": "Blue Vision",
+   "titulo": "Cobertura duplex, 220 m².",
+   "sub": "Terraço com área gourmet na Barra."
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51034/b15.jpg",
+   "kicker": "O terraço",
+   "titulo": "Vista aberta.",
+   "sub": "Churrasqueira na parte coberta."
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51034/b03.jpg",
+   "kicker": "O detalhe",
+   "titulo": "Cozinha com ilha.",
+   "sub": "Cooktop, granito e sanca iluminada."
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51034/b10.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 3.000.000",
+   "sub": "Blue Vision, Barra da Tijuca.",
+   "destaque": "3 quartos · 1 suíte · 2 vagas"
+  },
+  {
+   "kicker": "A visita",
+   "titulo": "Quer ver de perto?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508",
+   "foto": "trabalho/stories_joelson/MU51034/b14.jpg"
+  }
+ ],
+ "cenas": [
+  {
+   "foto": "trabalho/stories_joelson/MU51034/b14.jpg",
+   "parte": 0
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51034/b15.jpg",
+   "parte": 1
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51034/b04.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51034/b03.jpg",
+   "parte": 2
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51034/b08.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51034/b10.jpg",
+   "parte": 3
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51034/b14.jpg",
+   "parte": 4
+  }
+ ]
+}

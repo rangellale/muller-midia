@@ -1,0 +1,20 @@
+{
+ "1545": {
+  "cod": "MU51034",
+  "variante": 1,
+  "estilo": "vidro",
+  "musica": "mixkit_413"
+ },
+ "1700": {
+  "cod": "MU51035",
+  "variante": 3,
+  "estilo": "cinema",
+  "musica": "mixkit_1259"
+ },
+ "1915": {
+  "cod": "MU51036",
+  "variante": 2,
+  "estilo": "borda",
+  "musica": "mixkit_839"
+ }
+}

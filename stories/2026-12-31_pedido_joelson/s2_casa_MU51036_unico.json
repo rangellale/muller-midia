@@ -1,0 +1,68 @@
+{
+ "cod": "MU51036",
+ "local": "Sublime Max · Recreio dos Bandeirantes",
+ "partes": [
+  {
+   "foto": "trabalho/stories_joelson/MU51036/b17.jpg",
+   "kicker": "Sublime Max",
+   "titulo": "Piscina com deck no terraço.",
+   "sub": "Cobertura de 145 m² no Recreio."
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51036/b16.jpg",
+   "kicker": "O terraço",
+   "titulo": "Área gourmet coberta.",
+   "sub": "Churrasqueira, bancada e mesas."
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51036/2.jpg",
+   "kicker": "A sala",
+   "titulo": "Dois ambientes.",
+   "sub": "Cozinha integrada à sala."
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51036/b10.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 1.000.000",
+   "sub": "Sublime Max, Recreio.",
+   "destaque": "3 quartos · 1 suíte · 2 vagas"
+  },
+  {
+   "kicker": "A visita",
+   "titulo": "Quer ver de perto?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508",
+   "foto": "trabalho/stories_joelson/MU51036/b17.jpg"
+  }
+ ],
+ "cenas": [
+  {
+   "foto": "trabalho/stories_joelson/MU51036/b17.jpg",
+   "parte": 0
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51036/4.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51036/b16.jpg",
+   "parte": 1
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51036/5.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51036/2.jpg",
+   "parte": 2
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51036/b10.jpg",
+   "parte": 3
+  },
+  {
+   "foto": "trabalho/stories_joelson/MU51036/b17.jpg",
+   "parte": 4
+  }
+ ]
+}
