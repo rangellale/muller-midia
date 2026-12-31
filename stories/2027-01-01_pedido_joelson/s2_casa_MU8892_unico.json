@@ -1,0 +1,68 @@
+{
+ "cod": "MU8892",
+ "local": "Del Lago, Barra da Tijuca",
+ "partes": [
+  {
+   "foto": "trabalho/MU8892/vic/MU8892_IMG_9659_ft_story.jpg",
+   "kicker": "Del Lago",
+   "titulo": "5 suítes em 660 m².",
+   "sub": "Casa triplex na Barra da Tijuca."
+  },
+  {
+   "foto": "trabalho/MU8892/vic/MU8892_IMG_2362_ft_story.jpg",
+   "kicker": "O lazer",
+   "titulo": "Piscina com deck.",
+   "sub": "E área gourmet coberta."
+  },
+  {
+   "foto": "trabalho/MU8892/vic/MU8892_IMG_2352_ft_story.jpg",
+   "kicker": "O detalhe",
+   "titulo": "Pé-direito duplo.",
+   "sub": "Na sala de estar."
+  },
+  {
+   "foto": "trabalho/MU8892/vic/MU8892_IMG_2356_ft_story.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 15.900.000",
+   "sub": "Del Lago, Barra da Tijuca.",
+   "destaque": "5 suítes · 660 m² · 2 vagas"
+  },
+  {
+   "foto": "trabalho/MU8892/vic/MU8892_IMG_2377_ft_story.jpg",
+   "kicker": "A visita",
+   "titulo": "Quer ver de perto?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508"
+  }
+ ],
+ "cenas": [
+  {
+   "foto": "trabalho/MU8892/vic/MU8892_IMG_9659_ft_story.jpg",
+   "parte": 0
+  },
+  {
+   "foto": "trabalho/MU8892/vic/MU8892_IMG_0103_ft_story.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU8892/vic/MU8892_IMG_2362_ft_story.jpg",
+   "parte": 1
+  },
+  {
+   "foto": "trabalho/MU8892/vic/MU8892_IMG_2360_ft_story.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU8892/vic/MU8892_IMG_2352_ft_story.jpg",
+   "parte": 2
+  },
+  {
+   "foto": "trabalho/MU8892/vic/MU8892_IMG_2356_ft_story.jpg",
+   "parte": 3
+  },
+  {
+   "foto": "trabalho/MU8892/vic/MU8892_IMG_2377_ft_story.jpg",
+   "parte": 4
+  }
+ ]
+}
