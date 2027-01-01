@@ -1,0 +1,68 @@
+{
+ "cod": "MU9967",
+ "local": "Blue Houses, Barra da Tijuca",
+ "partes": [
+  {
+   "foto": "trabalho/MU9967/aprovadas/01_MU9967_piscina-01_story.jpg",
+   "kicker": "Capa",
+   "titulo": "5 suítes na Barra.",
+   "sub": "Casa no Blue Houses, Barra da Tijuca."
+  },
+  {
+   "foto": "trabalho/MU9967/aprovadas/03_MU9967_sala-06_story.jpg",
+   "kicker": "O ambiente",
+   "titulo": "Sala integrada.",
+   "sub": "Com a piscina logo ali fora."
+  },
+  {
+   "foto": "trabalho/MU9967/aprovadas/02_MU9967_fachada-04_story.jpg",
+   "kicker": "O detalhe",
+   "titulo": "Piscina com hidromassagem.",
+   "sub": "E academia envidraçada."
+  },
+  {
+   "foto": "trabalho/MU9967/aprovadas/04_MU9967_sala-jantar-05_story.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 10.500.000",
+   "sub": "Blue Houses, Barra da Tijuca.",
+   "destaque": "360 m² · 5 suítes · 2 vagas"
+  },
+  {
+   "foto": "trabalho/MU9967/aprovadas/01_MU9967_piscina-01_story.jpg",
+   "kicker": "A visita",
+   "titulo": "Bora visitar?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508"
+  }
+ ],
+ "cenas": [
+  {
+   "foto": "trabalho/MU9967/aprovadas/01_MU9967_piscina-01_story.jpg",
+   "parte": 0
+  },
+  {
+   "foto": "trabalho/MU9967/aprovadas/03_MU9967_sala-06_story.jpg",
+   "parte": 1
+  },
+  {
+   "foto": "trabalho/MU9967/aprovadas/04_MU9967_sala-jantar-05_story.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU9967/aprovadas/02_MU9967_fachada-04_story.jpg",
+   "parte": 2
+  },
+  {
+   "foto": "trabalho/MU9967/aprovadas/05_MU9967_cozinha-09_story.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU9967/aprovadas/06_MU9967_suite-19_story.jpg",
+   "parte": 3
+  },
+  {
+   "foto": "trabalho/MU9967/aprovadas/01_MU9967_piscina-01_story.jpg",
+   "parte": 4
+  }
+ ]
+}
