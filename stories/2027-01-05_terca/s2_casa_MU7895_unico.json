@@ -1,0 +1,68 @@
+{
+ "cod": "MU7895",
+ "local": "Alameda dos Eucaliptos, Barra da Tijuca",
+ "partes": [
+  {
+   "foto": "trabalho/MU7895/aprovadas/01_MU7895_S1_a-37_fachada_piscina_story.jpg",
+   "kicker": "Capa",
+   "titulo": "Amplo jardim na Barra.",
+   "sub": "Casa no Alameda dos Eucaliptos."
+  },
+  {
+   "foto": "trabalho/MU7895/aprovadas/03_MU7895_S3_c2-18_sala_story.jpg",
+   "kicker": "O ambiente",
+   "titulo": "Sala aberta para o verde.",
+   "sub": "Com o jardim logo ali fora."
+  },
+  {
+   "foto": "trabalho/MU7895/aprovadas/02_MU7895_S2_a2-31_piscina_story.jpg",
+   "kicker": "O detalhe",
+   "titulo": "Piscina entre coqueiros.",
+   "sub": "E sauna com mergulho."
+  },
+  {
+   "foto": "trabalho/MU7895/aprovadas/04_MU7895_S4_c-34_jantar_story.jpg",
+   "kicker": "O valor",
+   "titulo": "R$ 5.800.000",
+   "sub": "Alameda dos Eucaliptos, Barra da Tijuca.",
+   "destaque": "600 m² · 4 suítes · 4 vagas"
+  },
+  {
+   "foto": "trabalho/MU7895/aprovadas/01_MU7895_S1_a-37_fachada_piscina_story.jpg",
+   "kicker": "A visita",
+   "titulo": "Bora visitar?",
+   "sub": "Chama a gente no WhatsApp:",
+   "destaque": "21 99361-7508"
+  }
+ ],
+ "cenas": [
+  {
+   "foto": "trabalho/MU7895/aprovadas/01_MU7895_S1_a-37_fachada_piscina_story.jpg",
+   "parte": 0
+  },
+  {
+   "foto": "trabalho/MU7895/aprovadas/03_MU7895_S3_c2-18_sala_story.jpg",
+   "parte": 1
+  },
+  {
+   "foto": "trabalho/MU7895/aprovadas/04_MU7895_S4_c-34_jantar_story.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU7895/aprovadas/02_MU7895_S2_a2-31_piscina_story.jpg",
+   "parte": 2
+  },
+  {
+   "foto": "trabalho/MU7895/aprovadas/05_MU7895_S5_c5-1_cozinha_story.jpg",
+   "parte": null
+  },
+  {
+   "foto": "trabalho/MU7895/aprovadas/06_MU7895_S6_d-34_suite_story.jpg",
+   "parte": 3
+  },
+  {
+   "foto": "trabalho/MU7895/aprovadas/01_MU7895_S1_a-37_fachada_piscina_story.jpg",
+   "parte": 4
+  }
+ ]
+}
