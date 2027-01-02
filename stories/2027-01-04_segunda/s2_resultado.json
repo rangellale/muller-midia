@@ -1,13 +1,16 @@
 {
  "variantes": {
   "casa": 3,
-  "1330": 3
+  "1330": 3,
+  "1815": 1
  },
  "estilos": {
   "0830": "numero",
-  "1330": "etiqueta"
+  "1330": "etiqueta",
+  "1815": "tarja"
  },
  "musicas": {
-  "1330": "mixkit_1051"
+  "1330": "mixkit_1051",
+  "1815": "mixkit_559"
  }
 }
